@@ -2273,6 +2273,34 @@
    "a": "pubblicazione-1",
    "tipo": "nota",
    "testo": "Direttore video non collegato (gpt-5: errore 401): esce la versione corretta dalla squadra."
+  },
+  {
+   "t": "2026-11-28T16:26:28+00:00",
+   "da": "crescita-10",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Verbale dei 7 giorni: 3 follower in totale, 2.1 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (3) hanno una mediana di 3.8. Non riprovare così com'è: è sotto la mediana dei reel simili.",
+   "dati": {
+    "id": "18087078863331557",
+    "file": "2026-11-20-2103-serie",
+    "formato": "serie",
+    "uscita": "2026-11-20T20:11:37+00:00",
+    "follower": 3,
+    "reach_7g": 1454,
+    "follower_ogni_1000": 2.1,
+    "mediana_simili": 3.8,
+    "simili": 3,
+    "scelte": {
+     "formato": "serie",
+     "apertura": "mappa",
+     "voce": true,
+     "gancio": "Ventisette giorni per trovare casa.",
+     "chiusura": "Domani: in tv o il concorso? Scrivi nei commenti: ogni commento lo avvicina a casa."
+    },
+    "esito": "3 follower in totale, 2.1 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (3) hanno una mediana di 3.8.",
+    "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
+    "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+   }
   }
  ],
  "versioni": [
