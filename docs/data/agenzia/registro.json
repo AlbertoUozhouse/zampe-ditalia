@@ -1,14 +1,5 @@
 [
  {
-  "id": "innovazione-2026-11-15",
-  "formato": "innovazione del giorno",
-  "modalita": "operativa",
-  "inizio": "2026-11-15T10:07:56+00:00",
-  "stato": "fatto",
-  "fine": "2026-11-15T10:08:12+00:00",
-  "scambi": 19
- },
- {
   "id": "2026-11-15-1119-nomi_top",
   "formato": "nomi_top",
   "modalita": "operativa",
@@ -537,6 +528,15 @@
   "inizio": "2026-11-27T12:09:46+00:00",
   "stato": "corretto dalla squadra",
   "fine": "2026-11-27T12:15:32+00:00",
+  "scambi": 128
+ },
+ {
+  "id": "2026-11-28-2112-fondatore",
+  "formato": "fondatore",
+  "modalita": "operativa",
+  "inizio": "2026-11-28T20:13:01+00:00",
+  "stato": "corretto dalla squadra",
+  "fine": "2026-11-28T20:17:19+00:00",
   "scambi": 128
  }
 ]
