@@ -1186,6 +1186,7 @@
 "17914984266544257",
 "17914989516288390",
 "17914992633538219",
+"17915001474592385",
 "17915009238507320",
 "17915032581492398",
 "17915052912495679",
@@ -3732,6 +3733,7 @@
 "18012599060974349",
 "18012635495996132",
 "18012678386778136",
+"18012718382778295",
 "18012728252968322",
 "18012886316973737",
 "18012897941988644",
@@ -11578,6 +11580,7 @@
 "18197323402394702",
 "18197384725352885",
 "18197442940385461",
+"18197664160403964",
 "18197691985417072",
 "18197717407394645",
 "18197899834398515",
@@ -12715,6 +12718,7 @@
 "18435442924144835",
 "18435637180147235",
 "18435745411149444",
+"18435815071150990",
 "18436074274182475",
 "18436171891196699",
 "18436257331145828",
@@ -13468,15 +13472,8 @@
 "18798213136033257"
 ],
 "risposte": [
-1795970241.1786811,
-1795970244.5850394,
-1795970245.580623,
-1795970248.1679325,
-1795970249.08872,
-1795970249.7725172,
-1795970250.626147,
-1795970251.508366,
-1795970252.5353453
+1795980475.6838531,
+1795980482.0451229
 ],
 "bonus": {
 "thor_golden_life": "2026-10-26",
@@ -13501,7 +13498,7 @@
 "about_pany": "2026-10-26",
 "stempio_505": "2026-10-26",
 "_yram.mary_": "2026-10-27",
-"gredonato": "2026-11-21",
+"gredonato": "2026-11-29",
 "francesco.fluffy": "2026-10-26",
 "pietroavitabile86": "2026-10-26",
 "maosanchez666": "2026-10-26",
@@ -15900,7 +15897,8 @@
 "_simonelabarbera_": "2026-11-29",
 "marco_scicolone": "2026-11-29",
 "bianca.fornea": "2026-11-29",
-"alessio_de_luca_11": "2026-11-29"
+"alessio_de_luca_11": "2026-11-29",
+"saligu.15": "2026-11-29"
 },
 "media_letti": {},
 "pezzi": {
@@ -18430,7 +18428,7 @@
 "stacado59": 10,
 "dave_brock_82": 20,
 "robertocataudo9": 15,
-"gredonato": 5,
+"gredonato": 15,
 "sabrina__leo__": 10,
 "contedelia51": 59,
 "ciao_1237808": 30,
@@ -23315,11 +23313,11 @@
 "f16b76c4d5833892",
 "e54789d84f6cc165",
 "7cca0e53a1727480",
-"cb0ee9f829b1a5ad"
+"cb0ee9f829b1a5ad",
+"772e9e5de62a4db7"
 ],
 "privati_ora": [
-1795960919.3633785,
-1795960933.9781332
+1795980482.0451508
 ],
 "derby_premiati": [
 "2026-10-28NARM",
@@ -23396,7 +23394,7 @@
 "2026-11-26": 2152,
 "2026-11-27": 2152,
 "2026-11-28": 2159,
-"2026-11-29": 2168
+"2026-11-29": 2171
 },
 "gioco_pappa": {
 "2026-W46": {
@@ -25139,6 +25137,10 @@
 [
 "2026-11-29T16:54+00:00",
 2168
+],
+[
+"2026-11-29T19:28+00:00",
+2171
 ]
 ],
 "coppa": {
@@ -27582,7 +27584,7 @@
 ]
 }
 ],
-"chiuso": false,
+"chiuso": true,
 "prima": [
 "andreabombardi08",
 "irenesaba560",
@@ -29446,6 +29448,180 @@
 "pc": 0
 }
 ]
+},
+{
+"turno": 3,
+"fine": "2026-11-29",
+"vincitori": [
+{
+"c": "Roma|RM",
+"p": 5,
+"contro": "Policoro|MT",
+"pc": 0
+},
+{
+"c": "Palermo|PA",
+"p": 4,
+"contro": "Bari|BA",
+"pc": 0
+},
+{
+"c": "Milano|MI",
+"p": 3,
+"contro": "Napoli|NA",
+"pc": 2
+},
+{
+"c": "Cagliari|CA",
+"p": 3,
+"contro": "Catania|CT",
+"pc": 1
+},
+{
+"c": "Vicenza|VI",
+"p": 3,
+"contro": "Trieste|TS",
+"pc": 0
+},
+{
+"c": "Vigevano|PV",
+"p": 3,
+"contro": "Vignola|MO",
+"pc": 0
+},
+{
+"c": "Atessa|CH",
+"p": 3,
+"contro": "Assisi|PG",
+"pc": 0
+},
+{
+"c": "Varallo|VC",
+"p": 3,
+"contro": "Valvasone Arzene|PN",
+"pc": 0
+},
+{
+"c": "San Pancrazio Salentino|BR",
+"p": 3,
+"contro": "San Pietro Vernotico|BR",
+"pc": 0
+},
+{
+"c": "Visciano|NA",
+"p": 3,
+"contro": "Voghera|PV",
+"pc": 0
+},
+{
+"c": "San Giovanni Suergiu|SU",
+"p": 2,
+"contro": "Sulmona|AQ",
+"pc": 2
+},
+{
+"c": "Sulmona|AQ",
+"p": 2,
+"contro": "San Giovanni Suergiu|SU",
+"pc": 2
+},
+{
+"c": "Triggiano|BA",
+"p": 2,
+"contro": "Clusone|BG",
+"pc": 1
+},
+{
+"c": "Genova|GE",
+"p": 1,
+"contro": "Firenze|FI",
+"pc": 1
+},
+{
+"c": "Firenze|FI",
+"p": 1,
+"contro": "Genova|GE",
+"pc": 1
+},
+{
+"c": "Bergamo|BG",
+"p": 1,
+"contro": "Venezia|VE",
+"pc": 0
+},
+{
+"c": "Verona|VR",
+"p": 1,
+"contro": "Mordano|BO",
+"pc": 0
+},
+{
+"c": "Latina|LT",
+"p": 1,
+"contro": "Cecina|LI",
+"pc": 0
+},
+{
+"c": "Pescara|PE",
+"p": 1,
+"contro": "Reggio nell'Emilia|RE",
+"pc": 0
+},
+{
+"c": "Vercelli|VC",
+"p": 1,
+"contro": "Busto Arsizio|VA",
+"pc": 0
+},
+{
+"c": "Carrara|MS",
+"p": 1,
+"contro": "Campobasso|CB",
+"pc": 0
+},
+{
+"c": "L'Aquila|AQ",
+"p": 1,
+"contro": "Marsala|TP",
+"pc": 0
+},
+{
+"c": "Pavia|PV",
+"p": 1,
+"contro": "Pedara|CT",
+"pc": 0
+},
+{
+"c": "Rimini|RN",
+"p": 1,
+"contro": "Pistoia|PT",
+"pc": 0
+},
+{
+"c": "Vittorio Veneto|TV",
+"p": 1,
+"contro": "Acireale|CT",
+"pc": 0
+},
+{
+"c": "Seriate|BG",
+"p": 1,
+"contro": "Seregno|MB",
+"pc": 0
+},
+{
+"c": "Castel Madama|RM",
+"p": 1,
+"contro": "Gradisca d'Isonzo|GO",
+"pc": 0
+},
+{
+"c": "Palagiano|TA",
+"p": 1,
+"contro": "Guspini|SU",
+"pc": 0
+}
+]
 }
 ],
 "coppa_misure": [
@@ -29476,6 +29652,20 @@
 "staffette": 12,
 "staffette_quartiere": 28,
 "partecipanti_quartiere": 211
+},
+{
+"turno": 3,
+"inizio": "2026-11-23",
+"fine": "2026-11-29",
+"giocatori": 0,
+"tornano": 0,
+"piu_giorni": 0,
+"nuovi_da_instagram": 0,
+"punti": 58,
+"comuni": 31,
+"staffette": 2,
+"staffette_quartiere": 2,
+"partecipanti_quartiere": 46
 }
 ],
 "serie": {
@@ -29557,8 +29747,8 @@
 "stadio": "STADIO OLIMPICO",
 "citta": "Roma",
 "gol": {
-"roma": 3,
-"juventus": 12
+"roma": 4,
+"juventus": 13
 },
 "marcatori": [
 "its_francescaa._",
@@ -29575,7 +29765,9 @@
 "elenapautasso",
 "antoniociuferri",
 "darrigo.francesco",
-"mosca_0119"
+"mosca_0119",
+"alligator.520041",
+"saligu.15"
 ],
 "inizio": "2026-11-29T13:08+01:00",
 "fine": "2026-11-30T12:30+01:00"
@@ -31229,7 +31421,7 @@
 "sq": "milan"
 },
 "alligator.520041": {
-"g": 1,
+"g": 2,
 "sq": "juventus"
 },
 "lelelip3": {
@@ -31379,6 +31571,10 @@
 "mosca_0119": {
 "g": 1,
 "sq": "juventus"
+},
+"saligu.15": {
+"g": 1,
+"sq": "roma"
 }
 }
 },
