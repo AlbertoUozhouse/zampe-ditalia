@@ -877,6 +877,7 @@
 "5cfd9bfec330afb1",
 "5d279734f84cad30",
 "5d476eba8076e4fd",
+"5d776e7a3dae45b0",
 "5d7c8b7706eed4e4",
 "5d8341a314cc44b2",
 "5dbead7b7743c701",
@@ -2396,7 +2397,16 @@
 "ffd691c69733657e",
 "ffda5e1b67b21e46"
 ],
-"in_attesa": [],
+"in_attesa": [
+{
+"igsid": "1396843199099743",
+"url": [
+"https://zampeditalia.it/cartoline/25b5df8a110bcb77.png",
+"https://zampeditalia.it/cartoline/c711969c1593f333.png"
+],
+"t": 1795941410.2000203
+}
+],
 "storie_v1": true,
 "grazie_v1": true,
 "storie_nostre": {
