@@ -4342,6 +4342,7 @@
 "18035184506857552",
 "18035222081905148",
 "18035230082672248",
+"18035255696681327",
 "18035406233671290",
 "18035414228667734",
 "18035426720904637",
@@ -13425,7 +13426,6 @@
 "18798213136033257"
 ],
 "risposte": [
-1795950515.153899,
 1795951471.439012
 ],
 "bonus": {
@@ -29444,26 +29444,18 @@
 },
 "campionato": {
 "partita": {
-"giornata": 7,
+"giornata": 8,
 "a": "roma",
-"b": "inter",
+"b": "juventus",
 "stadio": "STADIO OLIMPICO",
 "citta": "Roma",
 "gol": {
-"roma": 2,
-"inter": 5
+"roma": 0,
+"juventus": 0
 },
-"marcatori": [
-"leonardo_socco",
-"cicc.iomodugno",
-"ambro.170",
-"_trauma_06",
-"memesgsuergiu",
-"fra.poli12",
-"_davide_siragusa_"
-],
-"inizio": "2026-11-27T13:03+01:00",
-"fine": "2026-11-29T12:30+01:00"
+"marcatori": [],
+"inizio": "2026-11-29T13:08+01:00",
+"fine": "2026-11-30T12:30+01:00"
 },
 "giocate": [
 {
@@ -29519,17 +29511,26 @@
 "gb": 13,
 "stadio": "STADIO DI TORINO",
 "fine": "2026-11-27T12:30+01:00"
+},
+{
+"giornata": 7,
+"a": "roma",
+"b": "inter",
+"ga": 2,
+"gb": 5,
+"stadio": "STADIO OLIMPICO",
+"fine": "2026-11-29T12:30+01:00"
 }
 ],
 "classifica": {
 "inter": {
-"pt": 6,
-"g": 2,
-"v": 2,
+"pt": 9,
+"g": 3,
+"v": 3,
 "n": 0,
 "p": 0,
-"gf": 52,
-"gs": 45
+"gf": 57,
+"gs": 47
 },
 "milan": {
 "pt": 0,
@@ -29542,12 +29543,12 @@
 },
 "roma": {
 "pt": 3,
-"g": 2,
+"g": 3,
 "v": 1,
 "n": 0,
-"p": 1,
-"gf": 120,
-"gs": 87
+"p": 2,
+"gf": 122,
+"gs": 92
 },
 "lazio": {
 "pt": 0,
