@@ -1336,5 +1336,47 @@
   "esito": "5 follower in totale, 1.8 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (3) hanno una mediana di 4.1.",
   "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
   "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+ },
+ {
+  "id": "17995531611070253",
+  "file": "2026-11-21-2104-serie",
+  "formato": "serie",
+  "uscita": "2026-11-21T20:12:24+00:00",
+  "follower": 4,
+  "reach_7g": 1341,
+  "follower_ogni_1000": 3.0,
+  "mediana_simili": 3.2,
+  "simili": 4,
+  "scelte": {
+   "formato": "serie",
+   "apertura": "mappa",
+   "voce": true,
+   "gancio": "Ventisei giorni per trovare casa.",
+   "chiusura": "Domani: in tv o alexa al parco? Scrivi nei commenti: ogni commento lo avvicina a casa."
+  },
+  "esito": "4 follower in totale, 3.0 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (4) hanno una mediana di 3.2.",
+  "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
+  "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+ },
+ {
+  "id": "18090975158288177",
+  "file": "2026-11-22-1315-partita",
+  "formato": "partita",
+  "uscita": "2026-11-22T12:23:44+00:00",
+  "follower": 13,
+  "reach_7g": 2038,
+  "follower_ogni_1000": 6.4,
+  "mediana_simili": 3.1,
+  "simili": 4,
+  "scelte": {
+   "formato": "partita",
+   "apertura": "mappa",
+   "voce": true,
+   "gancio": "Finale allo Stadio Olimpico: Roma ventisei, Napoli 34! Tre punti al Napoli!",
+   "chiusura": "Ogni commento è un gol: scrivi forza Inter o forza Juventus, con città e nome del tuo cane. Si gioca fino a martedì alle dodici e trenta."
+  },
+  "esito": "13 follower in totale, 6.4 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (4) hanno una mediana di 3.1.",
+  "riprovare": "Riprovare: apertura «mappa», gancio «Finale allo Stadio Olimpico: Roma ventisei, Napoli 34! Tre punti al Napoli!», chiusura «Ogni commento è un gol: scrivi forza Inter o forza Juventus, con città e nome del tuo cane. Si gioca fino a martedì alle dodici e trenta.» (formato partita).",
+  "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
  }
 ]
