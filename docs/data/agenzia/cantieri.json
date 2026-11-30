@@ -1,135 +1,25 @@
 {
  "gioco": {
-  "idea": "Derby di Campanile a staffetta (Livorno-Cecina come primo derby)",
-  "come_funziona": "Due comuni vicini, scelti da coordinate e chilometri in motore/config.json (partenza: Livorno e Cecina, 32 km), si sfidano a turni dentro la Coppa delle Zampe. Ogni padrone di un comune gioca un turno di 'Pappa al volo' o 'Riporta il bastone' e passa il testimone al padrone del comune rivale. Il punteggio del derby si aggiorna sulla mappa con una linea che collega i due paesi. A fine giornata arriva il verdetto e il comune vincitore sorpassa l'altro in classifica.",
-  "primo_passo": "In motore/config.json aggiungere una coppia 'derby' (Livorno-Cecina) con id, coordinate e km. Poi, nel sito in docs/, creare una pagina o sezione derby che riusa i due minigiochi esistenti: ogni partita registra comune e punteggio, alterna i turni tra i due comuni e scrive il totale in un file JSON letto dalla mappa SVG, che disegna la linea tra i due punti e accende la luce del comune in testa.",
-  "come_misurarla": "Dopo 7 giorni: staffette di derby completate rispetto alle 10 staffette attuali della Coppa, quota di giocatori che tornano per un secondo derby, e follower ogni 1.000 account raggiunti dai reel di derby confrontati con la mediana di 29,0 (il testa a testa Livorno-Cecina con apertura 'video vero' è già a 39,1).",
+  "idea": "Staffetta di Campanile",
+  "come_funziona": "Due comuni vicini si sfidano in una staffetta a turni dentro la Coppa delle Zampe: ogni comune fa giocare un animale a 'Pappa al volo' o 'Riporta il bastone' e passa il testimone al comune avversario. Il risultato si aggiorna sul sito e sulla mappa con la luce del comune vincente, e il turno successivo si sblocca condividendo il codice del proprio campanile.",
+  "primo_passo": "Nel modulo della Coppa delle Zampe già esistente, aggiungere un file JSON con le coppie di comuni vicini presi da motore/config.json (es. Livorno-Cecina) e una funzione che registra il passaggio del testimone tra i due comuni.",
+  "come_misurarla": "Dopo 7 giorni: numero di staffette avviate e completate (oggi 0 su 537 sfide), quota di partecipanti che tornano per il turno successivo e follower guadagnati dai comuni coinvolti rispetto alla crescita media attuale.",
   "traccia": "gioco",
-  "aperto": "2026-11-20",
-  "scadenza": "2026-11-22",
-  "stato": "online",
-  "passi_proposti": [
-   {
-    "giorno": "2026-11-21",
-    "ruolo": "Giochi nuovi",
-    "passo": "Aggiungere in motore/config.json la coppia derby Livorno-Cecina (id, coordinate, 32 km), poi in docs/ creare la sezione derby che riusa 'Pappa al volo' e 'Riporta il bastone': ogni partita registra comune e punteggio, alterna i turni tra i due comuni e scrive il totale in un JSON letto dalla mappa SVG, che disegna la linea tra i due punti e accende la luce del comune in testa. Per uscire domani, versione ridotta: solo il derby Livorno-Cecina con turni alternati e linea sulla mappa, senza verdetto automatico né sorpasso in classifica.",
-    "file": [
-     "motore/config.json",
-     "docs/"
-    ],
-    "fatto_quando": "Dalla Coppa delle Zampe si può giocare un derby Livorno-Cecina a turni alternati, il punteggio totale compare sulla mappa con la linea tra i due comuni e la luce del comune in testa si accende, tutto pubblicato sul sito entro il 22 novembre."
-   },
-   {
-    "giorno": "2026-11-21",
-    "ruolo": "Meccaniche di gioco",
-    "passo": "Aggiungi in motore/config.json la coppia 'derby' Livorno-Cecina con id, coordinate e km (32), poi in docs/ crea la sezione derby che riusa 'Pappa al volo' e 'Riporta il bastone': ogni partita registra comune e punteggio, i turni alternano i due comuni e il totale viene scritto in un file JSON letto dalla mappa SVG, che disegna la linea tra i due paesi e accende la luce del comune in testa. Per uscire entro il 22 novembre, taglia alla versione minima: solo staffetta a turni con un gioco (Pappa al volo) e linea sulla mappa, senza verdetto automatico né sorpasso in classifica.",
-    "file": [
-     "motore/config.json",
-     "docs/derby.html",
-     "docs/derby.js",
-     "docs/mappa.svg"
-    ],
-    "fatto_quando": "Aprendo la sezione derby su Livorno-Cecina si vede la linea tra i due comuni, il punteggio di entrambi che si aggiorna dopo ogni turno a staffetta e la luce del comune in testa accesa sulla mappa, pubblicato sul sito entro il 22 novembre."
-   },
-   {
-    "giorno": "2026-11-21",
-    "ruolo": "Fattibilità tecnica",
-    "passo": "Creare in docs/ il modulo paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia la griglia di altitudine attorno al punto (circa 10 km) e la trasforma in PlaneGeometry con i vertici alzati; collegarlo al tocco su Livorno nella mappa esistente e pubblicare. Per uscire domani con una versione ridotta: solo Livorno, terreno 3D con animale fisso, senza rotazione né foto dei follower.",
-    "file": [
-     "docs/paese3d.js",
-     "motore/config.json",
-     "docs/"
-    ],
-    "fatto_quando": "Toccando Livorno sulla mappa pubblicata sul sito si apre la scena 3D con il rilievo reale e lo sprite dell'animale acceso sul punto esatto del comune, online entro il 21 novembre."
-   },
-   {
-    "giorno": "2026-11-22",
-    "ruolo": "Giochi nuovi",
-    "passo": "Aggiungi in motore/config.json la coppia derby Livorno-Cecina (id, coordinate, 32 km), poi crea in docs/ una sezione derby che riusa 'Pappa al volo': ogni partita registra comune e punteggio, i turni alternano i due comuni e il totale viene scritto in un JSON letto dalla mappa SVG che disegna la linea tra i due paesi. Per uscire domani, taglia alla versione minima: derby a turni con un solo gioco, linea sulla mappa e luce del comune in testa, senza verdetto automatico né sorpasso in classifica.",
-    "file": [
-     "motore/config.json",
-     "docs/derby.html",
-     "docs/derby.js",
-     "docs/mappa.svg"
-    ],
-    "fatto_quando": "Dalla Coppa delle Zampe si gioca un derby Livorno-Cecina a turni alternati, il punteggio di entrambi si aggiorna sulla mappa con la linea tra i due comuni e la luce del comune in testa acceso, pubblicato sul sito entro il 22 novembre."
-   },
-   {
-    "giorno": "2026-11-22",
-    "ruolo": "Meccaniche di gioco",
-    "passo": "Aggiungi in motore/config.json la coppia 'derby' Livorno-Cecina con id, coordinate e 32 km, poi in docs/ crea la versione minima del derby: una staffetta a turni con 'Pappa al volo' che aggiorna il punteggio di entrambi i comuni e disegna la linea tra i due punti sulla mappa SVG, accendendo la luce del comune in testa. Taglia subito verdetto automatico e sorpasso in classifica, che restano per dopo.",
-    "file": [
-     "motore/config.json",
-     "docs/derby.html",
-     "docs/derby.js",
-     "docs/mappa.svg"
-    ],
-    "fatto_quando": "Aprendo la sezione derby su Livorno-Cecina si vede la linea tra i due comuni, il punteggio di entrambi si aggiorna dopo ogni turno e la luce del comune in testa si accende sulla mappa, pubblicato sul sito entro il 22 novembre."
-   },
-   {
-    "giorno": "2026-11-22",
-    "ruolo": "Fattibilità tecnica",
-    "passo": "Partire dal derby Livorno-Cecina con la versione minima: in motore/config.json aggiungere la coppia 'derby' (id, coordinate, 32 km) e in docs/ creare derby.html e derby.js dove due turni di 'Pappa al volo' alternati tra i due comuni aggiornano un totale salvato in JSON, letto dalla mappa SVG che disegna la linea tra i due punti e accende la luce del comune in testa. Verdetto automatico e sorpasso in classifica restano fuori, per dopo.",
-    "file": [
-     "motore/config.json",
-     "docs/derby.html",
-     "docs/derby.js",
-     "docs/mappa.svg"
-    ],
-    "fatto_quando": "Aprendo la sezione derby su Livorno-Cecina si vedono la linea tra i due comuni, il punteggio di entrambi che si aggiorna dopo ogni turno alternato e la luce del comune in testa accesa sulla mappa, il tutto pubblicato sul sito entro il 22 novembre."
-   }
-  ],
-  "aggiornato": "2026-11-22",
-  "nota": "I rigori delle Zampe, il gioco del Campionato (zampeditalia.it/rigori.html, primo nella pagina Giochi): scegli la squadra, il tuo animale tira i rigori nello stadio coi colori della tua squadra, in porta un gatto nero che si tuffa e diventa più bravo a ogni gol; 3 parate e finisce. Codice per la classifica dei giochi (RIGORI 12 XY), sfida agli amici, e a fine partita l'invito a segnare un gol vero nel Campionato: «scrivi forza <squadra> sotto il reel di oggi».",
-  "online_dal": "2026-11-22"
+  "aperto": "2026-11-30",
+  "scadenza": "2026-12-02",
+  "stato": "da costruire",
+  "passi_proposti": []
  },
  "reel": {
-  "idea": "Il Reel del Campanile Vero: il reel si apre con un video reale del comune, con voce che dice nome e città, e solo dopo si accende la luce sulla mappa",
-  "come_funziona": "Il reel parte da un video vero girato con il SÌ del follower (una piazza, il porto o la piazza del paese), con la voce sintetica già in uso che dice il nome dell'animale e la città. Dopo qualche secondo il video si stringe su un punto riconoscibile e sfuma sulla mappa SVG, dove la luce si accende sul comune giusto. La chiusura è «seguici e scopri se tocca al tuo animale». Il formato «questa_luce» con apertura «video vero» e voce, già sopra la mediana con Damon (14,3) e Nina (11,1), diventa il modello di tutti i reel.",
-  "primo_passo": "Partire dal caso già approvato, Damon a Massa. 1) In motore/config.json leggere le coordinate di Massa e agganciarle all'ID del video del follower. 2) Esportare dalla mappa SVG in docs/ un fotogramma finale con la luce su quelle coordinate. 3) Scrivere uno script (ffmpeg) che unisce il video vero con la voce sintetica sopra, una dissolvenza di circa 1 secondo e il fotogramma della mappa tenuto 6-8 secondi. 4) Ripetere lo stesso script con Nina a Luino per verificare che funzioni su un secondo comune prima di renderlo il modello standard.",
-  "come_misurarla": "Dopo 7 giorni: follower ogni 1.000 account raggiunti dei reel «questa_luce» con apertura «video vero», confrontati con la mediana attuale dei simili (11,1) e con la soglia di Damon (14,3). In più, la quota di reach che arriva da chi non ci segue ancora.",
+  "idea": "Il Reel della Partita Vera",
+  "come_funziona": "Il reel si apre con 4-6 secondi della ripresa reale di un cane del comune (video già ottenuto col SÌ del follower), poi arriva la luce sulla mappa e il gancio sul risultato reale della partita di Serie A. Il risultato viene mostrato come tabellone a due squadre, con la luce del comune che si accende dal lato della squadra in vantaggio. Si stacca subito sul video vero, senza ripetere la mappa in apertura.",
+  "primo_passo": "Montare il primo reel prendendo il video del cane già autorizzato dalla cartella dei consensi, tagliandolo a 4-6 secondi e collegandolo alla schermata della mappa SVG in docs/mappa.svg, con la musica già in uso.",
+  "come_misurarla": "Dopo 7 giorni: follower ogni 1.000 account raggiunti, confrontato con la mediana dei reel partita (3,1) e con il 6,4 del reel del 22/11; e numero di commenti con squadra e nome del cane rispetto ai 170 del reel partita precedente.",
   "traccia": "reel",
-  "aperto": "2026-11-21",
-  "scadenza": "2026-11-23",
-  "stato": "online",
-  "passi_proposti": [
-   {
-    "giorno": "2026-11-22",
-    "ruolo": "Nuovi stili di reel",
-    "passo": "Partire dal caso approvato di Damon a Massa: in motore/config.json recuperare le coordinate di Massa e collegarle all'ID del video del follower, poi esportare dalla mappa SVG un fotogramma finale con la luce acceso su quel punto. Per uscire domani, versione ridotta: un solo reel con Damon a Massa, video vero, voce sintetica e fotogramma della mappa, senza ripetere lo script su Nina.",
-    "file": [
-     "motore/config.json",
-     "docs/mappa.svg",
-     "reel/"
-    ],
-    "fatto_quando": "Esiste un reel pubblicato di Damon a Massa che si apre col video reale e la voce, sfuma sulla mappa con la luce accesa su Massa e chiude con l'invito a seguire, online entro il 23 novembre."
-   },
-   {
-    "giorno": "2026-11-22",
-    "ruolo": "Riprese e montaggio diversi",
-    "passo": "Partire dal caso approvato di Damon a Massa: in motore/config.json recuperare le coordinate di Massa e collegarle all'ID del video vero del follower, poi esportare da docs/ mappa.svg un fotogramma finale con la luce accesa su quel punto. Per uscire domani con una versione più piccola, fare un solo reel (Damon) con video, voce sintetica, dissolvenza di 1 secondo e fotogramma della mappa tenuto 6-8 secondi, senza ripetere il modello su Nina a Luino.",
-    "file": [
-     "motore/config.json",
-     "docs/mappa.svg",
-     "reel/"
-    ],
-    "fatto_quando": "Il reel di Damon a Massa è esportato nella cartella reel/ con video vero, voce sintetica e passaggio alla mappa con la luce accesa su Massa, ed è pubblicato entro il 23 novembre."
-   },
-   {
-    "giorno": "2026-11-22",
-    "ruolo": "Suono e musica nuovi",
-    "passo": "Partire dal caso approvato di Damon a Massa: in motore/config.json leggere le coordinate di Massa e agganciarle all'ID del video vero del follower, poi esportare dalla mappa SVG un fotogramma finale con la luce accesa su quel punto. Per uscire domani, versione ridotta: un solo reel con il video di Damon, voce sintetica e il fotogramma della mappa tenuto 6-8 secondi, senza ripetere lo script su Luino.",
-    "file": [
-     "motore/config.json",
-     "docs/mappa.svg",
-     "reel/"
-    ],
-    "fatto_quando": "Il file del reel di Damon a Massa esiste in reel/, si apre con il video vero e la voce sintetica, sfuma sulla mappa con la luce accesa su Massa e la chiusura «seguici e scopri se tocca al tuo animale», pubblicato entro il 23 novembre."
-   }
-  ],
-  "aggiornato": "2026-11-23",
-  "nota": "La regia del cartone (23/11): nei reel di Paolino il calendario a strappo (il foglio di ieri si gira e vola via, sotto il numero di oggi, anche il contatore in alto cambia) e in tutte le scene a cartone (Paolino e Campionato) una telecamera che si muove (avvicinamento, carrellate, allontanamento) e fa un colpo di zoom su BAU!, GOL!, svenimenti. Si vede stasera alle 21 e domani alle 13.",
-  "online_dal": "2026-11-23"
+  "aperto": "2026-11-30",
+  "scadenza": "2026-12-02",
+  "stato": "da costruire",
+  "passi_proposti": []
  },
  "realismo": {
   "idea": "Il Paese in Tasca 3D: Livorno in rilievo reale",
@@ -140,6 +30,140 @@
   "aperto": "2026-11-22",
   "scadenza": "2026-11-24",
   "stato": "da costruire",
-  "passi_proposti": []
+  "passi_proposti": [
+   {
+    "giorno": "2026-11-30",
+    "ruolo": "Realismo degli animali",
+    "passo": "Ridurre il cantiere alla sola scena statica: creare docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia da docs/ (o dalla griglia di altitudine già usata per mappa.svg) un quadrato di circa 10 km, lo trasforma in una PlaneGeometry con vertici alzati e aggiunge lo sprite dell'animale nel punto del comune, senza ancora collegare tutti i comuni né la ripresa per i reel. Poi agganciare solo Livorno al tocco già presente in docs/mappa.svg e verificare su telefono.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa si apre la scena 3D con il rilievo ruotabile col dito e lo sprite dell'animale visibile sul punto del comune, funzionante su telefono senza errori in console."
+   },
+   {
+    "giorno": "2026-11-30",
+    "ruolo": "Realismo della mappa e del 3D",
+    "passo": "Tagliare il cantiere per uscire domani: niente rilievo 10 km né navigazione, solo una scena three.js statica su Livorno con un piano alzato dai dati di altitudine già in motore/ e lo sprite SVG dell'animale sul punto del comune, aperta dal tocco su Livorno in docs/mappa.svg. Il modulo docs/paese3d.js si limita a leggere le coordinate di Livorno da motore/config.json e a generare la PlaneGeometry dal ritaglio, senza gestire altri comuni.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, e la scena gira fluida su un telefono reale (verificato su almeno un dispositivo)."
+   },
+   {
+    "giorno": "2026-11-30",
+    "ruolo": "Esperimenti misurabili",
+    "passo": "Tagliare il cantiere per uscire con una scena statica su Livorno: creare docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia un quadrato di circa 10 km dalla griglia di altitudine già usata per mappa.svg, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del comune, agganciato solo al tocco di Livorno in docs/mappa.svg. Niente altri comuni, niente rotazione avanzata né ripresa per i reel.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena gira fluida su un telefono reale e non compaiono errori in console."
+   },
+   {
+    "giorno": "2026-11-30",
+    "ruolo": "Animali in 3D",
+    "passo": "Tagliare il cantiere alla sola scena statica di Livorno: creare docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ricava da mappa.svg o dalla griglia di altitudine già usata un quadrato di circa 10 km, lo trasforma in una PlaneGeometry con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del comune, senza ancora rotazione con dito su più comuni né la ripresa per i reel; poi agganciare solo Livorno al tocco già presente in docs/mappa.svg e provare su telefono.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena gira col dito e funziona su un telefono reale senza errori in console."
+   },
+   {
+    "giorno": "2026-11-30",
+    "ruolo": "Paesi e piazze in 3D",
+    "passo": "Tagliare il cantiere per uscire entro la scadenza: niente rilievo di 10 km né navigazione, solo una scena three.js statica di Livorno con un piano alzato dai dati di altitudine già in motore/ e lo sprite SVG dell'animale sul punto del comune. Creare docs/paese3d.js che legge le coordinate di Livorno da motore/config.json e genera la PlaneGeometry dal ritaglio, poi agganciarlo solo al tocco su Livorno in docs/mappa.svg.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, e la scena gira fluida su un telefono reale senza errori in console."
+   },
+   {
+    "giorno": "2026-11-30",
+    "ruolo": "Rilievo e terreno veri",
+    "passo": "Tagliare il cantiere al minimo per uscire domani: creare docs/paese3d.js che legge da motore/config.json le coordinate di Livorno, ricava dalla griglia di altitudine già usata per mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry con vertici alzati e aggiunge lo sprite SVG dell'animale nel punto del comune. Nessun altro comune, nessuna ripresa per i reel: solo la scena statica aperta dal tocco su Livorno in docs/mappa.svg.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena gira col dito su un telefono reale senza errori in console."
+   },
+   {
+    "giorno": "2026-11-30",
+    "ruolo": "Luci della notte in 3D",
+    "passo": "Tagliare il cantiere alla sola scena statica di Livorno: creare docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata per mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del comune. Agganciare solo Livorno al tocco già presente in docs/mappa.svg, senza ancora gestire altri comuni né la ripresa per i reel.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo ruotabile col dito e lo sprite dell'animale sul punto del comune, funzionante su un telefono reale senza errori in console."
+   },
+   {
+    "giorno": "2026-11-30",
+    "ruolo": "Materiali e texture",
+    "passo": "Tagliare il cantiere alla sola scena statica di Livorno: creare docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata per mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale nel punto del comune, poi aggancia solo Livorno al tocco già presente in docs/mappa.svg. Niente altri comuni, niente navigazione, niente ripresa per i reel: quella resta per una versione successiva.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena gira con il dito in modo fluido su un telefono reale e la console non mostra errori."
+   },
+   {
+    "giorno": "2026-11-30",
+    "ruolo": "Camere e inquadrature 3D",
+    "passo": "Tagliare il cantiere per uscire domani: creare docs/paese3d.js con una sola scena three.js statica su Livorno, che legge le coordinate da motore/config.json, ritaglia un quadrato di circa 10 km dalla griglia di altitudine già in motore/ e lo trasforma in una PlaneGeometry con vertici alzati, aggiungendo lo sprite SVG dell'animale sul punto del comune. Il tocco su Livorno in docs/mappa.svg apre solo questa scena; niente altri comuni, niente navigazione, niente ripresa per i reel.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena ruota col dito in modo fluido su un telefono reale e non ci sono errori in console."
+   },
+   {
+    "giorno": "2026-11-30",
+    "ruolo": "Animazioni 3D",
+    "passo": "Tagliare il cantiere per uscire domani: creare docs/paese3d.js con una sola scena three.js statica su Livorno, che legge le coordinate da motore/config.json, ricava dalla griglia di altitudine già usata per mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry con vertici alzati e vi aggiunge lo sprite SVG dell'animale sul punto del comune. Il tocco su Livorno in docs/mappa.svg apre solo questa scena; nessun altro comune, nessuna ripresa per i reel.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena ruota col dito e funziona su un telefono reale senza errori in console."
+   },
+   {
+    "giorno": "2026-11-30",
+    "ruolo": "Scene 3D per i reel",
+    "passo": "Tagliare il cantiere alla scena statica di Livorno: creare docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia un quadrato di circa 10 km dalla griglia di altitudine già usata per mappa.svg, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del comune, agganciato solo al tocco di Livorno in docs/mappa.svg. Niente altri comuni, niente rotazione avanzata né ripresa per i reel.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena gira col dito su un telefono reale e non compaiono errori in console."
+   },
+   {
+    "giorno": "2026-11-30",
+    "ruolo": "3D leggero sul telefono",
+    "passo": "Tagliare il cantiere alla sola scena statica di Livorno: creare docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ricava dalla griglia di altitudine già usata per mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry con vertici alzati e aggiunge lo sprite SVG dell'animale nel punto del comune. Nessun altro comune e nessuna ripresa per i reel: agganciare solo Livorno al tocco già presente in docs/mappa.svg e provare su telefono.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena gira col dito su un telefono reale senza errori in console."
+   }
+  ],
+  "in_ritardo": true
  }
 }

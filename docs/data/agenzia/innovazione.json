@@ -172,5 +172,27 @@
    "come_misurarla": "Dopo 7 giorni: quota di visitatori della mappa che toccano un comune e aprono la scena 3D (aperture / visite alla mappa), tempo medio passato sulla scena, quota di utenti che aprono più di un comune e quota di ritorni il giorno dopo. Per l'eventuale ripresa nei reel: follower ogni 1.000 account raggiunti, confrontati con la mediana attuale dei simili (11,1)."
   },
   "perche": "Tutte le proposte convergono sulla stessa idea, che usa solo ciò che abbiamo già (config.json, dati di altitudine, three.js, sprite SVG), parte da Livorno con un solo modulo e offre un motivo concreto per toccare, condividere e tornare, quindi seguire."
+ },
+ {
+  "giorno": "2026-11-30",
+  "gioco": {
+   "idea": "Staffetta di Campanile",
+   "come_funziona": "Due comuni vicini si sfidano in una staffetta a turni dentro la Coppa delle Zampe: ogni comune fa giocare un animale a 'Pappa al volo' o 'Riporta il bastone' e passa il testimone al comune avversario. Il risultato si aggiorna sul sito e sulla mappa con la luce del comune vincente, e il turno successivo si sblocca condividendo il codice del proprio campanile.",
+   "primo_passo": "Nel modulo della Coppa delle Zampe già esistente, aggiungere un file JSON con le coppie di comuni vicini presi da motore/config.json (es. Livorno-Cecina) e una funzione che registra il passaggio del testimone tra i due comuni.",
+   "come_misurarla": "Dopo 7 giorni: numero di staffette avviate e completate (oggi 0 su 537 sfide), quota di partecipanti che tornano per il turno successivo e follower guadagnati dai comuni coinvolti rispetto alla crescita media attuale."
+  },
+  "reel": {
+   "idea": "Il Reel della Partita Vera",
+   "come_funziona": "Il reel si apre con 4-6 secondi della ripresa reale di un cane del comune (video già ottenuto col SÌ del follower), poi arriva la luce sulla mappa e il gancio sul risultato reale della partita di Serie A. Il risultato viene mostrato come tabellone a due squadre, con la luce del comune che si accende dal lato della squadra in vantaggio. Si stacca subito sul video vero, senza ripetere la mappa in apertura.",
+   "primo_passo": "Montare il primo reel prendendo il video del cane già autorizzato dalla cartella dei consensi, tagliandolo a 4-6 secondi e collegandolo alla schermata della mappa SVG in docs/mappa.svg, con la musica già in uso.",
+   "come_misurarla": "Dopo 7 giorni: follower ogni 1.000 account raggiunti, confrontato con la mediana dei reel partita (3,1) e con il 6,4 del reel del 22/11; e numero di commenti con squadra e nome del cane rispetto ai 170 del reel partita precedente."
+  },
+  "realismo": {
+   "idea": "",
+   "come_funziona": "",
+   "primo_passo": "",
+   "come_misurarla": ""
+  },
+  "perche": "La Staffetta di Campanile trasforma la mappa in una sfida concreta tra paesi vicini, e il Reel della Partita Vera riusa un formato già sopra la mediana, quindi entrambe le idee possono partire subito con il materiale esistente."
  }
 ]

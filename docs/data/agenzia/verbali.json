@@ -1378,5 +1378,68 @@
   "esito": "13 follower in totale, 6.4 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (4) hanno una mediana di 3.1.",
   "riprovare": "Riprovare: apertura «mappa», gancio «Finale allo Stadio Olimpico: Roma ventisei, Napoli 34! Tre punti al Napoli!», chiusura «Ogni commento è un gol: scrivi forza Inter o forza Juventus, con città e nome del tuo cane. Si gioca fino a martedì alle dodici e trenta.» (formato partita).",
   "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+ },
+ {
+  "id": "18122803394060715",
+  "file": "2026-11-22-2111-serie",
+  "formato": "serie",
+  "uscita": "2026-11-22T20:19:20+00:00",
+  "follower": 4,
+  "reach_7g": 1337,
+  "follower_ogni_1000": 3.0,
+  "mediana_simili": 3.1,
+  "simili": 6,
+  "scelte": {
+   "formato": "serie",
+   "apertura": "mappa",
+   "voce": true,
+   "gancio": "Venticinque giorni per trovare casa.",
+   "chiusura": "Domani: alexa al parco o micia? Scrivi nei commenti: ogni commento lo avvicina a casa."
+  },
+  "esito": "4 follower in totale, 3.0 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (6) hanno una mediana di 3.1.",
+  "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
+  "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+ },
+ {
+  "id": "18030101225704808",
+  "file": "2026-11-23-1314-coppa_verdetto",
+  "formato": "coppa_verdetto",
+  "uscita": "2026-11-23T12:21:35+00:00",
+  "follower": 4,
+  "reach_7g": 551,
+  "follower_ogni_1000": 7.3,
+  "mediana_simili": 1.3,
+  "simili": 1,
+  "scelte": {
+   "formato": "coppa_verdetto",
+   "apertura": "mappa",
+   "voce": true,
+   "gancio": "Verdetto della Coppa delle Zampe: vince Roma, 59 a 6 contro Torino!",
+   "chiusura": "Da oggi si riparte. La tua città vuole la Coppa? Scrivi città e nome!"
+  },
+  "esito": "4 follower in totale, 7.3 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (1) hanno una mediana di 1.3.",
+  "riprovare": "Riprovare: apertura «mappa», gancio «Verdetto della Coppa delle Zampe: vince Roma, 59 a 6 contro Torino!», chiusura «Da oggi si riparte. La tua città vuole la Coppa? Scrivi città e nome!» (formato coppa_verdetto).",
+  "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+ },
+ {
+  "id": "18103558892636096",
+  "file": "2026-11-23-2108-serie",
+  "formato": "serie",
+  "uscita": "2026-11-23T20:18:48+00:00",
+  "follower": 2,
+  "reach_7g": 599,
+  "follower_ogni_1000": 3.3,
+  "mediana_simili": 3.0,
+  "simili": 6,
+  "scelte": {
+   "formato": "serie",
+   "apertura": "mappa",
+   "voce": true,
+   "gancio": "Ventiquattro giorni per trovare casa.",
+   "chiusura": "Prossima puntata: micia o festa in piazza? Scrivi MICIA o PIAZZA nei commenti."
+  },
+  "esito": "2 follower in totale, 3.3 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (6) hanno una mediana di 3.0.",
+  "riprovare": "Riprovare: apertura «mappa», gancio «Ventiquattro giorni per trovare casa.», chiusura «Prossima puntata: micia o festa in piazza? Scrivi MICIA o PIAZZA nei commenti.» (formato serie).",
+  "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
  }
 ]

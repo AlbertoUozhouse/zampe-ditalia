@@ -1,0 +1,143 @@
+{
+ "id": "crescita-2026-11-30",
+ "formato": "crescita del giorno",
+ "modalita": "operativa",
+ "inizio": "2026-11-30T20:34:26+00:00",
+ "stato": "fatto",
+ "scambi": [
+  {
+   "t": "2026-11-30T20:34:26+00:00",
+   "da": "crescita-10",
+   "a": "crescita-1",
+   "tipo": "nota",
+   "testo": "Si parte dai numeri veri degli ultimi 12 reel organici e dai verbali dei 7 giorni."
+  },
+  {
+   "t": "2026-11-30T20:34:29+00:00",
+   "da": "crescita-2",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Nei 7 giorni, il reel partita del 22 novembre (Roma-Napoli, 6,4 follower ogni 1.000 account, 13 follower) è il migliore: sopra la mediana dei simili (3,1). Il partita del 19 novembre (4,1 contro mediana 7,6) e i serie (3,8, 2,1, 3,0, 3,3 contro mediane 3,0–5,4) restano sotto o in linea. Il coppa_verdetto del 23 novembre rende 7,3 su una base di soli 551 account raggiunti, quindi con un campione tr",
+   "dati": {
+    "osservazione": "Nei 7 giorni, il reel partita del 22 novembre (Roma-Napoli, 6,4 follower ogni 1.000 account, 13 follower) è il migliore: sopra la mediana dei simili (3,1). Il partita del 19 novembre (4,1 contro mediana 7,6) e i serie (3,8, 2,1, 3,0, 3,3 contro mediane 3,0–5,4) restano sotto o in linea. Il coppa_verdetto del 23 novembre rende 7,3 su una base di soli 551 account raggiunti, quindi con un campione troppo piccolo per concludere. Nei reel recenti (21–30 novembre) il rendimento è basso: il 27 novembre risulta -1 follower, il 28 novembre 0, e il 30 novembre il dato è mancante. Il finale di partita più efficace è stato quello che chiude con un invito a commentare con città e nome del cane, con 264 commenti sul primo del 21 novembre, ma i commenti non si sono tradotti in follower in modo proporzionale.",
+    "proposta": "Domani ripeti il formato partita con apertura «mappa» e il gancio con il risultato più netto e il nome della squadra vincente, come nel reel del 22 novembre. Mantieni la chiusura con l'invito a commentare con città e nome del cane, perché nei dati ha generato il maggior numero di commenti. Evita la chiusura generica «CITTÀ E NOME DEL TUO CANE», usata il 27 novembre con esito negativo. Non ripetere i serie con gancio sui giorni per trovare casa: sono sotto la mediana in quasi tutti i casi.",
+    "gancio": "Finale allo Stadio Olimpico: Roma ventisei, Napoli 34! Tre punti al Napoli!"
+   }
+  },
+  {
+   "t": "2026-11-30T20:34:29+00:00",
+   "da": "crescita-3",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il segnale più forte è il reel del 22/11 (partita, Roma-Napoli): 6.4 follower ogni 1.000 account raggiunti a 7 giorni (13 follower su 2.038 reach), contro una mediana di 3.1 per i reel partita simili (4 reel). Anche il verdetto della Coppa del 23/11 fa 7.3 ogni 1.000 (4 follower su 551 reach), ma il campione è di un solo reel simile e con reach basso, quindi pesa poco. Al contrario, il reel partit",
+   "dati": {
+    "osservazione": "Il segnale più forte è il reel del 22/11 (partita, Roma-Napoli): 6.4 follower ogni 1.000 account raggiunti a 7 giorni (13 follower su 2.038 reach), contro una mediana di 3.1 per i reel partita simili (4 reel). Anche il verdetto della Coppa del 23/11 fa 7.3 ogni 1.000 (4 follower su 551 reach), ma il campione è di un solo reel simile e con reach basso, quindi pesa poco. Al contrario, il reel partita del 27/11 (Juventus-Milan) ha generato -1 follower e -0.8 ogni 1.000, e i reel serie restano stabili intorno a 3.0 ogni 1.000 (ripetono quasi sempre la stessa apertura «mappa» e lo stesso schema di chiusura con domanda).",
+    "proposta": "Riprovare la struttura del reel del 22/11 (formato partita, apertura mappa, gancio con risultato e vincitore, chiusura con invito a commentare con squadra e nome del cane), ma cambiando il gancio con un risultato diverso per evitare la ripetizione. Evitare la chiusura generica «CITTÀ E NOME DEL TUO CANE», che nel reel del 27/11 non ha dato risultati. Per le serie, variare l'apertura: l'unica apertura usata è «mappa» in tutti i reel, quindi non sappiamo se altre aperture funzionino meglio; è un test da fare.",
+    "gancio": "Finale allo Stadio Olimpico: Roma 2, Napoli 1! Tre punti alla Roma!"
+   }
+  },
+  {
+   "t": "2026-11-30T20:34:29+00:00",
+   "da": "crescita-4",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Nei verbali a 7 giorni i reel del 22/11 (partita, gancio «Finale allo Stadio Olimpico: Roma ventisei, Napoli 34!») fanno 6,4 follower ogni 1.000 account raggiunti contro una mediana di 3,1 per i reel simili; il reel della Coppa del 23/11 fa 7,3 contro 1,3. All'opposto il reel partita del 19/11 (gancio su San Siro) fa 4,1 contro 7,6 e va riprovato solo se cambiato. Nei dati di 6 reel del 27/11-30/1",
+   "dati": {
+    "osservazione": "Nei verbali a 7 giorni i reel del 22/11 (partita, gancio «Finale allo Stadio Olimpico: Roma ventisei, Napoli 34!») fanno 6,4 follower ogni 1.000 account raggiunti contro una mediana di 3,1 per i reel simili; il reel della Coppa del 23/11 fa 7,3 contro 1,3. All'opposto il reel partita del 19/11 (gancio su San Siro) fa 4,1 contro 7,6 e va riprovato solo se cambiato. Nei dati di 6 reel del 27/11-30/11 la crescita è bassa o negativa (-0,8, 0,0, 3,2): il formato partita con chiusura «Ogni commento è un gol» non regge da solo. I follower nel progetto sono 2.176 a fronte di 3.207 luci, dato non direttamente confrontabile con i verbali.",
+    "proposta": "Domani riprovare il formato partita con apertura mappa e gancio sul risultato dell'Olimpico, cambiando però la chiusura: invece di chiedere «forza Roma o forza Juventus», chiedere città e nome del cane per ricevere una risposta concreta, e tenere la serie con gancio numerico. Evitare di ripetere la chiusura «Ogni commento è un gol», che nei verbali non ha portato follower. Il dato del 30/11 sulla Coppa non ha follower disponibili, quindi non lo si usa come riferimento.",
+    "gancio": "Finale allo Stadio Olimpico: Roma ventisei, Napoli 34! Tre punti al Napoli!"
+   }
+  },
+  {
+   "t": "2026-11-30T20:34:30+00:00",
+   "da": "crescita-5",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il formato «partita» è quello che porta più reach e commenti, ma il rendimento in follower è irregolare: il reel del 22/11 (partita, gancio «Roma ventisei, Napoli 34!») ha 13 follower ogni 1.000 account raggiunti a 7 giorni, contro una mediana dei simili di 3.1, mentre quello del 27/11 ha registrato -1 follower (-0.8 ogni 1.000). Il formato «serie» è costante intorno a 3 follower ogni 1.000 (media",
+   "dati": {
+    "osservazione": "Il formato «partita» è quello che porta più reach e commenti, ma il rendimento in follower è irregolare: il reel del 22/11 (partita, gancio «Roma ventisei, Napoli 34!») ha 13 follower ogni 1.000 account raggiunti a 7 giorni, contro una mediana dei simili di 3.1, mentre quello del 27/11 ha registrato -1 follower (-0.8 ogni 1.000). Il formato «serie» è costante intorno a 3 follower ogni 1.000 (mediana simili 3.0-5.4), con reach basso ma stabile. Il formato «coppa_verdetto» del 23/11 ha 7.3 ogni 1.000 contro una mediana di 1.3, ma su soli 551 account raggiunti, quindi il campione è troppo piccolo per concluderne qualcosa. Tutte le aperture sono «mappa», quindi non c'è variazione da confrontare su questo fronte; per il reel del 30/11 il dato follower non è disponibile (null).",
+    "proposta": "Per domani: ripetere la struttura partita del 22/11 (apertura mappa, gancio con punteggio e vincitore, chiusura con invito a scrivere città e nome del cane) perché è l'unico caso sopra mediana con volume sufficiente, ma cambiare la squadra inserita nel gancio e nella chiusura per verificare se il risultato dipende dal contenuto o dal caso. Evitare di riprovare la chiusura generica «CITTÀ E NOME DEL TUO CANE» del 27/11, che è coincisa con un calo di follower. Per i reel serie, mantenere il formato ma provare un'apertura diversa dalla mappa, dato che tutte le aperture finora sono identiche.",
+    "gancio": "Finale allo Stadio Olimpico: Roma 2, Napoli 1! Chi vince domani?"
+   }
+  },
+  {
+   "t": "2026-11-30T20:34:33+00:00",
+   "da": "crescita-6",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il formato partita con gancio sul risultato e chiusura «scrivi forza X o forza Y, con città e nome del tuo cane» è quello che ha prodotto più follower sul reach: il reel del 22/11 (partita) ha portato 13 follower, 6.4 ogni 1.000 account raggiunti a 7 giorni, contro una mediana di 3.1 dei reel partita simili (4 reel). Il reel del 21/11 (partita) ha portato 5 follower (1.8 ogni 1.000) contro una med",
+   "dati": {
+    "osservazione": "Il formato partita con gancio sul risultato e chiusura «scrivi forza X o forza Y, con città e nome del tuo cane» è quello che ha prodotto più follower sul reach: il reel del 22/11 (partita) ha portato 13 follower, 6.4 ogni 1.000 account raggiunti a 7 giorni, contro una mediana di 3.1 dei reel partita simili (4 reel). Il reel del 21/11 (partita) ha portato 5 follower (1.8 ogni 1.000) contro una mediana di 4.1. I reel serie restano stabili intorno a 3.0 ogni 1.000 (mediana 3.0–3.2), mentre il reel fondatore del 28/11 e quello del 27/11 hanno chiuso a 0 e -1 follower: il secondo è l'unico con dato negativo nei verbali e la chiusura «CITTÀ E NOME DEL TUO CANE» è più secca delle altre.",
+    "proposta": "Domani ripetere il formato partita con apertura «mappa», gancio sul risultato reale e chiusura «scrivi forza X o forza Y, con città e nome del tuo cane», come nel reel del 22/11, che è il riferimento più forte del periodo. Evitare la chiusura senza frase completa usata il 27/11. Per i reel serie, la chiusura che chiede una scelta tra due opzioni (es. micia o piazza) è rimasta nella fascia 3.0–3.3 ogni 1.000: va bene mantenerla come alternativa, senza aspettarsi salti. Non ripetere il formato fondatore: 0 follower.",
+    "gancio": "Finale allo Stadio Olimpico: Roma 26, Napoli 34! Tre punti al Napoli!"
+   }
+  },
+  {
+   "t": "2026-11-30T20:34:33+00:00",
+   "da": "crescita-7",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il dato più forte è il reel partita del 22 novembre (13:15, Roma-Napoli): 6,4 follower ogni 1.000 account raggiunti, 13 follower in totale, contro una mediana di 3,1 per i partita simili a 7 giorni. Il coppa_verdetto del 23 novembre ha 7,3 ogni 1.000 ma solo 551 account raggiunti e 4 follower: campione piccolo. Le serie restano stabili intorno a 3,0 (22 novembre 3,0; 24 novembre 3,0 su 1.335 raggi",
+   "dati": {
+    "osservazione": "Il dato più forte è il reel partita del 22 novembre (13:15, Roma-Napoli): 6,4 follower ogni 1.000 account raggiunti, 13 follower in totale, contro una mediana di 3,1 per i partita simili a 7 giorni. Il coppa_verdetto del 23 novembre ha 7,3 ogni 1.000 ma solo 551 account raggiunti e 4 follower: campione piccolo. Le serie restano stabili intorno a 3,0 (22 novembre 3,0; 24 novembre 3,0 su 1.335 raggiunti), mentre i partita del 19, 20 e 21 novembre sono sotto la propria mediana (1,8–4,1). Il reel del 27 novembre ha chiuso con -1 follower, quindi il dato di quel giorno è negativo; quello del 28 novembre (fondatore) è 0.",
+    "proposta": "Domani ripeti la struttura del 22 novembre per i partita: apertura mappa, gancio con finale e punteggio di una partita reale, chiusura che chiede commenti con città e nome del cane. Mantieni le serie nel formato attuale, perché tengono costanti circa 3 follower ogni 1.000 account, e non ripetere il formato fondatore, che ha dato 0. Evita il gancio chiuso del 27 novembre, che ha chiuso con una call to action generica.",
+    "gancio": "Finale allo Stadio Olimpico: Roma 26, Napoli 34! Tre punti al Napoli!"
+   }
+  },
+  {
+   "t": "2026-11-30T20:34:33+00:00",
+   "da": "crescita-8",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il reel partita del 22/11 (apertura mappa, gancio «Finale allo Stadio Olimpico: Roma ventisei, Napoli 34! Tre punti al Napoli!») ha portato 13 follower, 6.4 ogni 1.000 account raggiunti a 7 giorni, contro una mediana di 3.1 dei reel partita simili (4). È il miglior risultato del confronto. Il reel coppa_verdetto del 23/11 ha 7.3 ogni 1.000 (4 follower), ma su soli 551 account raggiunti e con media",
+   "dati": {
+    "osservazione": "Il reel partita del 22/11 (apertura mappa, gancio «Finale allo Stadio Olimpico: Roma ventisei, Napoli 34! Tre punti al Napoli!») ha portato 13 follower, 6.4 ogni 1.000 account raggiunti a 7 giorni, contro una mediana di 3.1 dei reel partita simili (4). È il miglior risultato del confronto. Il reel coppa_verdetto del 23/11 ha 7.3 ogni 1.000 (4 follower), ma su soli 551 account raggiunti e con mediana simile di 1.3 su un solo caso, quindi il dato è poco affidabile. Al contrario, il reel partita del 19/11 (4.1 contro mediana 7.6) e quello del 21/11 (1.8 contro 4.1) sono sotto la mediana, e il reel serie del 20/11 (2.1 contro 3.8) è sotto il suo gruppo. Il formato serie resta stabile intorno a 3 ogni 1.000 dove i reel sono simili tra loro.",
+    "proposta": "Domani riprova il formato partita con apertura mappa e il gancio con il punteggio della partita più recente, come quello del 22/11, mantenendo la chiusura a call to action sul tifo, con città e nome del cane. Evita le chiusure generiche come «CITTÀ E NOME DEL TUO CANE», che nel reel del 27/11 hanno accompagnato un calo di -1 follower. Tieni il formato serie con i ganci sui giorni per trovare casa, perché regge intorno a 3 ogni 1.000, ma non è il formato che sta portando più crescita.",
+    "gancio": "Finale allo Stadio Olimpico: Roma ventisei, Napoli 34! Tre punti al Napoli!"
+   }
+  },
+  {
+   "t": "2026-11-30T20:34:33+00:00",
+   "da": "crescita-9",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il formato partita ha prodotto il miglior risultato a 7 giorni: il reel del 2026-11-22 (Roma-Napoli 26-34) ha portato 13 follower, 6.4 ogni 1.000 account raggiunti, contro una mediana di 3.1 dei reel simili. Il gancio con il punteggio concreto e la chiusura che chiede città e nome del cane sembrano funzionare. Gli altri reel partita sono sotto la mediana (2.1, 1.8, 4.1 e 2.6 per i reel con followe",
+   "dati": {
+    "osservazione": "Il formato partita ha prodotto il miglior risultato a 7 giorni: il reel del 2026-11-22 (Roma-Napoli 26-34) ha portato 13 follower, 6.4 ogni 1.000 account raggiunti, contro una mediana di 3.1 dei reel simili. Il gancio con il punteggio concreto e la chiusura che chiede città e nome del cane sembrano funzionare. Gli altri reel partita sono sotto la mediana (2.1, 1.8, 4.1 e 2.6 per i reel con follower positivi), quindi il dato non è uniforme. I reel serie sono stabili intorno a 3.0 e i verbali li segnalano comunque come sotto la mediana dei simili. I dati sul coppa_verdetto del 23 novembre (4 follower, 7.3 ogni 1.000) si basano su soli 551 account raggiunti e 1 solo reel simile, quindi sono poco affidabili.",
+    "proposta": "Riprovare il formato partita con la struttura del reel del 22 novembre: gancio con il risultato concreto e chiusura che chiede città e nome del cane. Mantenere la stessa apertura «mappa». Variare solo il punteggio e le squadre, senza cambiare schema, per verificare se il risultato si ripete. Evitare il reel serie con la stessa chiusura, che resta sotto la mediana.",
+    "gancio": "Finale allo Stadio Olimpico: Roma ventisei, Napoli 34! Tre punti al Napoli!"
+   }
+  },
+  {
+   "t": "2026-11-30T20:34:36+00:00",
+   "da": "crescita-10",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il formato «partita» con apertura «mappa» e chiusura sul «forza squadra + città e nome del cane» è il più forte per commenti (264, 133, 170) e per follower ogni 1.000 account, ma i dati sono instabili: il 2026-11-22 13:15 ha 6.4 follower ogni 1.000 (13 follower su 2.041 reach) contro la mediana dei simili di 3.1, mentre il 2026-11-27 13:09 ha -0.8 (follower netti negativi). Il formato «serie» è st",
+   "dati": {
+    "osservazione": "Il formato «partita» con apertura «mappa» e chiusura sul «forza squadra + città e nome del cane» è il più forte per commenti (264, 133, 170) e per follower ogni 1.000 account, ma i dati sono instabili: il 2026-11-22 13:15 ha 6.4 follower ogni 1.000 (13 follower su 2.041 reach) contro la mediana dei simili di 3.1, mentre il 2026-11-27 13:09 ha -0.8 (follower netti negativi). Il formato «serie» è stabile intorno a 3.0 follower ogni 1.000 (es. 3.0 il 2026-11-21 21:04 e il 2026-11-24 21:16) con pochissimi commenti (0-21) e nessuna condivisione. I verbali confermano: il reel del 2026-11-22 13:15 è l'unico sopra mediana con «Riprovare», mentre il 2026-11-19 partita (4.1 contro mediana 7.6) è sotto mediana. Il coppa_verdetto del 2026-11-23 ha 7.3 ogni 1.000 ma su solo 551 reach, quindi il dato è piccolo e poco affidabile.",
+    "proposta": "Domani riprovare il formato partita con apertura «mappa» e chiusura che chiede città e nome del cane, perché è quello che genera più commenti e ha dato il dato migliore con reach sufficiente; evitare di ripetere il gancio di Olimpico così com'è e variare la squadra protagonista. Alternare con una serie solo se si vuole testare la chiusura a scelta binaria, tenendo presente che genera pochi commenti. Non trarre conclusioni forti da un solo reel con reach sotto i 1.000.",
+    "gancio": "Finale allo Stadio Olimpico: Roma 26, Napoli 34! Tre punti al Napoli!"
+   }
+  },
+  {
+   "t": "2026-11-30T20:34:38+00:00",
+   "da": "crescita-1",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Per domani: gancio «Finale allo Stadio Olimpico: Roma 2, Napoli 1! Chi vince domani?», chiusura «Scrivi forza tua squadra, città e nome del tuo cane!». Dato: Reel partita del 22/11: 13 follower su 2.038 account raggiunti, 6,4 ogni 1.000, contro mediana dei reel partita simili di 3,1",
+   "dati": {
+    "pubblico": "Tifosi di calcio over 18 interessati a cani, che seguono le partite di Serie A e commentano con la propria squadra",
+    "gancio": "Finale allo Stadio Olimpico: Roma 2, Napoli 1! Chi vince domani?",
+    "motivo_per_seguire": "Ogni partita diventa un confronto tra tifosi e cani, con un risultato reale da commentare",
+    "chiusura": "Scrivi forza tua squadra, città e nome del tuo cane!",
+    "da_riprovare": "Formato partita con apertura mappa, gancio sul risultato reale e chiusura con invito a commentare con squadra, città e nome del cane, come nel reel del 22/11 (6,4 follower ogni 1.000 account, 13 follower, contro mediana 3,1)",
+    "da_evitare": "La chiusura generica «CITTÀ E NOME DEL TUO CANE» del 27/11 (-1 follower), la chiusura «Ogni commento è un gol» senza risultato in follower, e il formato fondatore del 28/11 (0 follower)",
+    "dato": "Reel partita del 22/11: 13 follower su 2.038 account raggiunti, 6,4 ogni 1.000, contro mediana dei reel partita simili di 3,1"
+   }
+  }
+ ],
+ "versioni": [],
+ "token_persone": 75842,
+ "fine": "2026-11-30T20:34:38+00:00"
+}
