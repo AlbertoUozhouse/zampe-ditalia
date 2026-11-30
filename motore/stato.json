@@ -1576,6 +1576,7 @@
 "17924146098442928",
 "17924157777224497",
 "17924159952442063",
+"17924190231241192",
 "17924208462224034",
 "17924265792449950",
 "17924272281441957",
@@ -13507,7 +13508,7 @@
 "18798213136033257"
 ],
 "risposte": [
-1796067790.1783764
+1796078009.0485957
 ],
 "bonus": {
 "thor_golden_life": "2026-10-26",
@@ -27368,7 +27369,7 @@
 "attesa": null,
 "punti": {
 "Taranto|TA": 1,
-"Salerno|SA": 1
+"Salerno|SA": 2
 },
 "giocatori": {},
 "squadra": {},
@@ -27439,7 +27440,8 @@
 },
 "luci": [
 "jambawamba_14|animale|giotto",
-"delmastromia|animale|lady"
+"delmastromia|animale|lady",
+"delmastromia|animale|milu"
 ]
 },
 "gara_follower": [
