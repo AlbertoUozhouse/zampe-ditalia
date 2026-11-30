@@ -5249,6 +5249,7 @@
 "18081309671422438",
 "18081310079722549",
 "18081383558377488",
+"18081385148726654",
 "18081387491734749",
 "18081473012557793",
 "18081503777430445",
@@ -11152,6 +11153,7 @@
 "18168724099487957",
 "18168763840484163",
 "18168795031497003",
+"18168852988494830",
 "18168918487471130",
 "18168923509498475",
 "18168937567480184",
@@ -13479,7 +13481,10 @@
 "18668921470032586",
 "18798213136033257"
 ],
-"risposte": [],
+"risposte": [
+1796028660.1876135,
+1796028665.163341
+],
 "bonus": {
 "thor_golden_life": "2026-10-26",
 "albertomarchesin": "2026-11-18",
@@ -15903,7 +15908,8 @@
 "marco_scicolone": "2026-11-29",
 "bianca.fornea": "2026-11-29",
 "alessio_de_luca_11": "2026-11-29",
-"saligu.15": "2026-11-29"
+"saligu.15": "2026-11-29",
+"jambawamba_14": "2026-11-30"
 },
 "media_letti": {},
 "pezzi": {
@@ -23323,10 +23329,11 @@
 "e54789d84f6cc165",
 "7cca0e53a1727480",
 "cb0ee9f829b1a5ad",
-"772e9e5de62a4db7"
+"772e9e5de62a4db7",
+"2f109cd28b152078"
 ],
 "privati_ora": [
-1795980482.0451508
+1796028660.1876392
 ],
 "derby_premiati": [
 "2026-10-28NARM",
@@ -27317,15 +27324,40 @@
 ]
 ],
 "attesa": null,
-"punti": {},
+"punti": {
+"Taranto|TA": 1
+},
 "giocatori": {},
 "squadra": {},
 "giorni": {},
-"storia": [],
+"storia": [
+{
+"t": "2026-11-30T08:50+00:00",
+"sorpasso": "Taranto|TA",
+"su": "San Rufo|SA",
+"punti": [
+1,
+0
+]
+}
+],
 "chiuso": false,
 "prima": [],
-"quartiere": {},
-"luci": []
+"quartiere": {
+"Taranto|TA": {
+"u": [
+"jambawamba_14"
+],
+"c": [
+"18081385148726654"
+],
+"chiuse": 0,
+"log": []
+}
+},
+"luci": [
+"jambawamba_14|animale|giotto"
+]
 },
 "gara_follower": [
 {
@@ -29042,7 +29074,7 @@
 "citta": "Roma",
 "gol": {
 "roma": 4,
-"juventus": 14
+"juventus": 15
 },
 "marcatori": [
 "its_francescaa._",
@@ -29062,7 +29094,8 @@
 "mosca_0119",
 "alligator.520041",
 "saligu.15",
-"carrozzonathan"
+"carrozzonathan",
+"shamabouakl"
 ],
 "inizio": "2026-11-29T13:08+01:00",
 "fine": "2026-11-30T12:30+01:00"
@@ -30872,6 +30905,10 @@
 "sq": "roma"
 },
 "carrozzonathan": {
+"g": 1,
+"sq": "juventus"
+},
+"shamabouakl": {
 "g": 1,
 "sq": "juventus"
 }
