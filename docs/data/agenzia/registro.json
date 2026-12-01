@@ -1,14 +1,5 @@
 [
  {
-  "id": "2026-11-15-1809-citta",
-  "formato": "citta",
-  "modalita": "operativa",
-  "inizio": "2026-11-15T17:09:29+00:00",
-  "stato": "corretto dalla squadra",
-  "fine": "2026-11-15T17:12:50+00:00",
-  "scambi": 129
- },
- {
   "id": "2026-11-15-2032-serie",
   "formato": "serie",
   "modalita": "operativa",
@@ -537,6 +528,15 @@
   "inizio": "2026-12-01T12:06:05+00:00",
   "stato": "corretto dalla squadra",
   "fine": "2026-12-01T12:10:00+00:00",
+  "scambi": 128
+ },
+ {
+  "id": "2026-12-01-2116-fondatore",
+  "formato": "fondatore",
+  "modalita": "operativa",
+  "inizio": "2026-12-01T20:16:26+00:00",
+  "stato": "corretto dalla squadra",
+  "fine": "2026-12-01T20:20:48+00:00",
   "scambi": 128
  }
 ]
