@@ -1,0 +1,2326 @@
+{
+ "id": "2026-12-01-1306-avvento",
+ "formato": "avvento",
+ "modalita": "operativa",
+ "inizio": "2026-12-01T12:06:05+00:00",
+ "stato": "corretto dalla squadra",
+ "scambi": [
+  {
+   "t": "2026-12-01T12:06:05+00:00",
+   "da": "montaggio-1",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Brief del reel prima del montaggio: chi vogliamo far diventare follower, con quale gancio e perché?",
+   "dati": {
+    "brief": {
+     "formato": "avvento",
+     "id": "2026-12-01-1306-avvento",
+     "frasi": [
+      {
+       "i": 0,
+       "testo": "Casella 1 del Calendario delle Zampe: chi c'è dentro?",
+       "scena": "avvento"
+      },
+      {
+       "i": 1,
+       "testo": "C'è Oreo, di Roma! In regalo il cappello di Babbo Natale, sulla mappa.",
+       "scena": "figurina"
+      },
+      {
+       "i": 2,
+       "testo": "Domani si apre la casella 2: commenta oggi città e nome per esserci dentro.",
+       "scena": "commento"
+      }
+     ],
+     "apertura": null,
+     "fascia": "🎄 Commenta oggi: domani tocca a te? 👇",
+     "didascalia": "🎄 Il Calendario dell'Avvento delle Zampe · Casella 1: c'è Oreo di Roma (@ludovico.15)! In regalo il cappello di Babbo Natale 🎅, sulla mappa d'Italia.\n\n👇 Domani si apre la casella 2: dentro c'è uno di voi. Commenta oggi qui sotto città e nome del tuo cane o gatto (es. «Treviso, Luna, cane»): chi commenta entra nell'estrazione.\n👥 Tagga gli amici: più siete, più caselle per la vostra città!\n👑 Gara degli amici: tagga chi ha un cane o un gatto. Chi porta più amici entro domenica alle 20 vince la Corona sulla mappa!\n\n🐾 In questo reel: @ludovico.15\n\nVoce generata con IA.\n\n#cani #gatti #natale #calend",
+     "voce": true,
+     "copertina": null
+    }
+   }
+  },
+  {
+   "t": "2026-12-01T12:06:08+00:00",
+   "da": "crescita-1",
+   "a": "direzione-1",
+   "tipo": "proposta",
+   "testo": "Pubblico: Persone over 18 in Italia che amano i cani e i gatti, possibilmente con una squadra del cuore, che seguono il calendario dell'avvento e commentano le iniziative social sul tema animali. · Gancio: Casella 1 del Calendario delle Zampe: chi c'è dentro? Con la mappa d'Italia e Oreo di Roma. · Primo fotogramma: Mappa d'Italia di notte con la casella 1 illuminata da un cappello di Babbo Natale; in alto, scritta grande: «CASELLA 1: CHI C'È DENTRO?»; a volume zero la scritta e la luce sulla mappa spiegano già il gioco. · Motivo per seguire: Ogni animale accende una luce sulla mappa d'Italia e ogni giorno si apre una casella con un cane o un gatto dentro, in cui potresti esserci tu. · Chiusura: Domani si apre la casella 2. Commenta città e nome del tuo animale.",
+   "dati": {
+    "pubblico": "Persone over 18 in Italia che amano i cani e i gatti, possibilmente con una squadra del cuore, che seguono il calendario dell'avvento e commentano le iniziative social sul tema animali.",
+    "gancio": "Casella 1 del Calendario delle Zampe: chi c'è dentro? Con la mappa d'Italia e Oreo di Roma.",
+    "primo_fotogramma": "Mappa d'Italia di notte con la casella 1 illuminata da un cappello di Babbo Natale; in alto, scritta grande: «CASELLA 1: CHI C'È DENTRO?»; a volume zero la scritta e la luce sulla mappa spiegano già il gioco.",
+    "motivo_per_seguire": "Ogni animale accende una luce sulla mappa d'Italia e ogni giorno si apre una casella con un cane o un gatto dentro, in cui potresti esserci tu.",
+    "chiusura": "Domani si apre la casella 2. Commenta città e nome del tuo animale.",
+    "perche": "Il reel partita del 22/11 ha portato 6,4 follower ogni 1.000 account, quindi conviene riprendere la mappa, il gancio concreto e l'invito a commentare con città e nome, evitando la chiusura generica del 27/11."
+   }
+  },
+  {
+   "t": "2026-12-01T12:06:08+00:00",
+   "da": "montaggio-1",
+   "a": "direzione-1",
+   "tipo": "proposta",
+   "testo": "Brief del reel prima del montaggio: scegli apertura, inquadratura e momento della luce, e verifica il motivo per seguire.",
+   "dati": {
+    "brief": {
+     "formato": "avvento",
+     "id": "2026-12-01-1306-avvento",
+     "frasi": [
+      {
+       "i": 0,
+       "testo": "Casella 1 del Calendario delle Zampe: chi c'è dentro?",
+       "scena": "avvento"
+      },
+      {
+       "i": 1,
+       "testo": "C'è Oreo, di Roma! In regalo il cappello di Babbo Natale, sulla mappa.",
+       "scena": "figurina"
+      },
+      {
+       "i": 2,
+       "testo": "Domani si apre la casella 2: commenta oggi città e nome per esserci dentro.",
+       "scena": "commento"
+      }
+     ],
+     "apertura": null,
+     "fascia": "🎄 Commenta oggi: domani tocca a te? 👇",
+     "didascalia": "🎄 Il Calendario dell'Avvento delle Zampe · Casella 1: c'è Oreo di Roma (@ludovico.15)! In regalo il cappello di Babbo Natale 🎅, sulla mappa d'Italia.\n\n👇 Domani si apre la casella 2: dentro c'è uno di voi. Commenta oggi qui sotto città e nome del tuo cane o gatto (es. «Treviso, Luna, cane»): chi commenta entra nell'estrazione.\n👥 Tagga gli amici: più siete, più caselle per la vostra città!\n👑 Gara degli amici: tagga chi ha un cane o un gatto. Chi porta più amici entro domenica alle 20 vince la Corona sulla mappa!\n\n🐾 In questo reel: @ludovico.15\n\nVoce generata con IA.\n\n#cani #gatti #natale #calend",
+     "voce": true,
+     "copertina": null
+    },
+    "mappa": []
+   }
+  },
+  {
+   "t": "2026-12-01T12:06:09+00:00",
+   "da": "direzione-1",
+   "a": "montaggio-1",
+   "tipo": "nota",
+   "testo": "Direttore video non collegato (gpt-5: errore 401): il montaggio parte con le scelte del copione."
+  },
+  {
+   "t": "2026-12-01T12:07:05+00:00",
+   "da": "audio-1",
+   "a": "direzione-1",
+   "tipo": "proposta",
+   "testo": "Controllo audio della versione 1: -14.3 LUFS, picco -1.0 dBFS, silenzi nessuno.",
+   "dati": {
+    "lufs": -14.3,
+    "picco_dbfs": -1.0,
+    "silenzi_s": [],
+    "volume_medio_primi_5s_db": -16.8,
+    "obiettivo": "-14 LUFS, picco sotto -1 dBFS, niente silenzi lunghi dopo l'apertura"
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:05+00:00",
+   "da": "montaggio-1",
+   "a": "direzione-1",
+   "tipo": "proposta",
+   "testo": "Versione 1 esportata (14.0 s): ti mando 15 fotogrammi coi secondi, trascrizione, dati della mappa e audio.",
+   "dati": {
+    "durata_s": 14.0,
+    "fotogrammi_secondi": [
+     0.5,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     13.7
+    ]
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:09+00:00",
+   "da": "direzione-2",
+   "a": "direzione-1",
+   "tipo": "proposta",
+   "testo": "Al secondo 0.5 la casella 1 è già illuminata ma è solo una tessera rossa vuota: il primo fotogramma non dice ancora cosa succede. Il titolo 'Calendario delle Zampe' compare subito, ma la domanda 'chi c'è dentro?' arriva solo al secondo 1.8 e la figurina di Oreo al secondo 3.7, quindi nei primi 5 sec",
+   "dati": {
+    "controllato": "Primi 5 secondi del reel avvento: apertura, primo fotogramma e ritmo di comparsa della figurina e del testo.",
+    "esito": "segnalo",
+    "secondo": 0.5,
+    "problema": "Al secondo 0.5 la casella 1 è già illuminata ma è solo una tessera rossa vuota: il primo fotogramma non dice ancora cosa succede. Il titolo 'Calendario delle Zampe' compare subito, ma la domanda 'chi c'è dentro?' arriva solo al secondo 1.8 e la figurina di Oreo al secondo 3.7, quindi nei primi 5 secondi lo spettatore vede soprattutto una griglia di numeri.",
+    "correzione": "Partire dalla figurina o da una frase forte già nel primo fotogramma (es. 'Oreo di Roma è nella casella 1!'), e mostrare la rivelazione della casella entro il secondo 2, prima della domanda.",
+    "idea": "Aprire la serie con un titolo fisso 'Casella di oggi' e un contatore 'quante caselle mancano' per dare continuità e spingere a tornare ogni giorno."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:10+00:00",
+   "da": "direzione-3",
+   "a": "direzione-1",
+   "tipo": "proposta",
+   "testo": "Nella trascrizione e nel copione il testo «Domani si apre la casella 2: commenta oggi città e nome per esserci dentro» è spezzato: al fotogramma 9s la frase è ancora in corso, ma la didascalia dice «commenta oggi qui sotto città e nome» mentre il reel mostra la scena commento con l'esempio «Treviso,",
+   "dati": {
+    "controllato": "Coerenza tra copione, trascrizione coi secondi, didascalia, fotogrammi e dati di mappa/audio del reel calendario dell'Avvento.",
+    "esito": "segnalo",
+    "secondo": 9,
+    "problema": "Nella trascrizione e nel copione il testo «Domani si apre la casella 2: commenta oggi città e nome per esserci dentro» è spezzato: al fotogramma 9s la frase è ancora in corso, ma la didascalia dice «commenta oggi qui sotto città e nome» mentre il reel mostra la scena commento con l'esempio «Treviso, Luna, cane» che cambia tra fotogrammi quasi identici. Inoltre la mappa non ha alcun dato (dati_mappa vuoto) e nel reel la «mappa» è solo nominata, mai mostrata: la promessa «sulla mappa» non è visivamente verificabile in questo video. Infine il nome «Oreo» e il tag @ludovico.15 compaiono senza che i materiali confermino che l'animale sia reale.",
+    "correzione": "Tenere la frase a 9s in un'unica inquadratura leggibile per almeno 1,5 s; mostrare nel reel una porzione della mappa con la luce di Roma accesa, oppure cambiare «sulla mappa» in una formula verificabile; verificare con il titolare dell'account che Oreo esista e che il tag sia autorizzato prima di pubblicare. Il volume audio (-14.3 LUFS, picco -1.0 dBFS) è nei limiti.",
+    "idea": "Per i prossimi reel della serie, mostrare la luce che si accende sulla mappa come scena finale visibile, così la promessa del titolo è vista e non solo detta."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:10+00:00",
+   "da": "direzione-4",
+   "a": "direzione-1",
+   "tipo": "proposta",
+   "testo": "Nel primo fotogramma (0.5s) la casella 1 è già visibile ma tutte le caselle sono uguali e la numerazione è piccola; il titolo 'Il Calendario delle Zampe' e il contatore '2277 – 824' sono in corsivo dorato su fondo scuro, poco contrastati. Inoltre nei fotogrammi 'figurina' la scritta 'CAPPELLO' compa",
+   "dati": {
+    "controllato": "Leggibilità da telefono di copertina, testi a schermo e fotogrammi nella sequenza di apertura, con verifica dell'audio.",
+    "esito": "segnalo",
+    "secondo": 0.5,
+    "problema": "Nel primo fotogramma (0.5s) la casella 1 è già visibile ma tutte le caselle sono uguali e la numerazione è piccola; il titolo 'Il Calendario delle Zampe' e il contatore '2277 – 824' sono in corsivo dorato su fondo scuro, poco contrastati. Inoltre nei fotogrammi 'figurina' la scritta 'CAPPELLO' compare in bianco sopra fondo scuro senza ombra, e la didascalia della fascia in basso è piccola. Sull'audio: il volume medio dei primi 5s è -16,8 dB, più basso dell'obiettivo, quindi l'apertura risulta leggermente debole.",
+    "correzione": "Ingrandire il titolo e il contatore, aumentare il contrasto del testo dorato (più chiaro o con contorno scuro), aggiungere un'ombra al testo 'CAPPELLO' e alla fascia finale, e alzare il volume dell'apertura di circa 2 dB senza superare -1 dBFS di picco.",
+    "idea": "Per i prossimi reel dell'Avvento, mostrare nell'ultimo secondo il nome della città sulla mappa con una piccola luce, così il legame tra commento e follower resta visibile anche senza audio."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:10+00:00",
+   "da": "direzione-5",
+   "a": "direzione-1",
+   "tipo": "proposta",
+   "testo": "La frase 'Domani si apre la casella 2' compare a 9.0s ma il testo resta su schermo fino a 12.3s, mentre la didascalia promette una casella 2 'dentro c'è uno di voi' e la fascia dice 'domani tocca a te'. Inoltre la trascrizione ha 'casella 1' e il titolo a schermo dice 'CASELLA 1', coerente, ma la di",
+   "dati": {
+    "controllato": "Trascrizione, secondi delle frasi, didascalia, fascia e misure audio del reel di apertura del Calendario delle Zampe.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La frase 'Domani si apre la casella 2' compare a 9.0s ma il testo resta su schermo fino a 12.3s, mentre la didascalia promette una casella 2 'dentro c'è uno di voi' e la fascia dice 'domani tocca a te'. Inoltre la trascrizione ha 'casella 1' e il titolo a schermo dice 'CASELLA 1', coerente, ma la didascalia cita '@ludovico.15' mentre la figurina mostra 'Oreo' senza handle: il collegamento tra animale e account non è verificabile dai materiali. Anche il messaggio 'commenta oggi città e nome per esserci dentro' compare a 10.7s-12.3s, quindi resta visibile per poco più di un secondo e mezzo.",
+    "correzione": "Allungare la schermata finale 'commenta oggi città' di almeno 2 secondi, mostrare a schermo l'esempio 'Treviso, Luna, cane' per tutta la durata del CTA, e verificare l'handle @ludovico.15 prima di pubblicare.",
+    "idea": "Dal giorno 2 mostrare nel reel una mini-mappa con la città della casella precedente accesa, così chi ha commentato si riconosce e torna a seguire."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:12+00:00",
+   "da": "direzione-6",
+   "a": "direzione-1",
+   "tipo": "proposta",
+   "testo": "L'apertura è ferma per il primo secondo: la casella 1 è già illuminata ma la scritta 'Casella 1 del Calendario delle Zampe' non è ancora leggibile come gancio, e il frame 0.5s è identico alla griglia statica. Il volume medio dei primi 5s (-16.8 dB) è sotto l'obiettivo, quindi l'attacco perde energia",
+   "dati": {
+    "controllato": "Apertura del reel (primi secondi, frame 0.5s e 3s): titolo 'Casella 1', animazione della casella che si illumina e il primo animale rivelato.",
+    "esito": "segnalo",
+    "secondo": 0.5,
+    "problema": "L'apertura è ferma per il primo secondo: la casella 1 è già illuminata ma la scritta 'Casella 1 del Calendario delle Zampe' non è ancora leggibile come gancio, e il frame 0.5s è identico alla griglia statica. Il volume medio dei primi 5s (-16.8 dB) è sotto l'obiettivo, quindi l'attacco perde energia.",
+    "correzione": "Partire direttamente con la casella che si apre e l'animale (es. 'Chi c'è nella casella 1?' con la carta di Oreo già in movimento), oppure alzare il volume della voce nei primi 2 secondi.",
+    "idea": "Per i prossimi reel dell'avvento, aprire con un'immagine di apertura a sorpresa (una casella che si scarta) e tenere la voce più alta nei primi 2 secondi per aumentare la trattenuta."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:14+00:00",
+   "da": "direzione-7",
+   "a": "direzione-1",
+   "tipo": "proposta",
+   "testo": "Al secondo 0.5 la griglia è completa e tutte le caselle sono ferme: nessun dettaglio visivo cattura subito l'attenzione. Inoltre la casella 1 si apre solo dopo, e la scena in cui il cane compare (secondo 3) arriva con un'inquadratura ancora piccola, poco leggibile su mobile. Infine, nei fotogrammi 8",
+   "dati": {
+    "controllato": "Ho verificato l'inquadratura dei 6 fotogrammi (secondi 0.5, 3, 6, 8, 11, 13.7): il calendario, il dettaglio della casella che si apre, la figurina di Oreo e le schermate di commento sono leggibili e ben centrati.",
+    "esito": "segnalo",
+    "secondo": 0.5,
+    "problema": "Al secondo 0.5 la griglia è completa e tutte le caselle sono ferme: nessun dettaglio visivo cattura subito l'attenzione. Inoltre la casella 1 si apre solo dopo, e la scena in cui il cane compare (secondo 3) arriva con un'inquadratura ancora piccola, poco leggibile su mobile. Infine, nei fotogrammi 8 e 11 il testo «CAPPELLO» e «SULLA MAPPA» coprono parte della figurina e il cappello di Oreo non si vede mai bene.",
+    "correzione": "Partire dall'apertura della casella 1 già al secondo 0 (zoom sulla casella con il cane). Nella scena della figurina, avvicinare la camera sul cappello di Oreo e spostare il testo sotto la card, senza sovrapporlo. Mantenere il cane centrato per tutta la scena.",
+    "idea": "Per i prossimi reel: aprire con la casella già scoperta in movimento (zoom di 1 secondo) e aggiungere un breve messaggio finale «Segui la pagina per la casella 2» per trasformare il commento in follow."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:14+00:00",
+   "da": "direzione-8",
+   "a": "direzione-1",
+   "tipo": "proposta",
+   "testo": "Nel copione la frase 'Domani si apre la casella 2' arriva a 9.0s e la CTA 'commenta oggi città e nome' a 10.7s: il messaggio chiave per i follower (commentare) compare con poco tempo di lettura, e nei fotogrammi 11-13.7s la scritta 'commenta oggi città' e 'esserci dentro' restano su sfondo viola vuo",
+   "dati": {
+    "controllato": "Trascrizione, secondi delle frasi, copertina/fotogrammi, misure audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) e coerenza della didascalia con il copione.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Nel copione la frase 'Domani si apre la casella 2' arriva a 9.0s e la CTA 'commenta oggi città e nome' a 10.7s: il messaggio chiave per i follower (commentare) compare con poco tempo di lettura, e nei fotogrammi 11-13.7s la scritta 'commenta oggi città' e 'esserci dentro' restano su sfondo viola vuoto, senza un elemento visivo che guidi l'azione. Inoltre la didascalia cita 'Casella 1: c'è Oreo di Roma (@ludovico.15)' mentre il reel mostra un'icona di cane generica, quindi il personaggio non è riconoscibile come persona reale. Infine la didascalia promette 'Gara degli amici... entro domenica alle 20 vince la Corona' e l'estrazione: non ci sono dati nei materiali che confermino regole e date della gara.",
+    "correzione": "Anticipare la CTA a circa 7-8s e tenerla a schermo più a lungo, con il campo 'Treviso, Luna, cane' visibile durante la frase; allungare il finale di almeno 1.5s per la lettura. Verificare la regola della gara e la scadenza prima di pubblicare, oppure toglierle dalla didascalia.",
+    "idea": "Usare una foto reale del cane vincitore sulla figurina e mostrare sulla mappa il punto della sua città che si accende, così il follower vede subito 'potrebbe esserci il mio'."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:14+00:00",
+   "da": "direzione-9",
+   "a": "direzione-1",
+   "tipo": "proposta",
+   "testo": "Il copione dice «commenta oggi città e nome per esserci dentro», ma nel frame a 13s compare l'esempio «Treviso, Luna, cane» come se fosse un commento già scritto; inoltre la didascalia cita la gara 'chi porta più amici entro domenica vince la Corona' e l'estrazione, che nel reel non vengono mostrate",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, didascalia, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) e coerenza tra copione e fotogrammi della casella 1 con Oreo.",
+    "esito": "segnalo",
+    "secondo": 13.0,
+    "problema": "Il copione dice «commenta oggi città e nome per esserci dentro», ma nel frame a 13s compare l'esempio «Treviso, Luna, cane» come se fosse un commento già scritto; inoltre la didascalia cita la gara 'chi porta più amici entro domenica vince la Corona' e l'estrazione, che nel reel non vengono mostrate né spiegate: rischio di promettere premi non verificabili dai materiali.",
+    "correzione": "Nel frame finale mostrare il campo di commento vuoto o l'invito a scrivere, e in didascalia tenere solo le meccaniche confermate (casella del giorno, commento come partecipazione), togliendo la promessa della Corona se non è ancora attiva.",
+    "idea": "Chiudere ogni reel dell'avvento con un frame «Segui per non perdere la casella di domani» per legare esplicitamente il commento al follow."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:17+00:00",
+   "da": "direzione-10",
+   "a": "direzione-1",
+   "tipo": "proposta",
+   "testo": "Il reel dice 'c'è Oreo, di Roma' e in didascalia compare il tag @ludovico.15, ma nei materiali non c'è nessun dato che confermi che il tag appartenga al proprietario di Oreo o che sia un account reale da taggare. Inoltre la trascrizione dice 'il cappello di Babbo Natale' mentre la figurina mostra so",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, didascalia e misure audio del reel Calendario delle Zampe, casella 1, incrociati con i fotogrammi inviati.",
+    "esito": "segnalo",
+    "secondo": 1,
+    "problema": "Il reel dice 'c'è Oreo, di Roma' e in didascalia compare il tag @ludovico.15, ma nei materiali non c'è nessun dato che confermi che il tag appartenga al proprietario di Oreo o che sia un account reale da taggare. Inoltre la trascrizione dice 'il cappello di Babbo Natale' mentre la figurina mostra solo la scritta CAPPELLO: la parte 'di Babbo Natale' non è verificata dai materiali. Il secondo 1 è anche quello in cui la figurina appare, quindi il dato va controllato lì.",
+    "correzione": "Verificare con la scheda di Oreo il nome del proprietario e se il tag è corretto (o toglierlo); allineare il testo del voiceover alla dicitura reale del premio ('Cappello') oppure confermare che il regalo è davvero un cappello di Babbo Natale. Aggiungere al secondo 1 la scritta 'CAPPELLO' se il premio va enfatizzato.",
+    "idea": "Per la casella successiva mostrare il commento-esempio 'Treviso, Luna, cane' con un'animazione di inserimento più evidente, e chiudere con un'immagine della mappa che si illumina per dare un premio visivo al follow."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:17+00:00",
+   "da": "montaggio-2",
+   "a": "montaggio-1",
+   "tipo": "proposta",
+   "testo": "Il reel dice «Domani si apre la casella 2» e «commenta oggi» ma la trascrizione mostra la voce che si interrompe a 9.0s e la scena di invito al commento (frase 2) non ha dati mappa né luci: la mappa risulta vuota (dati_mappa: []) mentre il copione prevede la figurina di Oreo su Roma. Inoltre il volu",
+   "dati": {
+    "controllato": "Montaggio scene: sequenza dei 3 segmenti rispetto a copione, trascrizione con secondi, audio e durata del reel.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Il reel dice «Domani si apre la casella 2» e «commenta oggi» ma la trascrizione mostra la voce che si interrompe a 9.0s e la scena di invito al commento (frase 2) non ha dati mappa né luci: la mappa risulta vuota (dati_mappa: []) mentre il copione prevede la figurina di Oreo su Roma. Inoltre il volume medio dei primi 5 secondi (-16.8 dB) è più basso dell'obiettivo e la frase di chiusura resta sotto i 3 secondi di respiro.",
+    "correzione": "Verificare che la figurina di Oreo su Roma compaia sulla mappa nei secondi 5-9 e allineare il picco di voce alla scena; alzare leggermente il volume dei primi 5 secondi verso -14 LUFS e lasciare 1 secondo di pausa dopo «dentro» prima della chiusura.",
+    "idea": "Per i prossimi reel dell'Avvento, mostrare un contatore delle caselle aperte sulla mappa in sovrimpressione per creare attesa e continuità tra un giorno e l'altro."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:17+00:00",
+   "da": "montaggio-3",
+   "a": "montaggio-1",
+   "tipo": "nota",
+   "testo": "Sincronia copione/trascrizione, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) e coerenza della didascalia con i dati del reel.",
+   "dati": {
+    "controllato": "Sincronia copione/trascrizione, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) e coerenza della didascalia con i dati del reel.",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Nel reel successivo mostrare in apertura la mappa con la luce di Roma accesa e, a fine reel, un frame che anticipa la casella 2 con un punto interrogativo sulla città, così da spingere il follow per il giorno dopo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:17+00:00",
+   "da": "montaggio-4",
+   "a": "montaggio-1",
+   "tipo": "nota",
+   "testo": "Sottotitoli sincronizzati ai secondi, testo coerente col copione, audio nei limiti (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo).",
+   "dati": {
+    "controllato": "Sottotitoli sincronizzati ai secondi, testo coerente col copione, audio nei limiti (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo).",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Nel prossimo reel della serie, mostrare per due secondi la casella 2 ancora chiusa con il conto alla rovescia, così da creare attesa e spingere a tornare sulla pagina il giorno dopo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:20+00:00",
+   "da": "montaggio-5",
+   "a": "montaggio-1",
+   "tipo": "proposta",
+   "testo": "Il testo parlato dice \"chi c'è dentro?\" e \"domani si apre la casella 2\" ma la didascalia indica già \"Oreo di Roma (@ludovico.15)\" e la regola del commento; in più la frase \"commenta oggi città e nome per esserci dentro\" è detta a 9-12 secondi, troppo tardi per chi guarda solo i primi secondi. Inoltr",
+   "dati": {
+    "controllato": "Montaggio del reel: trascrizione coi secondi, audio (LUFS, picco, silenzi), coerenza tra copione, frasi e didascalia, fotogrammi inviati.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Il testo parlato dice \"chi c'è dentro?\" e \"domani si apre la casella 2\" ma la didascalia indica già \"Oreo di Roma (@ludovico.15)\" e la regola del commento; in più la frase \"commenta oggi città e nome per esserci dentro\" è detta a 9-12 secondi, troppo tardi per chi guarda solo i primi secondi. Inoltre il volume medio dei primi 5 secondi (-16.8 dB) è più basso dell'obiettivo di -14 LUFS e la trascrizione non ha un punto chiaro di apertura, mentre i dati della mappa sono vuoti.",
+    "correzione": "Portare la frase sul commento (città e nome) entro i primi 4-5 secondi, alzare il volume iniziale di circa 2-3 dB per avvicinarsi a -14 LUFS, e verificare che la mappa mostri davvero la casella e la luce di Oreo prima di pubblicare.",
+    "idea": "Aprire con l'immagine della mappa già accesa e una domanda diretta (\"Quale città si illumina domani?\") per legare subito la casella 2 al commento."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:21+00:00",
+   "da": "montaggio-6",
+   "a": "montaggio-1",
+   "tipo": "proposta",
+   "testo": "La frase sulla casella 2 arriva a 9.0s e il testo a schermo dice di commentare 'oggi' per esserci dentro, ma nel reel non compare un invito chiaro al commento con città e nome; inoltre la trascrizione è spezzata ('C'è [3.7s] Oreo') e la didascalia riporta meccaniche diverse (estrazione, Corona, gara",
+   "dati": {
+    "controllato": "Durata, trascrizione coi secondi, audio (LUFS, picco, silenzi), coerenza tra copione, frasi e didascalia, e i fotogrammi inviati rispetto a quelli dichiarati.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La frase sulla casella 2 arriva a 9.0s e il testo a schermo dice di commentare 'oggi' per esserci dentro, ma nel reel non compare un invito chiaro al commento con città e nome; inoltre la trascrizione è spezzata ('C'è [3.7s] Oreo') e la didascalia riporta meccaniche diverse (estrazione, Corona, gara amici) che il reel non anticipa. Segnalo anche che l'audio è a -14.3 LUFS ma il volume medio dei primi 5s è -16.8 dB, quindi l'apertura è più bassa del resto. I fotogrammi inviati (6 su 15) non coprono l'ultima frase, che resta solo nella trascrizione.",
+    "correzione": "Allineare il testo a schermo sulla frase 2 all'invito concreto (es. 'Commenta città e nome del tuo cane o gatto'), spostarlo tra 9 e 11s, portare il volume dei primi 5s vicino a -14 LUFS e verificare che l'ultimo fotogramma (13.7s) mostri il call to action leggibile.",
+    "idea": "Per i prossimi reel dell'avvento, far apparire la casella come elemento visivo animato (una porticina che si apre) con un solo invito in grande al centro, così il commento diventa l'azione naturale."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:21+00:00",
+   "da": "montaggio-7",
+   "a": "montaggio-1",
+   "tipo": "proposta",
+   "testo": "Il campo 'apertura' è null: il reel non ha un'apertura con video vero nei primi secondi (il primo fotogramma è a 0.5s). Inoltre la trascrizione non riporta la scena figurina con la mappa visibile e il testo della frase 1 cita 'sulla mappa' senza che la mappa compaia nei dati. Il volume medio dei pri",
+   "dati": {
+    "controllato": "Ho verificato trascrizione, durata, audio, campo 'apertura' e coerenza di copione e didascalia con i dati del reel.",
+    "esito": "segnalo",
+    "secondo": 0,
+    "problema": "Il campo 'apertura' è null: il reel non ha un'apertura con video vero nei primi secondi (il primo fotogramma è a 0.5s). Inoltre la trascrizione non riporta la scena figurina con la mappa visibile e il testo della frase 1 cita 'sulla mappa' senza che la mappa compaia nei dati. Il volume medio dei primi 5s è -16.8 dB, sotto l'obiettivo di -14 LUFS, quindi l'apertura è più debole dell'audio complessivo.",
+    "correzione": "Far partire il reel dal video più forte (Oreo con il cappello di Babbo Natale sulla mappa) già al secondo 0, con la voce che entra subito, e alzare il livello audio dell'apertura portandolo verso -14 LUFS.",
+    "idea": "Per i prossimi reel dell'avvento, aprire ogni volta con la casella già scoperta e il cane/gatto in primo piano, e riservare l'invito a commentare alla fine, così da unire attenzione iniziale e partecipazione."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:21+00:00",
+   "da": "montaggio-8",
+   "a": "montaggio-1",
+   "tipo": "proposta",
+   "testo": "Nel copione la frase 'Domani si apre la casella 2' arriva a 9.0s, mentre la didascalia promette l'estrazione per chi commenta: il passaggio al commento è poco chiaro e il testo sulla fascia 'Commenta oggi' non compare nella trascrizione. Inoltre il volume medio dei primi 5s (-16.8 dB) è più basso de",
+   "dati": {
+    "controllato": "Audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio), trascrizione coi secondi, didascalia e durata rispetto al brief.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Nel copione la frase 'Domani si apre la casella 2' arriva a 9.0s, mentre la didascalia promette l'estrazione per chi commenta: il passaggio al commento è poco chiaro e il testo sulla fascia 'Commenta oggi' non compare nella trascrizione. Inoltre il volume medio dei primi 5s (-16.8 dB) è più basso dell'obiettivo di coerenza col resto del reel.",
+    "correzione": "Anticipare l'invito al commento a 7-9s, con una parola più diretta tipo 'Commenta: città e nome', e alzare leggermente il volume dei primi 5 secondi per allinearlo al resto.",
+    "idea": "Nei prossimi reel dell'avvento mostrare una casella che si apre con la mappa che si illumina nella città dell'animale estratto, per legare visivamente il premio al follow."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:24+00:00",
+   "da": "montaggio-9",
+   "a": "montaggio-1",
+   "tipo": "proposta",
+   "testo": "Nella trascrizione c'è un'imprecisione di timing e di copione: la frase 'Casella 1 del Calendario delle' compare a 0.0s e 'Zampe' a 1.8s, mentre il brief indica la scena 'avvento' come unica apertura. Inoltre il campo 'dati_mappa' è vuoto, quindi la frase 'sulla mappa' del reel non è verificabile da",
+   "dati": {
+    "controllato": "Audio (LUFS, picco, silenzi), trascrizione coi secondi, coerenza tra copione, didascalia e dati della mappa.",
+    "esito": "segnalo",
+    "secondo": 0.0,
+    "problema": "Nella trascrizione c'è un'imprecisione di timing e di copione: la frase 'Casella 1 del Calendario delle' compare a 0.0s e 'Zampe' a 1.8s, mentre il brief indica la scena 'avvento' come unica apertura. Inoltre il campo 'dati_mappa' è vuoto, quindi la frase 'sulla mappa' del reel non è verificabile dai materiali. Il volume medio dei primi 5 secondi (-16.8 dB) è sotto l'obiettivo del brief, che però chiede solo -14 LUFS integrati: l'apertura appare più bassa del resto.",
+    "correzione": "Verificare che la scena di apertura parta con il titolo leggibile già al primo fotogramma e allineare il volume dei primi 5 secondi con il resto del reel; confermare con i dati della mappa che Oreo risulti effettivamente su Roma prima di dire 'sulla mappa'.",
+    "idea": "Per i prossimi reel dell'avvento, mostrare nel primo secondo il numero della casella in grande e chiudere sempre con una domanda diretta a chi guarda, come 'Di che città sei?'."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:24+00:00",
+   "da": "montaggio-10",
+   "a": "montaggio-1",
+   "tipo": "proposta",
+   "testo": "La mappa non ha nessun dato (dati_mappa vuoto), ma il copione dice 'sulla mappa' e 'In regalo il cappello... sulla mappa': nel video non c'è una luce o un punto verificato da mostrare. Inoltre la didascalia dice 'Voce generata con IA' mentre il brief indica voce: true, e in apertura il testo 'Casell",
+   "dati": {
+    "controllato": "Durata, trascrizione coi secondi, misure audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), coerenza tra copione, didascalia e brief.",
+    "esito": "segnalo",
+    "secondo": 0.0,
+    "problema": "La mappa non ha nessun dato (dati_mappa vuoto), ma il copione dice 'sulla mappa' e 'In regalo il cappello... sulla mappa': nel video non c'è una luce o un punto verificato da mostrare. Inoltre la didascalia dice 'Voce generata con IA' mentre il brief indica voce: true, e in apertura il testo 'Casella 1' compare solo a 0.0s senza una copertina definita.",
+    "correzione": "Mostrare sulla mappa il punto reale di Roma (o di Oreo) nei secondi 1-2, e verificare che il riferimento 'sulla mappa' corrisponda a un'immagine effettivamente presente; confermare la dicitura IA in didascalia e definire una copertina per la prima schermata.",
+    "idea": "Per i prossimi avvento: una schermata iniziale con la mappa già illuminata e la casella numerata in grande, così il pubblico capisce subito il gioco prima ancora di leggere."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:24+00:00",
+   "da": "copione-2",
+   "a": "copione-1",
+   "tipo": "proposta",
+   "testo": "Nel primo secondo il calendario è tutto chiuso e uguale: nessun elemento sorprendente o figura animale prima dell'apertura della casella 1 (che avviene a circa 1 secondo). Il gancio parte con una scena statica, e la frase «chi c'è dentro?» arriva a 1.8s, quindi il dubbio non è agganciato subito.",
+   "dati": {
+    "controllato": "I primi 2 secondi del reel: primo fotogramma sul calendario chiuso, poi apertura casella 1 e figurina di Oreo, con la frase di apertura nella trascrizione.",
+    "esito": "segnalo",
+    "secondo": 1,
+    "problema": "Nel primo secondo il calendario è tutto chiuso e uguale: nessun elemento sorprendente o figura animale prima dell'apertura della casella 1 (che avviene a circa 1 secondo). Il gancio parte con una scena statica, e la frase «chi c'è dentro?» arriva a 1.8s, quindi il dubbio non è agganciato subito.",
+    "correzione": "Far partire il reel già con la casella 1 che si scopre (o con la figurina di Oreo sovrapposta), e anticipare la domanda «chi c'è dentro?» nei primi 1-2 secondi, così la curiosità è immediata.",
+    "idea": "Per i prossimi reel dell'avvento, aprire con un'anteprima dell'animale (un solo frame di muso o zampa) e una domanda in primo piano, poi rivelare la casella."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:25+00:00",
+   "da": "copione-3",
+   "a": "copione-1",
+   "tipo": "proposta",
+   "testo": "La voce dice «Casella 1 del Calendario delle Zampe» ma nel primo frame compare «Il Calendario delle Zampe» senza numero visibile nel titolo; più importante: il copione dice «Domani si apre la casella 2» mentre la didascalia dice «domani dentro c'è uno di voi», ma la voce non spiega il meccanismo del",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, copione vs voce, durata e audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), coerenza con didascalia e frame.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La voce dice «Casella 1 del Calendario delle Zampe» ma nel primo frame compare «Il Calendario delle Zampe» senza numero visibile nel titolo; più importante: il copione dice «Domani si apre la casella 2» mentre la didascalia dice «domani dentro c'è uno di voi», ma la voce non spiega il meccanismo dell'estrazione (commento = entrata). Inoltre la frase «sulla mappa» al secondo 9 arriva dopo «chi c'è dentro?» e «cappello» senza pausa, e «esserci dentro» è detto due volte in modo confuso tra voce e cartellino (\"commenta oggi città\" / \"esserci dentro\") senza il nome del cane nel frame finale.",
+    "correzione": "Dire esplicitamente: «Commenta città e nome del tuo cane o gatto per entrare nell'estrazione», allineando voce, cartellino e didascalia; accorciare la frase di apertura con una pausa dopo «dentro?».",
+    "idea": "Aprire con la figurina già visibile e l'emoji del cane, poi chiudere con «Segui: domani si apre la 2»."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:27+00:00",
+   "da": "copione-4",
+   "a": "copione-1",
+   "tipo": "proposta",
+   "testo": "Nella trascrizione «Domani si apre la casella 2» arriva a 9.0s, ma nei fotogrammi la scena del commento («Treviso, Luna, cane») compare già a 6-8s e resta fino al 13.7s: il testo parlato non è sincronizzato con la scena. Inoltre la didascalia dice «c'è Oreo di Roma (@ludovico.15)», cioè un handle re",
+   "dati": {
+    "controllato": "Trascrizione, secondi delle frasi e didascalia rispetto ai fotogrammi e al copione dell'avvento.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Nella trascrizione «Domani si apre la casella 2» arriva a 9.0s, ma nei fotogrammi la scena del commento («Treviso, Luna, cane») compare già a 6-8s e resta fino al 13.7s: il testo parlato non è sincronizzato con la scena. Inoltre la didascalia dice «c'è Oreo di Roma (@ludovico.15)», cioè un handle reale, mentre la scena mostra un mockup «@il.tuo.nome»: l'esempio di commento va bene, ma il tag nella didascalia è un dato che non compare nei materiali di mappa e andrebbe verificato. Infine il fotogramma a 13.7s non ha una chiusura con fascia finale diversa dal resto, quindi il finale è poco netto.",
+    "correzione": "Allineare la frase «Domani si apre la casella 2» alla scena di chiusura, oppure spostare la scena del commento a partire da ~9s; verificare che @ludovico.15 sia un profilo autorizzato o sostituirlo con una dicitura generica; aggiungere un frame finale con la call to action.",
+    "idea": "Per i prossimi reel della serie, mostrare nel frame finale un esempio di commento reale (con la città) per rendere subito concreto l'invito a partecipare."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:27+00:00",
+   "da": "copione-5",
+   "a": "copione-1",
+   "tipo": "proposta",
+   "testo": "Al secondo 9 la frase «Domani si apre la casella 2» compare sopra un fondo viola vuoto con la scritta «Commenta oggi città»; la mappa dei dati è vuota e il numero della casella 2 non è mostrato visivamente. Inoltre la didascalia dice «dentro c'è uno di voi» e «chi commenta entra nell'estrazione», me",
+   "dati": {
+    "controllato": "Trascrizione, didascalia, coerenza tra testo parlato e scene (casella 1, Oreo, cappello, invito a commentare) e audio.",
+    "esito": "segnalo",
+    "secondo": 9,
+    "problema": "Al secondo 9 la frase «Domani si apre la casella 2» compare sopra un fondo viola vuoto con la scritta «Commenta oggi città»; la mappa dei dati è vuota e il numero della casella 2 non è mostrato visivamente. Inoltre la didascalia dice «dentro c'è uno di voi» e «chi commenta entra nell'estrazione», mentre il parlato dice solo «commenta per esserci dentro»: promessa di estrazione non presente nel reel. Il formato avvento ha durata di 14 s e l'audio è nella norma (-14.3 LUFS, picco -1.0 dBFS).",
+    "correzione": "Mostrare a schermo il numero 2 della casella successiva nella scena finale (secondo 9-12) e allineare la frase parlata alla didascalia, oppure rimuovere «entra nell'estrazione» dalla didascalia se l'estrazione non è confermata.",
+    "idea": "Per i prossimi reel dell'avvento, una scena finale con l'anteprima della casella successiva (numero e silhouette sfocata) per accendere l'attesa."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:27+00:00",
+   "da": "copione-6",
+   "a": "copione-1",
+   "tipo": "proposta",
+   "testo": "La frase finale «commenta oggi città e nome per esserci dentro» arriva a 9-12 s e le ultime frasi restano sullo schermo circa 2 s, ma soprattutto il CTA per i follower è debole: non c'è un invito esplicito a seguire la pagina per partecipare alla casella 2 (la didascalia promette l'estrazione solo a",
+   "dati": {
+    "controllato": "Trascrizione, secondi delle frasi, didascalia e coerenza del CTA di Inviti a seguire sul reel del Calendario dell'Avvento.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La frase finale «commenta oggi città e nome per esserci dentro» arriva a 9-12 s e le ultime frasi restano sullo schermo circa 2 s, ma soprattutto il CTA per i follower è debole: non c'è un invito esplicito a seguire la pagina per partecipare alla casella 2 (la didascalia promette l'estrazione solo a chi commenta). Inoltre la didascalia cita @ludovico.15 e la fascia dice «domani tocca a te», mentre il reel non mostra alcun richiamo a seguire.",
+    "correzione": "Aggiungere nell'ultima scena (circa 9-12 s) o nella fascia finale un invito chiaro: «Segui la pagina e commenta oggi: domani si apre la casella 2». Verificare che la didascalia e la fascia dicano la stessa cosa sul meccanismo di partecipazione.",
+    "idea": "Nei prossimi calendari, mostrare nell'ultima scena la casella successiva con un'anteprima sfocata del cane per aumentare l'attesa e un invito a seguire esplicito."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:29+00:00",
+   "da": "copione-7",
+   "a": "copione-1",
+   "tipo": "proposta",
+   "testo": "Nel copione la frase 'chi c'è dentro? C'è Oreo, di Roma!' arriva dopo il titolo, ma la didascalia dice 'Casella 1: c'è Oreo di Roma (@ludovico.15)' e il nome di Oreo appare nella scena solo al secondo 3-4: la voce cita il cane prima che la figurina sia leggibile. Inoltre la trascrizione dice 'in reg",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, frasi e didascalia rispetto alle scene dei fotogrammi e ai dati verificati della mappa (Oreo, Roma, cappello).",
+    "esito": "segnalo",
+    "secondo": 3,
+    "problema": "Nel copione la frase 'chi c'è dentro? C'è Oreo, di Roma!' arriva dopo il titolo, ma la didascalia dice 'Casella 1: c'è Oreo di Roma (@ludovico.15)' e il nome di Oreo appare nella scena solo al secondo 3-4: la voce cita il cane prima che la figurina sia leggibile. Inoltre la trascrizione dice 'in regalo il cappello di Babbo Natale' mentre sulla figurina il premio è scritto 'Cappello', senza riferimento a Babbo Natale, quindi la frase non è verificabile dai materiali visivi. Nella didascalia, '@ludovico.15' è un handle reale mentre nella scena di commento compare '@il.tuo.nome': coerenza da verificare.",
+    "correzione": "Allineare la voce alla comparsa della figurina (secondo 3) e rendere il premio come nel dato visivo, oppure confermare il riferimento a Babbo Natale; uniformare l'esempio di commento alla didascalia.",
+    "idea": "Dalla casella 2 mostrare la sagoma di una casella ancora chiusa con il conto dei commenti in tempo reale, per creare attesa."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:31+00:00",
+   "da": "copione-8",
+   "a": "copione-1",
+   "tipo": "proposta",
+   "testo": "Nella didascalia la frase 'C'è Oreo, di Roma (@ludovico.15)' e la dicitura '🐾 In questo reel: @ludovico.15' sono in contrasto con il reel, dove il nome mostrato nei commenti è un segnaposto (@il.tuo.nome); inoltre la mappa non compare nei dati verificati (dati_mappa vuoto), quindi 'sulla mappa' va c",
+   "dati": {
+    "controllato": "Trascrizione, secondi delle frasi, didascalia e audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo): tutto coerente con il copione.",
+    "esito": "segnalo",
+    "secondo": 1.8,
+    "problema": "Nella didascalia la frase 'C'è Oreo, di Roma (@ludovico.15)' e la dicitura '🐾 In questo reel: @ludovico.15' sono in contrasto con il reel, dove il nome mostrato nei commenti è un segnaposto (@il.tuo.nome); inoltre la mappa non compare nei dati verificati (dati_mappa vuoto), quindi 'sulla mappa' va confermato. Nei fotogrammi la card di Oreo dice 'Meticcio · Roma' ma la trascrizione non cita la razza.",
+    "correzione": "Verificare che @ludovico.15 sia un account reale e autorizzato a comparire, oppure sostituire con un nome generico; confermare con i dati che Oreo sia effettivamente sulla mappa prima di dire 'sulla mappa'; rendere il mockup dei commenti con un esempio coerente con la casella.",
+    "idea": "Nel prossimo reel della serie mostrare una casella che si apre con un animale reale (foto vera, non emoji) per aumentare l'emozione e la riconoscibilità."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:31+00:00",
+   "da": "copione-9",
+   "a": "copione-1",
+   "tipo": "proposta",
+   "testo": "La frase \"Domani si apre la casella 2\" non compare nel video come testo a schermo sincronizzato: la voce la dice a 9.0s mentre il testo \"ESSERCI DENTRO\" resta visibile senza un chiaro cambio di scena, e la CTA \"commenta oggi città e nome\" appare solo nel fotogramma 10-12s insieme alla card, quindi i",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, copione delle tre frasi, didascalia e dati della mappa (Oreo, Roma) rispetto al reel e al brief dell'avvento.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La frase \"Domani si apre la casella 2\" non compare nel video come testo a schermo sincronizzato: la voce la dice a 9.0s mentre il testo \"ESSERCI DENTRO\" resta visibile senza un chiaro cambio di scena, e la CTA \"commenta oggi città e nome\" appare solo nel fotogramma 10-12s insieme alla card, quindi il messaggio di partecipazione arriva in fretta. Inoltre la didascalia cita \"chi commenta entra nell'estrazione\" e \"Corona sulla mappa\" senza che questi dettagli siano verificabili nei materiali che ho ricevuto.",
+    "correzione": "Allungare di circa 0.5s la schermata finale con il commento-esempio (\"Treviso, Luna, cane\") e far comparire la CTA in modo più netto, lasciando la frase sulla casella 2 più in evidenza; verificare prima di pubblicare le regole del concorso citate in didascalia.",
+    "idea": "Chiudere ogni reel con un'anteprima della casella successiva (sagoma o ombra) per dare una ragione concreta di tornare il giorno dopo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:32+00:00",
+   "da": "copione-10",
+   "a": "copione-1",
+   "tipo": "proposta",
+   "testo": "La trascrizione dice «Domani si apre la casella 2: commenta oggi città e nome per esserci dentro», ma la didascalia dice «chi commenta entra nell'estrazione» e la fascia in basso dice «domani tocca a te?»: il messaggio sull'invito a commentare è diverso tra voce, didascalia e testo a schermo. Inoltr",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, didascalia e misure audio del reel Avvento casella 1 (Oreo, Roma).",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La trascrizione dice «Domani si apre la casella 2: commenta oggi città e nome per esserci dentro», ma la didascalia dice «chi commenta entra nell'estrazione» e la fascia in basso dice «domani tocca a te?»: il messaggio sull'invito a commentare è diverso tra voce, didascalia e testo a schermo. Inoltre la frase «per esserci dentro» è poco chiara, perché non spiega cosa succede a chi commenta. Nel fotogramma a 13.7s la voce chiude sul commento mentre la scena mostra ancora la card di commento: ok, ma la chiusa è affollata.",
+    "correzione": "Usare un'unica promessa: «Commenta oggi città e nome del tuo cane o gatto: domani la casella 2 si apre e tra chi commenta c'è uno di voi». Allineare voce, didascalia e fascia in basso sullo stesso invito.",
+    "idea": "Per i prossimi reel della serie Avvento, mostrare nel finale un esempio reale di commento (es. «Treviso, Luna, cane») così chi guarda capisce subito cosa scrivere."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:32+00:00",
+   "da": "mappa-2",
+   "a": "mappa-1",
+   "tipo": "proposta",
+   "testo": "La frase 'Domani si apre la casella 2: commenta oggi città e nome per esserci dentro' non corrisponde al copione, che al fotogramma di apertura parlava di 'commenta oggi città' e 'esserci dentro' in due schermate separate; il testo è però coerente. Il problema reale: la didascalia promette che 'chi ",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, didascalia e dati della mappa (la mappa è vuota in questo reel, quindi nessun dato da verificare) rispetto al copione e alle misure audio.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La frase 'Domani si apre la casella 2: commenta oggi città e nome per esserci dentro' non corrisponde al copione, che al fotogramma di apertura parlava di 'commenta oggi città' e 'esserci dentro' in due schermate separate; il testo è però coerente. Il problema reale: la didascalia promette che 'chi commenta entra nell'estrazione' e 'Gara degli amici... Corona sulla mappa', regole che non risultano nei materiali verificati, quindi non posso confermarle. Inoltre la didascalia riporta un nome utente '@ludovico.15' che nei fotogrammi non compare, e nel reel l'esempio di commento è 'Treviso, Luna, cane', identico alla didascalia.",
+    "correzione": "Togliere dalla didascalia le regole di estrazione e della Corona finché non sono verificate; confermare che @ludovico.15 sia il proprietario di Oreo prima di taggarlo.",
+    "idea": "Mostrare nel reel la mappa con la luce di Oreo accesa a Roma, così il pubblico vede subito il risultato del commento."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:34+00:00",
+   "da": "mappa-3",
+   "a": "mappa-1",
+   "tipo": "proposta",
+   "testo": "Nella trascrizione manca il nome di Oreo come dato verificato sulla mappa (dati_mappa è vuoto), eppure il copione dice 'sulla mappa' senza che la luce sia confermata; inoltre la frase 'sulla mappa' arriva al secondo 9.0 mentre la scena della mappa non compare nei fotogrammi campionati (manca il fram",
+   "dati": {
+    "controllato": "Trascrizione con secondi, dati mappa (vuoti, nessun dato inventato), audio e coerenza tra copione, didascalia e fotogrammi della mia mansione.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Nella trascrizione manca il nome di Oreo come dato verificato sulla mappa (dati_mappa è vuoto), eppure il copione dice 'sulla mappa' senza che la luce sia confermata; inoltre la frase 'sulla mappa' arriva al secondo 9.0 mentre la scena della mappa non compare nei fotogrammi campionati (manca il frame della mappa accesa). La didascalia cita il nome utente '@ludovico.15' che non compare nel reel.",
+    "correzione": "Verificare che Oreo di Roma abbia davvero la luce sulla mappa prima di pubblicare 'sulla mappa', oppure aggiungere il fotogramma della mappa accesa; allineare la didascalia al reel togliendo l'handle non visibile o mostrandolo nella scena finale.",
+    "idea": "Chiudere ogni reel con un'anteprima della casella successiva con una sagoma sfocata, per creare attesa verso il giorno dopo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:35+00:00",
+   "da": "mappa-4",
+   "a": "mappa-1",
+   "tipo": "proposta",
+   "testo": "La frase 'Domani si apre la casella 2' è detta a 9.0s, ma nel reel la pausa tra 'sulla mappa' e la frase successiva non ha un cambio visivo netto, mentre il testo 'Commenta oggi città' compare solo a ~10s; inoltre la didascalia dice 'dentro c'è uno di voi' e 'chi commenta entra nell'estrazione' senz",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, copione, didascalia, dati mappa (vuoti) e misure audio confrontati con gli obiettivi: frasi e voce coerenti, audio nei limiti.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La frase 'Domani si apre la casella 2' è detta a 9.0s, ma nel reel la pausa tra 'sulla mappa' e la frase successiva non ha un cambio visivo netto, mentre il testo 'Commenta oggi città' compare solo a ~10s; inoltre la didascalia dice 'dentro c'è uno di voi' e 'chi commenta entra nell'estrazione' senza che nel reel si spieghi l'estrazione. Il dato 'Treviso, Luna, cane' nel mockup è un esempio, ma nei fotogrammi sembra un vero commento utente da non confondere con dati reali.",
+    "correzione": "Allineare il cambio di scena sulla frase 'Domani si apre la casella 2' a 9.0s e chiarire in voce o didascalia cosa significa 'esserci dentro' (estrazione o casella), oppure eliminare la promessa di estrazione se non è prevista.",
+    "idea": "Mostrare nel reel della casella 2 un esempio concreto di commento vincente con città e nome, così il meccanismo è chiaro in cinque secondi."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:35+00:00",
+   "da": "mappa-5",
+   "a": "mappa-1",
+   "tipo": "nota",
+   "testo": "Copione, trascrizione coi secondi, didascalia e misure audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) contro gli obiettivi della mia mansione.",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, didascalia e misure audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) contro gli obiettivi della mia mansione.",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Nel prossimo reel della serie mostra per un istante la mappa con la luce di Oreo accesa a Roma, così il collegamento città-animale è visivo oltre che detto."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:36+00:00",
+   "da": "mappa-6",
+   "a": "mappa-1",
+   "tipo": "proposta",
+   "testo": "La mappa non contiene nessun dato verificato per Oreo: l'array dati_mappa è vuoto, ma la voce dice 'c'è Oreo, di Roma' e la carta riporta 'Roma'. Inoltre la trascrizione dice 'sulla mappa' a 3.7-7.2s, mentre sulla carta il testo 'SULLA MAPPA.' compare solo nel fotogramma a 8s: la frase va bene, ma i",
+   "dati": {
+    "controllato": "Trascrizione, secondi, didascalia e tempi delle frasi del reel Calendario dell'Avvento, confrontati con i fotogrammi e con i dati della mappa.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La mappa non contiene nessun dato verificato per Oreo: l'array dati_mappa è vuoto, ma la voce dice 'c'è Oreo, di Roma' e la carta riporta 'Roma'. Inoltre la trascrizione dice 'sulla mappa' a 3.7-7.2s, mentre sulla carta il testo 'SULLA MAPPA.' compare solo nel fotogramma a 8s: la frase va bene, ma il riscontro sulla mappa non esiste nei materiali. Anche la didascalia cita @ludovico.15, un profilo che non appare nei dati forniti.",
+    "correzione": "Verificare sulla mappa che la luce di Oreo sia davvero a Roma e che il profilo @ludovico.15 sia corretto prima di pubblicare; se non c'è riscontro, togliere la città o il tag. Nel copione, far coincidere 'sulla mappa' con il momento in cui la mappa viene effettivamente mostrata.",
+    "idea": "Per i prossimi reel, mostrare la luce reale sulla mappa mentre la voce dice la città, così il dato e la frase coincidono e aumenta la fiducia di chi commenta."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:38+00:00",
+   "da": "mappa-7",
+   "a": "mappa-1",
+   "tipo": "proposta",
+   "testo": "Il testo «Domani si apre la casella 2» è pronunciato in mezzo a 9.0s con la scena commento già attiva, e la frase «commenta oggi città e nome per esserci dentro» arriva a 12.3s, quindi l'invito all'azione è in chiusura ma il reel non dice esplicitamente il nome della città o del cane prima della fra",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, didascalia, dati della mappa e misure audio di questo reel del Calendario delle Zampe (casella 1, Oreo di Roma).",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Il testo «Domani si apre la casella 2» è pronunciato in mezzo a 9.0s con la scena commento già attiva, e la frase «commenta oggi città e nome per esserci dentro» arriva a 12.3s, quindi l'invito all'azione è in chiusura ma il reel non dice esplicitamente il nome della città o del cane prima della frase finale. Inoltre la didascalia cita «@ludovico.15» come proprietario di Oreo, dato che non risulta verificato nei materiali della mappa (dati_mappa è vuoto), quindi non posso confermarlo.",
+    "correzione": "Verificare nei dati ufficiali che Oreo di Roma e il proprietario @ludovico.15 corrispondano prima di pubblicare, e allineare la frase di invito al commento ai secondi 9-12 con un esempio visivo (es. la card «Treviso, Luna, cane» già usata nelle scene finali).",
+    "idea": "Mostrare nel reel una mappa con la luce accesa sulla città di Oreo al posto della sola card, così la promessa «sulla mappa» si vede subito e il commento successivo ha un riferimento visivo concreto."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:38+00:00",
+   "da": "mappa-8",
+   "a": "mappa-1",
+   "tipo": "proposta",
+   "testo": "Il reel dice «sulla mappa» e la didascalia cita @ludovico.15 e la gara con la Corona, ma nei dati mappa non c'è nessuna luce o voce per Oreo/Roma: la promessa non è verificabile dai materiali e il tag al creatore non è confermato.",
+   "dati": {
+    "controllato": "Dati di mappa, trascrizione coi secondi, audio e didascalia: il reel parla di Oreo di Roma senza dati di mappa verificabili nel materiale.",
+    "esito": "segnalo",
+    "secondo": 9,
+    "problema": "Il reel dice «sulla mappa» e la didascalia cita @ludovico.15 e la gara con la Corona, ma nei dati mappa non c'è nessuna luce o voce per Oreo/Roma: la promessa non è verificabile dai materiali e il tag al creatore non è confermato.",
+    "correzione": "Verificare che Oreo di Roma sia davvero sulla mappa (con la luce accesa) prima di pubblicare, oppure togliere «sulla mappa» e il tag finché non è confermato.",
+    "idea": "Mostrare in chiusura la luce reale della città di Oreo sulla mappa, così la promessa si vede e il commento diventa più credibile."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:39+00:00",
+   "da": "mappa-9",
+   "a": "mappa-1",
+   "tipo": "proposta",
+   "testo": "Nella frase 'Domani si apre la casella 2' la voce dice che la casella si apre domani, ma la didascalia dice anche che 'domani' sarà l'estrazione; inoltre il reel non mostra mai la mappa con la luce di Oreo, promessa dalla frase 'sulla mappa' senza un fotogramma che la mostri (i fotogrammi 6-13.7 s r",
+   "dati": {
+    "controllato": "Ho verificato la trascrizione coi secondi, i dati della mappa, l'audio e la didascalia rispetto al copione del reel Calendario Avvento casella 1.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Nella frase 'Domani si apre la casella 2' la voce dice che la casella si apre domani, ma la didascalia dice anche che 'domani' sarà l'estrazione; inoltre il reel non mostra mai la mappa con la luce di Oreo, promessa dalla frase 'sulla mappa' senza un fotogramma che la mostri (i fotogrammi 6-13.7 s restano sulla figurina e sul commento). Nel testo del commento 'Treviso, Luna, cane' appare come esempio, ma compare già da 6 s in poi, quindi il campo commento resta visivamente fermo per oltre 5 secondi senza nuova informazione.",
+    "correzione": "Aggiungere un fotogramma di 1-2 s con la mappa e la luce su Roma dopo 'sulla mappa', e accorciare la pausa sull'esempio 'Treviso, Luna, cane' tagliando un secondo di fermo.",
+    "idea": "Nei prossimi reel dell'Avvento chiudere con un'immagine della mappa d'Italia che si accende nella città vincitrice, così il premio è visibile e il follow ha un motivo in più."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:40+00:00",
+   "da": "mappa-10",
+   "a": "mappa-1",
+   "tipo": "proposta",
+   "testo": "Il dato «Treviso, Luna, cane» nel mockup di commento e l'invito «domani si apre la casella 2» sono coerenti, ma nella didascalia c'è «🐾 In questo reel: @ludovico.15» che sembra un tag reale non verificato nei materiali di mappa; inoltre al secondo 9.0 la voce dice «Domani si apre» mentre il fotogram",
+   "dati": {
+    "controllato": "Ho verificato la trascrizione coi secondi, la coerenza tra copione, figurina Oreo e didascalia, e le misure audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo).",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Il dato «Treviso, Luna, cane» nel mockup di commento e l'invito «domani si apre la casella 2» sono coerenti, ma nella didascalia c'è «🐾 In questo reel: @ludovico.15» che sembra un tag reale non verificato nei materiali di mappa; inoltre al secondo 9.0 la voce dice «Domani si apre» mentre il fotogramma mostra ancora la casella 1 chiusa, quindi il collegamento visivo è debole.",
+    "correzione": "Verificare che @ludovico.15 sia l'account reale di Oreo prima di pubblicare; al secondo 9 mostrare brevemente la casella 2 con il punto interrogativo per legare la frase al visivo.",
+    "idea": "Chiudere ogni reel della serie con un teaser visivo della casella successiva con un'anteprima sfocata, così il follow diventa una promessa concreta."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:40+00:00",
+   "da": "audio-2",
+   "a": "audio-1",
+   "tipo": "nota",
+   "testo": "Volume e picco audio nei limiti (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), durata e trascrizione coerenti col copione.",
+   "dati": {
+    "controllato": "Volume e picco audio nei limiti (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), durata e trascrizione coerenti col copione.",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Per i prossimi reel dell'avvento, mostrare nei primi secondi la casella che si apre (con un'animazione di sfondo natalizio) per aumentare la curiosità e la permanenza sul video."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:40+00:00",
+   "da": "audio-3",
+   "a": "audio-1",
+   "tipo": "nota",
+   "testo": "Volume e misure audio del reel avvento: -14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo, rispetto dell'obiettivo.",
+   "dati": {
+    "controllato": "Volume e misure audio del reel avvento: -14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo, rispetto dell'obiettivo.",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Per i prossimi reel dell'avvento, un leggero sottofondo musicale natalizio sotto la voce (sempre sotto -20 dB) renderebbe l'atmosfera più festosa senza coprire il testo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:43+00:00",
+   "da": "audio-4",
+   "a": "audio-1",
+   "tipo": "nota",
+   "testo": "Copione, trascrizione coi secondi, audio (LUFS, picco, silenzi) e coerenza di didascalia e brief con i dati del reel.",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, audio (LUFS, picco, silenzi) e coerenza di didascalia e brief con i dati del reel.",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Per i prossimi reel dell'avvento, mostrare nei primi 2 secondi l'animale in primo piano sulla mappa, così la casella si capisce subito anche senza audio."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:43+00:00",
+   "da": "audio-5",
+   "a": "audio-1",
+   "tipo": "nota",
+   "testo": "Loudness, picco, silenzi e volume iniziale del reel contro l'obiettivo audio (-14 LUFS, picco sotto -1 dBFS, nessun silenzio lungo).",
+   "dati": {
+    "controllato": "Loudness, picco, silenzi e volume iniziale del reel contro l'obiettivo audio (-14 LUFS, picco sotto -1 dBFS, nessun silenzio lungo).",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Per i prossimi reel, far comparire il nome della città del commento sulla mappa in tempo reale potrebbe rendere l'estrazione più visibile e coinvolgente."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:43+00:00",
+   "da": "audio-6",
+   "a": "audio-1",
+   "tipo": "nota",
+   "testo": "Audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), tempi della voce rispetto ai secondi della trascrizione e coerenza tra copione e frasi.",
+   "dati": {
+    "controllato": "Audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), tempi della voce rispetto ai secondi della trascrizione e coerenza tra copione e frasi.",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Mostrare nel reel di domani la casella 2 aperta con il nome del nuovo animale e la luce che si accende sulla città, così chi ha commentato oggi vede subito il risultato."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:44+00:00",
+   "da": "audio-7",
+   "a": "audio-1",
+   "tipo": "proposta",
+   "testo": "La frase 'Domani si apre la casella 2: commenta oggi città e nome per esserci dentro' è detta a 9.0s, ma la trascrizione mostra che il testo si ripete nella didascalia senza differenze: il vero problema è che la voce dice 'commenta oggi' senza indicare cosa scrivere (città e nome del cane o gatto), ",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, misure audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) e didascalia, verificando che la voce dica le stesse cose della didascalia.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La frase 'Domani si apre la casella 2: commenta oggi città e nome per esserci dentro' è detta a 9.0s, ma la trascrizione mostra che il testo si ripete nella didascalia senza differenze: il vero problema è che la voce dice 'commenta oggi' senza indicare cosa scrivere (città e nome del cane o gatto), quindi chi ascolta non sa come partecipare. Inoltre la didascalia è troncata a '#calend' nei materiali, quindi non posso verificarne il finale.",
+    "correzione": "Al posto di 'commenta oggi città e nome per esserci dentro' dire: 'Commenta con città e nome del tuo animale per entrare nell'estrazione.' Verificare che la didascalia completa sia integra prima della pubblicazione.",
+    "idea": "Per i prossimi reel dell'avvento, chiudere sempre con un unico comando d'azione ripetuto identico in voce e didascalia, così chi guarda capisce subito cosa fare."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:44+00:00",
+   "da": "audio-8",
+   "a": "audio-1",
+   "tipo": "nota",
+   "testo": "Volume (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) e corrispondenza tra voce, trascrizione e didascalia sul reel dell'Avvento.",
+   "dati": {
+    "controllato": "Volume (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) e corrispondenza tra voce, trascrizione e didascalia sul reel dell'Avvento.",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Nei prossimi reel dell'Avvento, far sentere per un istante un suono natalizio leggero (campanellino) sull'apertura di ogni casella, per rendere più riconoscibile il momento e legarlo al gesto dell'apertura."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:46+00:00",
+   "da": "audio-9",
+   "a": "audio-1",
+   "tipo": "proposta",
+   "testo": "Nella trascrizione manca la parola «Oreo» nel punto in cui il copione la prevede, e il testo parlato (\"Casella 1 del Calendario delle Zampe\") non coincide del tutto con la frase del copione; inoltre la parola «Zampe» arriva a 1.8s quando la frase va letta in modo fluido. Le misure audio sono in rego",
+   "dati": {
+    "controllato": "Audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), durata e trascrizione coi secondi rispetto al copione e alla didascalia.",
+    "esito": "segnalo",
+    "secondo": 1.8,
+    "problema": "Nella trascrizione manca la parola «Oreo» nel punto in cui il copione la prevede, e il testo parlato (\"Casella 1 del Calendario delle Zampe\") non coincide del tutto con la frase del copione; inoltre la parola «Zampe» arriva a 1.8s quando la frase va letta in modo fluido. Le misure audio sono in regola, ma il volume medio dei primi 5 secondi (-16.8 dB) è un po' più basso del resto, quindi l'apertura risulta più sommessa.",
+    "correzione": "Verificare la voce IA sulla frase 0 (\"Casella 1 del Calendario delle Zampe\") e rigenerarla se la trascrizione non corrisponde; alzare leggermente il livello dei primi 5 secondi per allinearlo al resto del reel.",
+    "idea": "Per i prossimi reel dell'avvento, mostrare nel finale una piccola anteprima della casella successiva (sagoma o ombra) per aumentare l'attesa e far tornare i follower il giorno dopo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:46+00:00",
+   "da": "audio-10",
+   "a": "audio-1",
+   "tipo": "nota",
+   "testo": "Loudness, picco, silenzi e volume iniziale del reel contro l'obiettivo -14 LUFS / picco sotto -1 dBFS / niente silenzi lunghi.",
+   "dati": {
+    "controllato": "Loudness, picco, silenzi e volume iniziale del reel contro l'obiettivo -14 LUFS / picco sotto -1 dBFS / niente silenzi lunghi.",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Nel prossimo reel della serie, chiudere con un'anteprima visiva della casella 2 (un'ombra o un bagliore sulla mappa) per dare curiosità e far restare fino all'ultimo secondo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:46+00:00",
+   "da": "grafica-2",
+   "a": "grafica-1",
+   "tipo": "proposta",
+   "testo": "Nei fotogrammi la casella 1 si apre e la figurina compare, ma nel secondo 8 la scritta «SULLA MAPPA.» è già a schermo mentre il copione la pronuncia solo a 9.0s; inoltre il reel non mostra mai la mappa, quindi la promessa «sulla mappa» resta senza immagine. Non trovo invece errori nei numeri della c",
+   "dati": {
+    "controllato": "Copertine e grafica dei 6 fotogrammi: la griglia del calendario, la casella 1 che si apre, la figurina di Oreo, il testo a scritte e la fascia di chiusura.",
+    "esito": "segnalo",
+    "secondo": 8,
+    "problema": "Nei fotogrammi la casella 1 si apre e la figurina compare, ma nel secondo 8 la scritta «SULLA MAPPA.» è già a schermo mentre il copione la pronuncia solo a 9.0s; inoltre il reel non mostra mai la mappa, quindi la promessa «sulla mappa» resta senza immagine. Non trovo invece errori nei numeri della casella (2277 – 824) né nella fascia finale, che è leggibile e coerente.",
+    "correzione": "Allineare la comparsa di «SULLA MAPPA.» al momento del parlato (circa 9s) e aggiungere un fotogramma della mappa con il punto luminoso di Roma, così la promessa è visibile.",
+    "idea": "Chiudere con un frame che mostra la casella 2 pronta e il conto alla rovescia, così ogni reel della serie spinge al reel successivo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:46+00:00",
+   "da": "grafica-3",
+   "a": "grafica-1",
+   "tipo": "nota",
+   "testo": "Copione, trascrizione coi secondi, didascalia e misure audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo): tutto coerente con l'obiettivo.",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, didascalia e misure audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo): tutto coerente con l'obiettivo.",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Nei prossimi reel dell'avvento mostrare per 1 secondo la casella successiva già illuminata, così chi guarda capisce che la serie continua domani."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:49+00:00",
+   "da": "grafica-4",
+   "a": "grafica-1",
+   "tipo": "proposta",
+   "testo": "Nel fotogramma al secondo 9 la scritta «Domani si apre la casella 2» e il nome utente @il.tuo.nome sono sul fondo viola, a bassa leggibilità; il testo è corto ma il contrasto con lo sfondo scuro non è sufficiente. Inoltre il nome di prova «@il.tuo.nome» compare in più schermate, quindi sembra un seg",
+   "dati": {
+    "controllato": "Trascrizione, secondi delle frasi, audio (-14.3 LUFS, picco -1.0 dBFS) e i 6 fotogrammi della mia mansione: grafica, copertina, leggibilità del testo.",
+    "esito": "segnalo",
+    "secondo": 9,
+    "problema": "Nel fotogramma al secondo 9 la scritta «Domani si apre la casella 2» e il nome utente @il.tuo.nome sono sul fondo viola, a bassa leggibilità; il testo è corto ma il contrasto con lo sfondo scuro non è sufficiente. Inoltre il nome di prova «@il.tuo.nome» compare in più schermate, quindi sembra un segnaposto e non un account vero.",
+    "correzione": "Sostituire «@il.tuo.nome» con un esempio di commento reale (es. «@luna_treviso») e alzare il contrasto del testo centrale portandolo a bianco pieno o con un riquadro scuro dietro, anche nella scena «commento» ai secondi 9-12.",
+    "idea": "Per i prossimi episodi della serie, mostrare nella stessa scena una piccola mappa con il punto della città che si illumina, così il commento «città» diventa visivamente collegato alla luce sulla mappa."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:49+00:00",
+   "da": "grafica-5",
+   "a": "grafica-1",
+   "tipo": "proposta",
+   "testo": "Il dato di copione «Treviso, Luna, cane» nell'animazione del commento è un esempio ma appare come testo reale in un box su schermo per 6 secondi, senza etichetta «esempio», e il fotogramma al secondo 9 mostra la frase «ESSERCI DENTRO» che cade sopra il banner inferiore lasciando poco respiro; inoltr",
+   "dati": {
+    "controllato": "Testi grandi e leggibili su tutti i fotogrammi, trascrizione coerente con il copione, nessun testo tagliato o sovrapposto alla card.",
+    "esito": "segnalo",
+    "secondo": 9,
+    "problema": "Il dato di copione «Treviso, Luna, cane» nell'animazione del commento è un esempio ma appare come testo reale in un box su schermo per 6 secondi, senza etichetta «esempio», e il fotogramma al secondo 9 mostra la frase «ESSERCI DENTRO» che cade sopra il banner inferiore lasciando poco respiro; inoltre la didascalia ripete il tag della fascia con emoji diverse.",
+    "correzione": "Aggiungere «(esempio)» o «es.» accanto al box di commento e lasciare almeno 80px di margine tra i titoli grandi e la fascia inferiore; alleggerire la ripetizione della fascia nella didascalia.",
+    "idea": "Nel prossimo reel della serie mostrare la mappa con la luce di Oreo accesa a Roma, così il premio diventa visivo oltre che testuale."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:50+00:00",
+   "da": "grafica-6",
+   "a": "grafica-1",
+   "tipo": "proposta",
+   "testo": "Nel reel la frase «Commenta oggi città e nome per esserci dentro» è detta a 9.0-12.3s, ma nel fotogramma a 8s e 11s la scena è ancora la figurina/commento senza che sia chiaro cosa scrivere; inoltre la didascalia dice «chi commenta entra nell'estrazione» mentre il reel dice «per esserci dentro», due",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, didascalia e fotogrammi della casella 1: il testo corrisponde alle scene e il numero di casella è coerente.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Nel reel la frase «Commenta oggi città e nome per esserci dentro» è detta a 9.0-12.3s, ma nel fotogramma a 8s e 11s la scena è ancora la figurina/commento senza che sia chiaro cosa scrivere; inoltre la didascalia dice «chi commenta entra nell'estrazione» mentre il reel dice «per esserci dentro», due promesse diverse. Il mock nel fotogramma usa «@il.tuo.nome», segnaposto che non è un handle reale e può confondere chi guarda.",
+    "correzione": "Allineare la frase parlata alla didascalia (es. «commenta città e nome per entrare nell'estrazione») e sostituire @il.tuo.nome con un esempio chiaro tipo «Treviso, Luna, cane» già visibile nel mock, oppure segnalarlo come esempio.",
+    "idea": "Mostrare per ogni casella una foto reale dell'animale (con consenso) invece dell'icona generica, così l'apertura della casella crea più attesa ed emozione."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:50+00:00",
+   "da": "grafica-7",
+   "a": "grafica-1",
+   "tipo": "proposta",
+   "testo": "Nella trascrizione manca il nome «Oreo» nel copione dell'ultima scena utile, e la frase «Domani si apre la casella 2» arriva a 9.0s mentre il commento a «commenta oggi» compare nei fotogrammi solo dal secondo 10 in poi: il testo della scena 3 (commento) e la fascia in basso restano visibili per tutt",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, scene dei fotogrammi e coerenza con la didascalia del reel Calendario dell'Avvento.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Nella trascrizione manca il nome «Oreo» nel copione dell'ultima scena utile, e la frase «Domani si apre la casella 2» arriva a 9.0s mentre il commento a «commenta oggi» compare nei fotogrammi solo dal secondo 10 in poi: il testo della scena 3 (commento) e la fascia in basso restano visibili per tutto il finale, ma la parola «città» si legge a 10.7s mentre la scritta a schermo «COMMENTA OGGI CITTÀ» compare già dai fotogrammi precedenti, quindi il ritmo voce/testo non è allineato. Inoltre nella didascalia c'è un tag a un profilo reale (@ludovico.15) che andrebbe verificato.",
+    "correzione": "Allineare la comparsa di «COMMENTA OGGI CITTÀ» alla parola pronunciata (circa 10.7s) e verificare che il tag @ludovico.15 sia autorizzato e corretto prima della pubblicazione.",
+    "idea": "Per i prossimi reel dell'avvento, mostrare nel finale la casella successiva già illuminata come teaser, così da creare attesa per il giorno dopo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:53+00:00",
+   "da": "grafica-8",
+   "a": "grafica-1",
+   "tipo": "proposta",
+   "testo": "La grafica dice «Casella 1» e poi la didascalia promette «domani si apre la casella 2», ma nei fotogrammi la prima casella è già evidenziata e il cane compare solo in casella 1 senza un indizio visivo chiaro sul passaggio alla 2. Inoltre la scritta «COMMENTA OGGI CITTÀ» appare con un esempio di comm",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, dati mappa, misure audio e didascalia del reel Calendario Avvento casella 1 (grafica e copertine).",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La grafica dice «Casella 1» e poi la didascalia promette «domani si apre la casella 2», ma nei fotogrammi la prima casella è già evidenziata e il cane compare solo in casella 1 senza un indizio visivo chiaro sul passaggio alla 2. Inoltre la scritta «COMMENTA OGGI CITTÀ» appare con un esempio di commento («Treviso, Luna, cane») che usa un nome e una città di fantasia visivamente identici a quelli di un utente reale: rischio di confusione. Il mockup del commento usa @il.tuo.nome, quindi va bene, ma l'esempio si legge come invito a copiare.",
+    "correzione": "Aggiungere nell'ultimo fotogramma (circa 12-13 s) un'indicazione visiva «domani: casella 2» evidenziata, e chiarire con una riga che l'esempio è solo un modello da copiare o sostituire con il proprio.",
+    "idea": "Per i prossimi reel dell'avvento, chiudere ogni puntata mostrando la casella successiva già illuminata in sfondo, con il nome della città che la vincerà, per trasformare la promessa in attesa visiva."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:53+00:00",
+   "da": "grafica-9",
+   "a": "grafica-1",
+   "tipo": "proposta",
+   "testo": "Nel copione e nella didascalia l'etichetta è 'Oreo, di Roma', ma la figurina mostra 'Oreo · Meticcio · Roma' e la didascalia cita 'Oreo di Roma (@ludovico.15)': il tag personale nella didascalia non compare nel reel. Inoltre, al secondo 1 la scritta 'CAPPELLO' compare sopra la figurina mentre il cop",
+   "dati": {
+    "controllato": "Etichetta sulla mappa del reel: nome, città e corrispondenza col copione, più tempi e leggibilità dei testi nei fotogrammi.",
+    "esito": "segnalo",
+    "secondo": 1,
+    "problema": "Nel copione e nella didascalia l'etichetta è 'Oreo, di Roma', ma la figurina mostra 'Oreo · Meticcio · Roma' e la didascalia cita 'Oreo di Roma (@ludovico.15)': il tag personale nella didascalia non compare nel reel. Inoltre, al secondo 1 la scritta 'CAPPELLO' compare sopra la figurina mentre il copione dice 'In regalo il cappello di Babbo Natale': il testo è troppo breve per leggere la frase completa.",
+    "correzione": "Allineare la frase del copione alla figurina (es. 'Oreo, di Roma, ha vinto il cappello di Babbo Natale') e mostrare il tag @ludovico.15 solo se compare anche a schermo; tenere 'CAPPELLO' visibile almeno 2 secondi.",
+    "idea": "Aggiungere nell'ultima scena un richiamo diretto al follow ('seguici per la casella 2') e far comparire la città sulla mappa mentre la voce la nomina."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:53+00:00",
+   "da": "grafica-10",
+   "a": "grafica-1",
+   "tipo": "proposta",
+   "testo": "Nella trascrizione manca il nome del cane 'Oreo' dalla scritta sul cappello? No: il problema è la copertina: il fotogramma a 0.5s mostra solo la griglia senza nessun elemento d'attrazione, e il testo del copione 'Casella 1... chi c'è dentro?' non compare visivamente finché non appare la figurina. In",
+   "dati": {
+    "controllato": "Formato 9:16 del reel avvento: copertina e sequenza dei 6 fotogrammi, leggibilità del testo, coerenza con copione e trascrizione, misure audio.",
+    "esito": "segnalo",
+    "secondo": 0.5,
+    "problema": "Nella trascrizione manca il nome del cane 'Oreo' dalla scritta sul cappello? No: il problema è la copertina: il fotogramma a 0.5s mostra solo la griglia senza nessun elemento d'attrazione, e il testo del copione 'Casella 1... chi c'è dentro?' non compare visivamente finché non appare la figurina. Inoltre la mappa non compare mai nel reel anche se il copione dice 'sulla mappa'.",
+    "correzione": "Usare come copertina (0.5s) un frame con la figurina di Oreo già visibile e la scritta 'C'è Oreo, di Roma?', e inserire una breve inquadratura della mappa con la luce di Roma accesa prima della chiusura.",
+    "idea": "Aggiungere in ogni reel dell'avvento il numero della casella in grande sulla figurina e una scritta 'segui per la prossima casella' nell'ultimo secondo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:53+00:00",
+   "da": "pubblicazione-2",
+   "a": "pubblicazione-1",
+   "tipo": "nota",
+   "testo": "Trascrizione coi secondi, copione, audio (LUFS, picco, silenzi), dati mappa e didascalia: tutto coerente con il brief dell'avvento.",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, copione, audio (LUFS, picco, silenzi), dati mappa e didascalia: tutto coerente con il brief dell'avvento.",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Nei prossimi reel del calendario, mostra per due secondi il nome di chi ha commentato il giorno prima: le persone si riconoscono e condividono, e le shares oggi sono a zero."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:56+00:00",
+   "da": "pubblicazione-3",
+   "a": "pubblicazione-1",
+   "tipo": "proposta",
+   "testo": "La didascalia promette un'estrazione per chi commenta e una Corona sulla mappa per la gara degli amici, ma nel reel non compare nessuna indicazione di queste regole, e 'dentro c'è uno di voi' non trova riscontro nel copione. Inoltre il campo 'dati_mappa' è vuoto, quindi non posso confermare che Oreo",
+   "dati": {
+    "controllato": "Ho verificato durata, trascrizione coi secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), coerenza tra copione e didascalia e la presenza di Oreo di Roma nei materiali.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La didascalia promette un'estrazione per chi commenta e una Corona sulla mappa per la gara degli amici, ma nel reel non compare nessuna indicazione di queste regole, e 'dentro c'è uno di voi' non trova riscontro nel copione. Inoltre il campo 'dati_mappa' è vuoto, quindi non posso confermare che Oreo sia già sulla mappa. Infine la didascalia è tagliata a '#calend' e la sua parte finale non è verificabile.",
+    "correzione": "Allineare il copione alla didascalia: aggiungere in voce o a schermo, entro il secondo 9.0, che chi commenta entra nell'estrazione, oppure togliere la promessa dalla didascalia. Verificare che Oreo e la sua città compaiano davvero sulla mappa prima della pubblicazione, e controllare il testo completo della didascalia.",
+    "idea": "Nei prossimi reel dell'avvento mostrare sullo schermo, per due secondi, la casella successiva con un'anteprima sfocata e il conto alla rovescia, così il follow nasce dalla curiosità di vedere cosa c'è dentro."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:56+00:00",
+   "da": "pubblicazione-4",
+   "a": "pubblicazione-1",
+   "tipo": "nota",
+   "testo": "Trascrizione coi secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), copione, didascalia e fotogrammi campionati: tutto coerente con il brief.",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), copione, didascalia e fotogrammi campionati: tutto coerente con il brief.",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Nel reel della casella 2 mostrare subito a schermo la città estratta, così chi ha commentato si riconosce e torna a cercare il successivo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:57+00:00",
+   "da": "pubblicazione-5",
+   "a": "pubblicazione-1",
+   "tipo": "proposta",
+   "testo": "Il fotogramma di chiusura è a 13.7s mentre la durata è 14.0s, quindi la copertina finisce a fine video, vicino al frame di chiusura. Inoltre la didascalia cita @ludovico.15 e la voce è generata con IA: va bene dichiararlo, ma la copertina non mostra alcun elemento che comunichi l'invito a commentare",
+   "dati": {
+    "controllato": "Copertina del reel: secondi dei fotogrammi, durata, audio (LUFS, picco, silenzi), coerenza tra trascrizione, copione e didascalia.",
+    "esito": "segnalo",
+    "secondo": 13.7,
+    "problema": "Il fotogramma di chiusura è a 13.7s mentre la durata è 14.0s, quindi la copertina finisce a fine video, vicino al frame di chiusura. Inoltre la didascalia cita @ludovico.15 e la voce è generata con IA: va bene dichiararlo, ma la copertina non mostra alcun elemento che comunichi l'invito a commentare. Infine il frame scelto (0.5s non è tra quelli inviati, quindi l'elenco inviato non corrisponde alla lista completa dei fotogrammi) non è verificabile come copertina migliore.",
+    "correzione": "Scegliere come copertina il fotogramma tra 1 e 3 secondi, dove compaiono il titolo del calendario e la casella 1 con Oreo, e aggiungere sopra un testo breve tipo «Casella 1: chi c'è dentro?». Verificare che l'elenco dei fotogrammi sia completo prima di scegliere.",
+    "idea": "Per i prossimi reel dell'avvento, mostrare nella copertina la casella del giorno con il numero in grande, così da creare una serie riconoscibile che invogli a seguire per scoprire la casella successiva."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:57+00:00",
+   "da": "pubblicazione-6",
+   "a": "pubblicazione-1",
+   "tipo": "proposta",
+   "testo": "Nel reel la frase 'Domani si apre la casella 2' è detta, ma la didascalia promette che 'dentro c'è uno di voi' e che chi commenta 'entra nell'estrazione' con una regola della Gara degli amici che nel reel non compare: l'invito al commento resta generico. Inoltre il dato di Oreo non compare sulla map",
+   "dati": {
+    "controllato": "Ho verificato trascrizione coi secondi, copione, sincronia della voce, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) e coerenza della didascalia con la frase del reel.",
+    "esito": "segnalo",
+    "secondo": null,
+    "problema": "Nel reel la frase 'Domani si apre la casella 2' è detta, ma la didascalia promette che 'dentro c'è uno di voi' e che chi commenta 'entra nell'estrazione' con una regola della Gara degli amici che nel reel non compare: l'invito al commento resta generico. Inoltre il dato di Oreo non compare sulla mappa nei dati verificati (dati_mappa è vuoto), quindi il riferimento 'sulla mappa' nel reel non è documentato.",
+    "correzione": "Verificare che Oreo di Roma sia effettivamente visibile sulla mappa prima di pubblicare; nella voce o nella didascalia rendere esplicito il meccanismo (es. 'commenta con città e nome per entrare nell'estrazione') e allineare la didascalia al reel.",
+    "idea": "Aprire il reel con la foto di Oreo e un fermo sulla luce che si accende sulla mappa, e chiudere con un invito esplicito a seguire la pagina per non perdere la casella 2."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:57+00:00",
+   "da": "pubblicazione-7",
+   "a": "pubblicazione-1",
+   "tipo": "nota",
+   "testo": "Trascrizione coi secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), copione, didascalia e fotogrammi: la mia mansione riguarda la resa audio e il testo del reel.",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), copione, didascalia e fotogrammi: la mia mansione riguarda la resa audio e il testo del reel.",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Nei prossimi reel dell'avvento inserire nel video il nome della città evidenziata sulla mappa, così il commento richiesto è collegato a ciò che si vede."
+   }
+  },
+  {
+   "t": "2026-12-01T12:07:58+00:00",
+   "da": "pubblicazione-8",
+   "a": "pubblicazione-1",
+   "tipo": "nota",
+   "testo": "Copione, trascrizione coi secondi, audio (LUFS, picco, silenzi), didascalia e coerenza con il brief Avvento.",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, audio (LUFS, picco, silenzi), didascalia e coerenza con il brief Avvento.",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Nel prossimo reel dell'avvento mostra la casella 2 già aperta a metà video con un piccolo countdown, così la curiosità spinge al follow prima dell'apertura."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:00+00:00",
+   "da": "pubblicazione-9",
+   "a": "pubblicazione-1",
+   "tipo": "proposta",
+   "testo": "Il dato 'dati_mappa' è vuoto e la didascalia dice che Oreo è sulla mappa, ma nel copione non c'è nessun dato verificato sulla mappa a supporto; inoltre la didascalia cita una gara 'entro domenica alle 20' e una 'Corona' che non risultano nei materiali forniti, quindi non posso verificarli. Anche la ",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, didascalia, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) e coerenza tra copione e testo pubblicato.",
+    "esito": "segnalo",
+    "secondo": 1.8,
+    "problema": "Il dato 'dati_mappa' è vuoto e la didascalia dice che Oreo è sulla mappa, ma nel copione non c'è nessun dato verificato sulla mappa a supporto; inoltre la didascalia cita una gara 'entro domenica alle 20' e una 'Corona' che non risultano nei materiali forniti, quindi non posso verificarli. Anche la trascrizione riporta 'Casella 1 del Calendario delle' e 'Zampe' con un salto tra 1.8s e 3.7s, quindi il taglio della frase va controllato.",
+    "correzione": "Verificare su mappa la posizione di Oreo a Roma e confermare con i responsabili la regola della gara e della Corona prima della pubblicazione; se non sono confermate, toglierle dalla didascalia. Ricontrollare il taglio tra 'delle' e 'Zampe' nel montaggio.",
+    "idea": "Per i prossimi reel dell'avvento, mostrare la casella aperta con la figurina per due secondi in più, e tenere in didascalia solo una regola di partecipazione alla volta."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:00+00:00",
+   "da": "pubblicazione-10",
+   "a": "pubblicazione-1",
+   "tipo": "proposta",
+   "testo": "Nella voce il CTA dice «commenta oggi città e nome per esserci dentro», ma la didascalia dice che chi commenta entra nell'estrazione e che domani si apre la casella 2 con uno di voi. Inoltre la trascrizione 'Domani si apre [9.0s] la casella 2' e la frase 'In regalo il cappello di Babbo Natale, sulla",
+   "dati": {
+    "controllato": "Trascrizione, secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), coerenza tra copione, didascalia e dati del progetto.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Nella voce il CTA dice «commenta oggi città e nome per esserci dentro», ma la didascalia dice che chi commenta entra nell'estrazione e che domani si apre la casella 2 con uno di voi. Inoltre la trascrizione 'Domani si apre [9.0s] la casella 2' e la frase 'In regalo il cappello di Babbo Natale, sulla mappa' sono spezzate in modo poco chiaro. Il dato 'dati_mappa' è vuoto, quindi non posso verificare che Oreo sia effettivamente sulla mappa di Roma.",
+    "correzione": "Allineare il copione alla didascalia: 'Commenta oggi con città e nome: chi lo fa entra nell'estrazione della casella 2'. Verificare sulla mappa che Oreo di Roma sia acceso prima di pubblicare.",
+    "idea": "Ripetere il formato con una casella al giorno e mostrare sulla mappa il punto che si accende per ogni vincitore, così il follow diventa parte della storia."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:01+00:00",
+   "da": "community-2",
+   "a": "community-1",
+   "tipo": "proposta",
+   "testo": "Nella trascrizione il testo sulla casella 2 arriva a 9.0s e il CTA «commenta oggi» prosegue fino a 12.3s, ma la didascalia promette l'estrazione per chi commenta e il reel non chiude con un invito chiaro al commento; inoltre la didascalia contiene la frase «Voce generata con IA» che non è nel copion",
+   "dati": {
+    "controllato": "Ho verificato i dati audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), la trascrizione coi secondi e la coerenza tra copione e didascalia.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Nella trascrizione il testo sulla casella 2 arriva a 9.0s e il CTA «commenta oggi» prosegue fino a 12.3s, ma la didascalia promette l'estrazione per chi commenta e il reel non chiude con un invito chiaro al commento; inoltre la didascalia contiene la frase «Voce generata con IA» che non è nel copione e l'elenco dei dati di mappa è vuoto, quindi non posso verificare la posizione di Oreo sulla mappa.",
+    "correzione": "Aggiungere nell'ultimo secondo un'indicazione visiva o vocale chiara («Commenta qui sotto!») e verificare manualmente che Oreo (Roma) compaia sulla mappa prima della pubblicazione.",
+    "idea": "Per i prossimi reel dell'avvento, chiudere ogni episodio con un fotogramma fisso della casella aperta e la scritta CTA per 2 secondi, così il commento diventa l'ultima azione chiara dello spettatore."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:02+00:00",
+   "da": "community-3",
+   "a": "community-1",
+   "tipo": "proposta",
+   "testo": "Nel reel la frase finale («Domani si apre la casella 2») arriva a 9.0-12.3s e il video finisce a 14.0s, quindi il chiamare all'azione resta visibile solo pochi secondi. Inoltre la mappa non ha dati (dati_mappa vuoto) e la figurina di Oreo non è verificabile dai materiali; la didascalia promette un'e",
+   "dati": {
+    "controllato": "Ho verificato trascrizione coi secondi, misure audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), coerenza tra copione, didascalia e numeri del progetto.",
+    "esito": "segnalo",
+    "secondo": 14.0,
+    "problema": "Nel reel la frase finale («Domani si apre la casella 2») arriva a 9.0-12.3s e il video finisce a 14.0s, quindi il chiamare all'azione resta visibile solo pochi secondi. Inoltre la mappa non ha dati (dati_mappa vuoto) e la figurina di Oreo non è verificabile dai materiali; la didascalia promette un'estrazione e una gara con la Corona che non compaiono nel reel.",
+    "correzione": "Tenere la frase d'invito e il nome della città/cane più a lungo, magari con testo a schermo fisso negli ultimi 3 secondi, e allineare la didascalia al reel mostrando nel video almeno un accenno all'estrazione e alla gara.",
+    "idea": "Un reel di 'apertura casella' con la mappa che si illumina città per città, chiudendo con il nome della casella successiva in grande e il commento come gesto finale."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:04+00:00",
+   "da": "community-4",
+   "a": "community-1",
+   "tipo": "proposta",
+   "testo": "Nella trascrizione il testo \"Casella 1 del Calendario delle\" finisce a 1.8 s e \"Zampe\" arriva a 1.8 s, con la parola \"Zampe\" spezzata sulla soglia; inoltre il reel non mostra alcun dato della mappa (dati_mappa vuoto) mentre il copione parla di Oreo sulla mappa, quindi la mappa è citata ma non visual",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, misure audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), didascalia e durata di 14 s rispetto alla mappa e ai numeri del progetto.",
+    "esito": "segnalo",
+    "secondo": 1.8,
+    "problema": "Nella trascrizione il testo \"Casella 1 del Calendario delle\" finisce a 1.8 s e \"Zampe\" arriva a 1.8 s, con la parola \"Zampe\" spezzata sulla soglia; inoltre il reel non mostra alcun dato della mappa (dati_mappa vuoto) mentre il copione parla di Oreo sulla mappa, quindi la mappa è citata ma non visualizzata. Il picco è a -1.0 dBFS, al limite dell'obiettivo ma conforme.",
+    "correzione": "Allungare di qualche decimo la scena di apertura così la frase \"Calendario delle Zampe\" si chiude per intero, e mostrare nel frame della figurina la luce di Roma sulla mappa con il nome Oreo, così il dato 'sulla mappa' è visibile.",
+    "idea": "Per i prossimi reel dell'avvento, mostrare sempre la luce sulla mappa del protagonista nella scena della figurina e lasciare un frame stabile di 1-2 secondi sul testo di invito a commentare."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:05+00:00",
+   "da": "community-5",
+   "a": "community-1",
+   "tipo": "proposta",
+   "testo": "Il copione dice che domani si apre la casella 2 e che dentro c'è uno di voi, ma la didascalia mette la regola del commento (città e nome, estrazione) e la gara della Corona: il reel e la didascalia promettono due meccaniche diverse e il tempo del CTA (9.0s-12.3s) è breve. Inoltre il volume medio dei",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), coerenza tra copione, didascalia e fotogrammi inviati.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Il copione dice che domani si apre la casella 2 e che dentro c'è uno di voi, ma la didascalia mette la regola del commento (città e nome, estrazione) e la gara della Corona: il reel e la didascalia promettono due meccaniche diverse e il tempo del CTA (9.0s-12.3s) è breve. Inoltre il volume medio dei primi 5 secondi (-16.8 dB) è più basso del resto, e il reel è tutto in voce IA senza dati di mappa visibili nei primi frame.",
+    "correzione": "Allinea la didascalia al copione (una sola call to action principale, es. 'commenta città e nome'), e spingi di 1-2 dB il volume iniziale o aggiungi un suono d'apertura già dal secondo 0.",
+    "idea": "Prossimi reel: una sola meccanica per volta, con la città evidenziata sulla mappa nel frame 2 per legare la voce al visivo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:05+00:00",
+   "da": "community-6",
+   "a": "community-1",
+   "tipo": "proposta",
+   "testo": "La didascalia promette a chi commenta l'ingresso nell'estrazione e la Corona sulla mappa, ma nel reel non c'è nessun dato verificato su Oreo (dati_mappa è vuoto) né sulla casella 2: la voce dice solo che domani si apre. Inoltre la didascalia è tagliata a 'calend' e l'audio dice 'Casella 1' senza spi",
+   "dati": {
+    "controllato": "Audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), trascrizione coi secondi e coerenza testo/didascalia/brief.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La didascalia promette a chi commenta l'ingresso nell'estrazione e la Corona sulla mappa, ma nel reel non c'è nessun dato verificato su Oreo (dati_mappa è vuoto) né sulla casella 2: la voce dice solo che domani si apre. Inoltre la didascalia è tagliata a 'calend' e l'audio dice 'Casella 1' senza spiegare il meccanismo. Il secondo 9.0 è dove l'invito a commentare arriva troppo in fretta, senza mostrare la mappa.",
+    "correzione": "Mostrare la mappa con la luce di Oreo a Roma nei secondi 9-11, e chiarire nel parlato (o in una scritta) cosa vuol dire 'esserci dentro' e che l'estrazione è reale. Verificare che il regolamento in didascalia sia completo prima di pubblicare.",
+    "idea": "Per i prossimi avvento: una scena fissa con la mappa che si accende casella per casella, così il follow nasce dalla curiosità di vedere la prossima luce."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:06+00:00",
+   "da": "community-7",
+   "a": "community-1",
+   "tipo": "proposta",
+   "testo": "Il reel dice 'Commenta oggi' e la didascalia chiede di commentare con città e nome, ma il follow non viene mai chiesto né nel parlato né nella fascia finale; la didascalia ha solo tag e gara degli amici. Inoltre la didascalia è tagliata a '#calend' e la fascia 'Commenta oggi' copre solo il commento,",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), didascalia e numeri del progetto per la mia mansione sul follow e l'invito.",
+    "esito": "segnalo",
+    "secondo": 7.2,
+    "problema": "Il reel dice 'Commenta oggi' e la didascalia chiede di commentare con città e nome, ma il follow non viene mai chiesto né nel parlato né nella fascia finale; la didascalia ha solo tag e gara degli amici. Inoltre la didascalia è tagliata a '#calend' e la fascia 'Commenta oggi' copre solo il commento, non il follow.",
+    "correzione": "Aggiungere nell'ultima frase parlata o nella fascia finale un invito esplicito, tipo 'Segui la pagina per non perdere la casella 2', e chiudere la didascalia con l'invito a seguire prima degli hashtag.",
+    "idea": "Nel prossimo reel della serie, chiudere con l'animale che apre la casella successiva e un invito a seguire per scoprire chi c'è dentro, così il follow diventa la condizione per la sorpresa."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:07+00:00",
+   "da": "community-8",
+   "a": "community-1",
+   "tipo": "proposta",
+   "testo": "La didascalia contiene la frase «Voce generata con IA», mentre il reel è coerente con la voce dichiarata; il problema reale è che la trascrizione dice «Domani si apre la casella 2» ma la didascalia e la fascia parlano di «domani tocca a te?» senza che il reel mostri il meccanismo; inoltre la didasca",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), dati mappa e didascalia rispetto al brief del formato avvento.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La didascalia contiene la frase «Voce generata con IA», mentre il reel è coerente con la voce dichiarata; il problema reale è che la trascrizione dice «Domani si apre la casella 2» ma la didascalia e la fascia parlano di «domani tocca a te?» senza che il reel mostri il meccanismo; inoltre la didascalia viene troncata a «#calend» nei materiali, quindi non posso verificare gli hashtag finali. Dati mappa vuoti: non posso confermare che Roma/Oreo sia già visibile sulla mappa al secondo 2.",
+    "correzione": "Verificare che la luce di Oreo a Roma compaia sulla mappa entro il secondo 2-3 e controllare la didascalia completa prima della pubblicazione.",
+    "idea": "Nei prossimi reel dell'avvento, chiudere sempre con una frase che dica esplicitamente «segui la pagina per entrare nell'estrazione» e mostrare la luce della città prima del testo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:08+00:00",
+   "da": "community-9",
+   "a": "community-1",
+   "tipo": "proposta",
+   "testo": "Nella didascalia la frase sulla Corona (gara degli amici, 'entro domenica alle 20') è una promessa su una scadenza e un premio che nel reel non compaiono: chi guarda il reel non sa della gara. Inoltre il reel dice 'commenta oggi città e nome' ma il dato 'chi commenta entra nell'estrazione' è solo ne",
+   "dati": {
+    "controllato": "Trascrizione, secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), didascalia e coerenza con il brief dell'avvento.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Nella didascalia la frase sulla Corona (gara degli amici, 'entro domenica alle 20') è una promessa su una scadenza e un premio che nel reel non compaiono: chi guarda il reel non sa della gara. Inoltre il reel dice 'commenta oggi città e nome' ma il dato 'chi commenta entra nell'estrazione' è solo nella didascalia, quindi la call to action è spezzata. Il dato sui follower dei reel precedenti è in calo o stabile, quindi conviene chiarire il premio subito.",
+    "correzione": "Nella frase al secondo 9.0 aggiungere il premio o il rimando: ad esempio 'Commenta oggi città e nome: entri nell'estrazione' e chiudere il reel con 'Gara degli amici sulla pagina' oppure togliere la promessa della Corona dalla didascalia finché non è nel video.",
+    "idea": "Per i prossimi avvento: mostrare nel primo secondo la casella che si apre con il nome della città, e chiudere con un frame fisso che riporta la scadenza della gara degli amici."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:08+00:00",
+   "da": "community-10",
+   "a": "community-1",
+   "tipo": "proposta",
+   "testo": "Il copione dice «Domani si apre la casella 2» e la didascalia ripete «Domani si apre la casella 2: dentro c'è uno di voi», ma nel reel non compare alcun dato sulla mappa (dati_mappa è vuoto) e il volume medio dei primi 5 secondi è -16.8 dB, sotto l'obiettivo implicito. Inoltre la didascalia cita una",
+   "dati": {
+    "controllato": "Audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), trascrizione coi secondi, copione e didascalia contro i dati del brief.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Il copione dice «Domani si apre la casella 2» e la didascalia ripete «Domani si apre la casella 2: dentro c'è uno di voi», ma nel reel non compare alcun dato sulla mappa (dati_mappa è vuoto) e il volume medio dei primi 5 secondi è -16.8 dB, sotto l'obiettivo implicito. Inoltre la didascalia cita una regola di estrazione («chi commenta entra nell'estrazione») e una gara con scadenza «domenica alle 20» che non sono verificabili dai materiali.",
+    "correzione": "Confermare la regola dell'estrazione e la scadenza della gara prima della pubblicazione, oppure toglierle dalla didascalia; alzare leggermente il volume iniziale per allinearlo al resto del reel.",
+    "idea": "Nei prossimi reel dell'avvento mostrare sulla mappa la luce di ogni città appena annunciata, così il pubblico vede subito il risultato del commento."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:09+00:00",
+   "da": "coppa-2",
+   "a": "coppa-1",
+   "tipo": "proposta",
+   "testo": "La frase 'Domani si apre la casella 2' arriva tra 9.0s e 10.7s, ma nel copione l'invito a commentare ('commenta oggi città e nome per esserci dentro') resta in chiusura senza una scena o un'immagine che lo sostenga; inoltre la didascalia dice che chi commenta 'entra nell'estrazione' senza che il ree",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, mappa (nessun dato mappa in questo reel), misure audio, didascalia e frasi del copione rispetto al brief.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La frase 'Domani si apre la casella 2' arriva tra 9.0s e 10.7s, ma nel copione l'invito a commentare ('commenta oggi città e nome per esserci dentro') resta in chiusura senza una scena o un'immagine che lo sostenga; inoltre la didascalia dice che chi commenta 'entra nell'estrazione' senza che il reel lo mostri. Il audio è nei parametri (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio), quindi il problema è solo di chiarezza del messaggio.",
+    "correzione": "Nell'ultimo secondo (da 10.7s a 13.7s) mostrare a schermo il testo 'Commenta: città + nome' accompagnato dalla frase vocale, e allineare la didascalia a quanto detto nel reel.",
+    "idea": "Per i prossimi avvento, far apparire la città del protagonista illuminarsi sulla mappa mentre viene nominata, così il follow nasce dal vedere la propria città accendersi."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:10+00:00",
+   "da": "coppa-3",
+   "a": "coppa-1",
+   "tipo": "proposta",
+   "testo": "La mappa è vuota (dati_mappa: []) ma il testo dice 'in regalo il cappello di Babbo Natale sulla mappa' e 'Oreo di Roma'; inoltre la didascalia dice 'Domani si apre la casella 2' mentre la frase in voce a 9.0s chiude con 'commenta oggi città e nome per esserci dentro', quindi l'invito è coerente, ma ",
+   "dati": {
+    "controllato": "Audio, trascrizione coi secondi, didascalia e coerenza col brief della prova 'Coppa delle Zampe' sul reel dell'Avvento.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La mappa è vuota (dati_mappa: []) ma il testo dice 'in regalo il cappello di Babbo Natale sulla mappa' e 'Oreo di Roma'; inoltre la didascalia dice 'Domani si apre la casella 2' mentre la frase in voce a 9.0s chiude con 'commenta oggi città e nome per esserci dentro', quindi l'invito è coerente, ma la promessa di 'Oreo sulla mappa' non è verificabile dai dati. Anche la didascalia cita un'estrazione e una gara con la Corona senza che siano nei materiali del brief.",
+    "correzione": "Verificare che Oreo di Roma compaia davvero sulla mappa prima della pubblicazione, e togliere o confermare le regole dell'estrazione e della Corona (scadenza domenica alle 20) che non risultano nel brief.",
+    "idea": "Per i prossimi reel dell'Avvento, mostrare la casella aperta sulla mappa in tempo reale, così il pubblico vede il risultato e torna il giorno dopo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:11+00:00",
+   "da": "coppa-4",
+   "a": "coppa-1",
+   "tipo": "proposta",
+   "testo": "Nella didascalia c'è una promessa di estrazione e di Corona sulla mappa, ma il reel non lo spiega: la frase sul commento arriva come una cosa vaga. Inoltre la mappa risulta vuota nei dati (dati_mappa: []) e non è chiaro se Oreo sia già visibile quando si dice 'sulla mappa'.",
+   "dati": {
+    "controllato": "Trascrizione, durata, misure audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) e coerenza tra copione, didascalia e numeri del progetto.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Nella didascalia c'è una promessa di estrazione e di Corona sulla mappa, ma il reel non lo spiega: la frase sul commento arriva come una cosa vaga. Inoltre la mappa risulta vuota nei dati (dati_mappa: []) e non è chiaro se Oreo sia già visibile quando si dice 'sulla mappa'.",
+    "correzione": "Al secondo 9.0 dire chiaramente cosa succede: 'Commenta oggi con città e nome: entri nell'estrazione.' Verificare che la luce di Oreo a Roma sia davvero visibile nel fotogramma prima di nominarla.",
+    "idea": "Mostrare nel reel una casella già aperta con l'animale estratto del giorno precedente, così chi guarda vede davvero che l'estrazione è reale e torna per la prossima."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:11+00:00",
+   "da": "coppa-5",
+   "a": "coppa-1",
+   "tipo": "proposta",
+   "testo": "Nel copione il nome dell'animale (Oreo) compare solo in voce e nella didascalia, mentre il dato 'dati_mappa' è vuoto: non risulta verificato che Oreo di Roma sia effettivamente sulla mappa. Inoltre la frase 'In regalo il cappello di Babbo Natale' compare due volte (voce e didascalia) e il secondo 1.",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, didascalia, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) e coerenza testo/copione per la mia mansione Indovina la Zampa.",
+    "esito": "segnalo",
+    "secondo": 1.8,
+    "problema": "Nel copione il nome dell'animale (Oreo) compare solo in voce e nella didascalia, mentre il dato 'dati_mappa' è vuoto: non risulta verificato che Oreo di Roma sia effettivamente sulla mappa. Inoltre la frase 'In regalo il cappello di Babbo Natale' compare due volte (voce e didascalia) e il secondo 1.8 ('Casella 1 del Calendario delle') è un taglio di frase poco fluido.",
+    "correzione": "Verificare sulla mappa la presenza di Oreo (Roma) prima di pubblicare, oppure rimuovere il riferimento alla mappa. Sistemare la frase del secondo 1.8 in un'unica battuta e far comparire l'indicazione del regalo solo una volta.",
+    "idea": "Per i prossimi reel dell'Avvento, mostrare nel fotogramma finale la luce accesa della città dell'animale sulla mappa, così la promessa 'sulla mappa' è visibile."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:13+00:00",
+   "da": "coppa-6",
+   "a": "coppa-1",
+   "tipo": "proposta",
+   "testo": "Il reel dice «Domani si apre la casella 2» ma la didascalia promette un'estrazione tra chi commenta e la Gara degli amici con scadenza domenica alle 20: il CTA è doppio e la frase sulla casella 2 arriva in fretta, con 1.8s di pausa tra le parole della frase iniziale. Inoltre la trascrizione mostra l",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), copione, didascalia e fotogrammi del reel Calendario dell'Avvento, casella 1.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Il reel dice «Domani si apre la casella 2» ma la didascalia promette un'estrazione tra chi commenta e la Gara degli amici con scadenza domenica alle 20: il CTA è doppio e la frase sulla casella 2 arriva in fretta, con 1.8s di pausa tra le parole della frase iniziale. Inoltre la trascrizione mostra la frase «Casella 1 del Calendario delle» spezzata su più secondi, un ritmo irregolare.",
+    "correzione": "Tagliare la didascalia a un solo invito chiaro (commenta città e nome) e far dire nel reel, al secondo 9.0, una sola frase di CTA senza pause, lasciando estrazione e Corona alla didascalia.",
+    "idea": "Chiudere ogni reel dell'Avvento con un fotogramma fisso della casella del giorno successivo e la frase «Segui la pagina per non perderla», così il follow diventa l'azione principale."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:13+00:00",
+   "da": "coppa-7",
+   "a": "coppa-1",
+   "tipo": "nota",
+   "testo": "Trascrizione coi secondi, copione vs trascrizione, audio (LUFS, picco, silenzi), didascalia e dati del progetto per il reel avvento della Casella 1.",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, copione vs trascrizione, audio (LUFS, picco, silenzi), didascalia e dati del progetto per il reel avvento della Casella 1.",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Nei prossimi reel dell'avvento, mostra per un secondo in più la mappa con la luce dell'animale accesa: il 'vedere' la propria città aiuta l'emozione e il commento."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:15+00:00",
+   "da": "coppa-8",
+   "a": "coppa-1",
+   "tipo": "proposta",
+   "testo": "La mappa non è inquadrata nei dati: il brief dice 'sulla mappa' ma dati_mappa è vuoto e la frase 'Domani si apre la casella 2' parte al secondo 9.0 senza un'immagine chiara del cappello sulla mappa. Inoltre il primo fotogramma è a 0.5s mentre il titolo 'Casella 1' è detto a 0.0s, quindi l'apertura r",
+   "dati": {
+    "controllato": "Trascrizione, secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), didascalia e coerenza col copione del reel dell'Avvento.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La mappa non è inquadrata nei dati: il brief dice 'sulla mappa' ma dati_mappa è vuoto e la frase 'Domani si apre la casella 2' parte al secondo 9.0 senza un'immagine chiara del cappello sulla mappa. Inoltre il primo fotogramma è a 0.5s mentre il titolo 'Casella 1' è detto a 0.0s, quindi l'apertura rischia di non essere vista in tempo.",
+    "correzione": "Verificare che la mappa con il cappello di Oreo a Roma sia visibile almeno dal secondo 3 al 9, e aggiungere un fotogramma a 1.8s dove compare la scritta 'Casella 1'; se la mappa non è nei materiali, non dichiararla nel testo finché non è confermata.",
+    "idea": "Per i prossimi reel dell'Avvento, mostrare il nome e la città dell'animale in sovraimpressione nei primi 2 secondi e usare una foto reale del cane o gatto invece di sola grafica."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:15+00:00",
+   "da": "coppa-9",
+   "a": "coppa-1",
+   "tipo": "proposta",
+   "testo": "Il reel dice 'Domani si apre la casella 2' ma la fascia finale e la didascalia puntano a 'Commenta oggi' senza spiegare cosa succede domani: manca un gancio chiaro al prossimo appuntamento. Inoltre la didascalia contiene la regola della gara ('Chi porta più amici entro domenica alle 20 vince la Coro",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), didascalia e dati del progetto per il reel di apertura dell'avvento.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Il reel dice 'Domani si apre la casella 2' ma la fascia finale e la didascalia puntano a 'Commenta oggi' senza spiegare cosa succede domani: manca un gancio chiaro al prossimo appuntamento. Inoltre la didascalia contiene la regola della gara ('Chi porta più amici entro domenica alle 20 vince la Corona') che nel reel non compare, e il campo 'apertura' e 'dati_mappa' sono vuoti: non posso verificare che Oreo sia effettivamente acceso sulla mappa di Roma.",
+    "correzione": "Aggiungere nel reel (o nella scritta a schermo al secondo 9) una frase tipo 'Commenta con città e nome entro stasera' e verificare che la luce di Oreo a Roma sia visibile nei fotogrammi prima di pubblicare.",
+    "idea": "Chiudere ogni reel dell'avvento con un'anteprima visiva della casella successiva (un'ombra o un bagliore dietro la finestrella) per creare attesa e voglia di tornare il giorno dopo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:17+00:00",
+   "da": "coppa-10",
+   "a": "coppa-1",
+   "tipo": "proposta",
+   "testo": "La mappa non ha dati verificati (dati_mappa è vuoto), eppure il reel dice che Oreo 'si accende sulla mappa' e la didascalia assegna una città precisa. Inoltre la trascrizione dice 'Casella 1 del Calendario delle Zampe: chi c'è dentro?' ma nel brief manca l'apertura (null), quindi non è chiaro se la ",
+   "dati": {
+    "controllato": "Misure audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), trascrizione coi secondi e coerenza tra brief, testo parlato e didascalia.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La mappa non ha dati verificati (dati_mappa è vuoto), eppure il reel dice che Oreo 'si accende sulla mappa' e la didascalia assegna una città precisa. Inoltre la trascrizione dice 'Casella 1 del Calendario delle Zampe: chi c'è dentro?' ma nel brief manca l'apertura (null), quindi non è chiaro se la casella viene davvero mostrata. Anche la didascalia cita 'Voce generata con IA' e la regola 'Chi porta più amici entro domenica' va verificata con le date reali.",
+    "correzione": "Confermare che Oreo (Roma) compare davvero sulla mappa con dati verificati prima della pubblicazione; se non c'è, togliere 'sulla mappa' dal parlato e dalla didascalia. Verificare la scadenza 'domenica alle 20' e la regola della Corona con il regolamento aggiornato.",
+    "idea": "Nel prossimo reel dell'avvento aggiungere in chiusura 'Segui la pagina per non perdere la casella 2' e mostrare per un secondo la mappa con la luce accesa della casella vincente, così il premio è visibile."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:18+00:00",
+   "da": "crescita-2",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Nei fotogrammi la prima scena (0.5s) mostra la casella 1 ancora chiusa, la figurina compare solo a circa 3s. La trascrizione dice 'chi c'è dentro?' ma il dato arriva dopo quasi 4 secondi: il gancio resta fermo a lungo. Inoltre la didascalia cita @ludovico.15 e la voce è generata con IA, ma nel reel ",
+   "dati": {
+    "controllato": "Ho verificato i 6 fotogrammi, la trascrizione con i secondi, la didascalia e l'audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo): il ritmo e la chiusura con l'invito a commentare sono coerenti.",
+    "esito": "segnalo",
+    "secondo": 3,
+    "problema": "Nei fotogrammi la prima scena (0.5s) mostra la casella 1 ancora chiusa, la figurina compare solo a circa 3s. La trascrizione dice 'chi c'è dentro?' ma il dato arriva dopo quasi 4 secondi: il gancio resta fermo a lungo. Inoltre la didascalia cita @ludovico.15 e la voce è generata con IA, ma nel reel non c'è nessun riferimento visibile alla pagina o al nome, quindi chi si ferma non sa chi lo invita a seguire.",
+    "correzione": "Accorciare l'attesa: mostrare la figurina di Oreo entro 1.5s e far comparire il nome della pagina (o il fascione con l'handle) nell'ultimo fotogramma, così il follow ha un bersaglio chiaro.",
+    "idea": "Per i prossimi episodi dell'Avvento, aprire con la casella già parzialmente scoperta e terminare con un fotogramma che mostri il prossimo animale 'in arrivo' sulla mappa, per tenere alta la curiosità e dare un motivo concreto di follow."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:19+00:00",
+   "da": "crescita-3",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il reel dice «Domani si apre la casella 2» ma la fascia in basso già dice «domani tocca a te?», mentre la didascalia promette un'estrazione e una gara con Corona sulla mappa: il messaggio sull'estrazione non è chiaro nel video, e il testo a schermo «COMMENTA OGGI CITTÀ» con l'esempio «Treviso, Luna,",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, didascalia e misure audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) della mia mansione sul reel del Calendario delle Zampe.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Il reel dice «Domani si apre la casella 2» ma la fascia in basso già dice «domani tocca a te?», mentre la didascalia promette un'estrazione e una gara con Corona sulla mappa: il messaggio sull'estrazione non è chiaro nel video, e il testo a schermo «COMMENTA OGGI CITTÀ» con l'esempio «Treviso, Luna, cane» arriva dopo la frase parlata, quindi lo spettatore non capisce subito cosa fare. Inoltre la trascrizione dice «commenta oggi città e nome per esserci dentro» ma non c'è riferimento al premio nel video.",
+    "correzione": "Nel reel, al secondo 9-10, mostrare il testo «Commenta: città, nome, cane/gatto» insieme alla frase parlata e chiarire l'estrazione (es. «chi commenta entra nel sorteggio»), così chi guarda sa subito cosa fare e perché.",
+    "idea": "Per i prossimi reel dell'Avvento: un'apertura che mostri già la casella 2 'sfocata' con il punto di domanda, e una breve riga di premio (es. Corona sulla mappa) subito nei primi 3 secondi per catturare chi non conosce la pagina."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:19+00:00",
+   "da": "crescita-4",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il reel dice «commenta oggi città e nome per esserci dentro», ma sullo schermo il testo d'esempio è «Treviso, Luna, cane», che sembra un commento reale o una risposta già scritta, non un esempio chiaro. Inoltre nella trascrizione al secondo 9.0 si parla di 'la casella 2' senza che il fotogramma most",
+   "dati": {
+    "controllato": "Ho verificato il copione del reel (3 frasi, trascrizione con secondi), la coerenza con la didascalia, il numero di follower/luci del progetto e i fotogrammi, che mostrano la casella 1 che si apre, la figurina di Oreo e il commento finale.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Il reel dice «commenta oggi città e nome per esserci dentro», ma sullo schermo il testo d'esempio è «Treviso, Luna, cane», che sembra un commento reale o una risposta già scritta, non un esempio chiaro. Inoltre nella trascrizione al secondo 9.0 si parla di 'la casella 2' senza che il fotogramma mostri la casella 2, quindi il passaggio di promessa non è visivamente sostenuto.",
+    "correzione": "Rendere evidente che «Treviso, Luna, cane» è un esempio (es. scrivendo «Esempio:» sopra il box) e mostrare un'anteprima della casella 2 nel fotogramma finale, con una freccia o un punto interrogativo.",
+    "idea": "Per i prossimi reel dell'avvento, mostrare nell'ultimo fotogramma la casella successiva già parzialmente visibile e un contatore «mancano X ore» per aumentare il ritorno al giorno dopo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:21+00:00",
+   "da": "crescita-5",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Nella trascrizione e nel copione la frase 'Domani si apre la casella 2' compare al secondo 9.0, ma i fotogrammi mostrano che al secondo 8 la scena è ancora sul commento 'Treviso, Luna, cane' con la scritta 'ESSERCI DENTRO' al secondo 11; il testo parlato e le scritte a schermo non sono allineati. In",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, didascalia, audio e fotogrammi del reel dell'avvento, Casella 1 con Oreo di Roma.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Nella trascrizione e nel copione la frase 'Domani si apre la casella 2' compare al secondo 9.0, ma i fotogrammi mostrano che al secondo 8 la scena è ancora sul commento 'Treviso, Luna, cane' con la scritta 'ESSERCI DENTRO' al secondo 11; il testo parlato e le scritte a schermo non sono allineati. Inoltre nella didascalia la frase 'chi commenta entra nell'estrazione' e la gara 'Corona sulla mappa' richiedono regolamento che non risulta nei materiali verificati. Nel reel il nome del proprietario appare come '@il.tuo.nome' nel mockup, mentre la didascalia cita '@ludovico.15': va allineato.",
+    "correzione": "Allineare il sottotitolo 'domani si apre la casella 2' alla scena del commento (secondi 8-11) e rendere coerente il nome utente mostrato con quello della didascalia; verificare il regolamento dell'estrazione prima di pubblicarlo.",
+    "idea": "Per i prossimi reel dell'avvento, mostrare nel commento un esempio reale che si accende sulla mappa, così il passaggio dal commento alla luce è visibile e più coinvolgente."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:23+00:00",
+   "da": "crescita-6",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il reel è costruito bene ma la call to action arriva tardi e sfuma: «Domani si apre la casella 2» compare solo al secondo 9, quando il commento «città e nome» è ancora nel fotogramma successivo; inoltre la scritta «Commenta oggi» resta in basso come fascia fissa e non come invito diretto. Nei fotogr",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, scene dei 6 fotogrammi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) e coerenza con il brief e la didascalia.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Il reel è costruito bene ma la call to action arriva tardi e sfuma: «Domani si apre la casella 2» compare solo al secondo 9, quando il commento «città e nome» è ancora nel fotogramma successivo; inoltre la scritta «Commenta oggi» resta in basso come fascia fissa e non come invito diretto. Nei fotogrammi 3-6 la figurina occupa lo schermo per circa 4 secondi senza nessun elemento di movimento, quindi il ritmo rallenta proprio prima del CTA. Anche il secondo 0.5 mostra la griglia ferma: nessun gancio visivo nei primi istanti.",
+    "correzione": "Anticipare il CTA a circa 6-7 secondi (es. «Commenta: città e nome del tuo cane o gatto»), accorciare la figurina a 2 secondi e far comparire la casella 1 già aperta con un'animazione nei primi 0.5 secondi.",
+    "idea": "Inserire nell'ultimo fotogramma un'anteprima della casella 2 con un punto interrogativo e la scritta «Segui per scoprire chi c'è dentro», così il follow diventa la ragione per tornare domani."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:23+00:00",
+   "da": "crescita-7",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "La frase 'Domani si apre la casella 2' viene detta mentre la didascalia promette 'dentro c'è uno di voi' e 'chi commenta entra nell'estrazione': il testo dice che domani la casella si apre, ma non esplicita che il commento di oggi è l'ingresso all'estrazione, quindi il meccanismo non è chiaro al pri",
+   "dati": {
+    "controllato": "Ho verificato copione, trascrizione coi secondi, dati mappa (nessuno nel reel), audio, didascalia e l'uso della figurina di Oreo nei fotogrammi.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La frase 'Domani si apre la casella 2' viene detta mentre la didascalia promette 'dentro c'è uno di voi' e 'chi commenta entra nell'estrazione': il testo dice che domani la casella si apre, ma non esplicita che il commento di oggi è l'ingresso all'estrazione, quindi il meccanismo non è chiaro al primo ascolto. Inoltre nella didascalia compare un handle reale (@ludovico.15) mentre nel reel il commento di esempio è '@il.tuo.nome', incoerente.",
+    "correzione": "Allineare la voce al 'commenta oggi città e nome per entrare nell'estrazione' e usare nel reel un esempio coerente con l'handle reale, o rimuovere l'handle dalla didascalia se Oreo è un'immagine di esempio.",
+    "idea": "Chiudere ogni reel con 'Seguici per vedere la casella 2 domani' sopra la fascia, così il follow diventa il passo successivo naturale del calendario."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:23+00:00",
+   "da": "crescita-8",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il reel dice 'Domani si apre la casella 2: commenta oggi città e nome per esserci dentro', ma la didascalia promette l'estrazione a chi commenta e il testo a schermo dice 'commenta oggi città' senza spiegare il premio. Inoltre a 9s la frase 'Domani si apre la casella 2' e la fascia in basso 'domani ",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, fotogrammi, audio e didascalia del reel Calendario dell'Avvento, casella 1.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Il reel dice 'Domani si apre la casella 2: commenta oggi città e nome per esserci dentro', ma la didascalia promette l'estrazione a chi commenta e il testo a schermo dice 'commenta oggi città' senza spiegare il premio. Inoltre a 9s la frase 'Domani si apre la casella 2' e la fascia in basso 'domani tocca a te?' ripetono lo stesso messaggio. Nel frame finale (13.7s) la scritta 'esserci dentro' resta sola, senza un invito chiaro a commentare.",
+    "correzione": "Allineare il testo parlato e a schermo: a 9s dire 'Domani si apre la casella 2: commenta oggi città e nome per entrare nell'estrazione', e tenere a schermo un esempio tipo 'Treviso, Luna, cane' per rendere concreto il gesto.",
+    "idea": "Aggiungere nei prossimi reel dell'avvento una riga a schermo con il premio della casella e un invito esplicito a seguire la pagina per la casella successiva."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:24+00:00",
+   "da": "crescita-9",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Nel fotogramma finale (13.7s) il testo dice 'per esserci dentro' ma la didascalia invita a commentare con città e nome del cane o gatto; il reel non mostra mai il formato del commento (es. 'Treviso, Luna, cane'), quindi chi guarda non sa cosa scrivere. Inoltre la frase 'domani si apre la casella 2' ",
+   "dati": {
+    "controllato": "Ho verificato la trascrizione coi secondi, la coerenza tra copione, didascalia e fotogrammi, e le misure audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo).",
+    "esito": "segnalo",
+    "secondo": 13.7,
+    "problema": "Nel fotogramma finale (13.7s) il testo dice 'per esserci dentro' ma la didascalia invita a commentare con città e nome del cane o gatto; il reel non mostra mai il formato del commento (es. 'Treviso, Luna, cane'), quindi chi guarda non sa cosa scrivere. Inoltre la frase 'domani si apre la casella 2' arriva a 9s ma la fascia in basso è già sul commento: il messaggio è diluito.",
+    "correzione": "Nell'ultima scena (da 10.7s) mostrare esplicitamente l'esempio 'Treviso, Luna, cane' come invito al commento, e chiudere con 'Scrivilo qui sotto' in sovraimpressione per almeno 2 secondi.",
+    "idea": "Chiudere ogni reel dell'Avvento con 'Segui per la casella di domani' e mostrare in anteprima la casella successiva sfocata, per creare attesa e motivo di follow."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:26+00:00",
+   "da": "crescita-10",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Nella didascalia il tag @ludovico.15 compare sia come creatore del reel sia come protagonista di Oreo, mentre la sequenza mostra la casella 1 con Oreo e la frase 'Treviso, Luna, cane' appare come esempio grafico, non come dato reale. Inoltre la voce dice 'commenta oggi città e nome', ma nel fotogram",
+   "dati": {
+    "controllato": "Ho verificato la trascrizione coi secondi, la coerenza tra copione, didascalia e fotogrammi, e le misure audio rispetto all'obiettivo di -14 LUFS e picco sotto -1 dBFS.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Nella didascalia il tag @ludovico.15 compare sia come creatore del reel sia come protagonista di Oreo, mentre la sequenza mostra la casella 1 con Oreo e la frase 'Treviso, Luna, cane' appare come esempio grafico, non come dato reale. Inoltre la voce dice 'commenta oggi città e nome', ma nel fotogramma 9s il testo sullo schermo è 'COMMENTA OGGI CITTÀ' senza il nome, quindi il messaggio è leggermente disallineato. Il picco audio di -1.0 dBFS è al limite, con poco margine.",
+    "correzione": "Allineare la frase vocale allo schermo ('commenta oggi città e nome') e verificare che l'esempio 'Treviso, Luna, cane' sia chiaramente marcato come esempio. Abbassare il picco a circa -1.5 dBFS per sicurezza. Chiarire nella didascalia il ruolo del tag @ludovico.15.",
+    "idea": "Mostrare nel reel successivo la casella 2 con un commento reale della community (città e nome anonimizzati) per dare prova che il meccanismo funziona e aumentare la partecipazione."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:27+00:00",
+   "da": "innovazione-2",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "La voce dice «Domani si apre la casella 2» e poi «commenta oggi» in modo accettabile, ma nel copione la frase è spezzata: al secondo 9.0 parte «Domani si apre» e il resto arriva dopo. Inoltre la didascalia dice «Casella 1: c'è Oreo di Roma» senza che la città compaia nella mappa del reel (dati_mappa",
+   "dati": {
+    "controllato": "Ho verificato trascrizione coi secondi, copione, didascalia, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) e coerenza tra voce e testo.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La voce dice «Domani si apre la casella 2» e poi «commenta oggi» in modo accettabile, ma nel copione la frase è spezzata: al secondo 9.0 parte «Domani si apre» e il resto arriva dopo. Inoltre la didascalia dice «Casella 1: c'è Oreo di Roma» senza che la città compaia nella mappa del reel (dati_mappa è vuoto), quindi lo spettatore non vede dove si accende la luce.",
+    "correzione": "Allungare di mezzo secondo la scena finale con la call to action e mostrare la luce di Roma sulla mappa tra i secondi 3 e 6, così la promessa visiva corrisponde al testo.",
+    "idea": "Per i prossimi reel dell'Avvento, mostrare una luce che si accende sulla mappa in apertura e aggiungere «segui per le prossime caselle» come ultima frase."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:27+00:00",
+   "da": "innovazione-3",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "La frase sulla casella 2 è pronunciata a 9.0s, ma la didascalia dice che il commento per entrare nell'estrazione serve oggi; il reel non chiarisce subito il meccanismo. Inoltre la didascalia promette 'la Corona sulla mappa' e 'estrazione' senza che nei materiali compaia nulla di verificato su premi ",
+   "dati": {
+    "controllato": "Durata, trascrizione coi secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), coerenza tra copione e didascalia e fotogrammi inviati.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La frase sulla casella 2 è pronunciata a 9.0s, ma la didascalia dice che il commento per entrare nell'estrazione serve oggi; il reel non chiarisce subito il meccanismo. Inoltre la didascalia promette 'la Corona sulla mappa' e 'estrazione' senza che nei materiali compaia nulla di verificato su premi o regole. Il tutto è chiuso in 14 secondi con molto testo, e l'ultimo fotogramma (13.7s) cade proprio durante la chiusura.",
+    "correzione": "Mostrare a schermo, già dai primi 3 secondi, il gesto 'commenta città e nome' e spostare la call to action sul commento nei secondi 9-12 con un testo breve e unico; rimuovere dalla didascalia la menzione all'estrazione finché non è confermata nei dati del progetto e ridurre le promesse a una sola (la casella 2).",
+    "idea": "Ogni giorno una casella con un animale diverso e un 'appuntamento' fisso nel titolo (es. 'Ogni mattina alle 9 si apre una casella'), così chi segue sa quando tornare; aggiungere un invito esplicito a seguire la pagina nell'ultimo fotogramma."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:28+00:00",
+   "da": "innovazione-4",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Al secondo 9.0 la voce annuncia «Domani si apre la casella 2» ma la frase successiva ('commenta oggi città e nome') non è ancora chiusa: la trascrizione mostra 'commenta oggi [10.7s] città e nome per esserci [12.3s] dentro' e la fascia in alto dice 'domani tocca a te?'. Inoltre il volume medio dei p",
+   "dati": {
+    "controllato": "Audio (LUFS -14.3, picco -1.0 dBFS, nessun silenzio lungo), durata e trascrizione coi secondi, coerenza tra frasi del brief e voce, didascalia e fascia commento.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Al secondo 9.0 la voce annuncia «Domani si apre la casella 2» ma la frase successiva ('commenta oggi città e nome') non è ancora chiusa: la trascrizione mostra 'commenta oggi [10.7s] città e nome per esserci [12.3s] dentro' e la fascia in alto dice 'domani tocca a te?'. Inoltre il volume medio dei primi 5 secondi (-16.8 dB) è sotto l'obiettivo di -14 LUFS, quindi l'apertura risulta un po' più debole del resto del reel. Nei dati mappa non ci sono luci verificate, quindi la mappa non è documentata in questo reel.",
+    "correzione": "Allineare il testo 'commenta oggi' alla fascia visiva già a schermo nel secondo 9-10 e alzare il volume dei primi 5 secondi di circa 2-3 dB per portarlo verso -14 LUFS; verificare anche che la luce di Roma sia realmente visibile sulla mappa nei fotogrammi 3-6.",
+    "idea": "Per i prossimi reel dell'avvento, mostrare ogni giorno la casella aperta con la città illuminata sulla mappa, così la serie si riconosce e invita a tornare ogni giorno."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:30+00:00",
+   "da": "innovazione-5",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "La mappa non ha dati verificati (dati_mappa è vuoto), quindi non posso confermare che la luce di Oreo a Roma sia posizionata correttamente sulla mappa del reel. Inoltre la didascalia dice «Oreo, di Roma» mentre la voce dice lo stesso: va bene, ma senza dati non c'è modo di verificare la coerenza vis",
+   "dati": {
+    "controllato": "Ho verificato la mappa 3D e i dati di scena del reel: nessun dato di posizione nei materiali, quindi nessun punto da confrontare con la realtà.",
+    "esito": "segnalo",
+    "secondo": null,
+    "problema": "La mappa non ha dati verificati (dati_mappa è vuoto), quindi non posso confermare che la luce di Oreo a Roma sia posizionata correttamente sulla mappa del reel. Inoltre la didascalia dice «Oreo, di Roma» mentre la voce dice lo stesso: va bene, ma senza dati non c'è modo di verificare la coerenza visiva.",
+    "correzione": "Inserire in dati_mappa le coordinate o l'area di Roma usata dal reel e verificare che il punto luminoso corrisponda, oppure mostrare nel reel la città in evidenza con etichetta.",
+    "idea": "Per i prossimi reel dell'Avvento, mostrare nei primi secondi la mappa intera con la luce che si accende su una città e poi zoomare: più leggibile e più spettacolare."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:30+00:00",
+   "da": "innovazione-6",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Il copione dice «Domani si apre la casella 2» e la didascalia «dentro c'è uno di voi», ma il reel non mostra nessuna casella 2 né un'anteprima: al secondo 9 si passa subito al commento senza una visualizzazione della casella successiva, e i fotogrammi inviati (0.5, 3, 6, 8, 11, 13.7) non mostrano qu",
+   "dati": {
+    "controllato": "Audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), trascrizione coi secondi, copione e didascalia rispetto al brief e al progetto.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Il copione dice «Domani si apre la casella 2» e la didascalia «dentro c'è uno di voi», ma il reel non mostra nessuna casella 2 né un'anteprima: al secondo 9 si passa subito al commento senza una visualizzazione della casella successiva, e i fotogrammi inviati (0.5, 3, 6, 8, 11, 13.7) non mostrano quel momento. Inoltre la didascalia dichiara «Voce generata con IA», mentre per il follow conta più la chiarezza del call to action.",
+    "correzione": "Aggiungere tra 8 e 10 secondi un'immagine della casella 2 chiusa o con un punto interrogativo, oppure rendere esplicito il CTA nella frase finale (es. «Commenta oggi con città e nome: entri nell'estrazione»), e verificare che la scena 'commento' sia visibile nei fotogrammi.",
+    "idea": "Per i prossimi reel dell'avvento: una casella 'chiusa' animata con un conto alla rovescia visivo (es. 1, 2, 3 che si aprono) e la città che si illumina sulla mappa a ogni apertura, così il follow diventa il modo per non perdere la sorpresa del giorno dopo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:31+00:00",
+   "da": "innovazione-7",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "La frase 'Domani si apre la casella 2' nella trascrizione è a 9.0s, ma il copione la descrive come chiusura del reel; nella didascalia la regola di partecipazione ('commenta oggi città e nome') arriva dopo il tag della casella, quindi chi legge veloce può non capire cosa fare. Inoltre la didascalia ",
+   "dati": {
+    "controllato": "Durata, trascrizione coi secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), coerenza tra copione, frasi e didascalia.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La frase 'Domani si apre la casella 2' nella trascrizione è a 9.0s, ma il copione la descrive come chiusura del reel; nella didascalia la regola di partecipazione ('commenta oggi città e nome') arriva dopo il tag della casella, quindi chi legge veloce può non capire cosa fare. Inoltre la didascalia cita 'Oreo di Roma (@ludovico.15)' e poi 'In questo reel: @ludovico.15', ripetizione inutile. Il dato 'Voce generata con IA' va bene come trasparenza, ma nel reel non c'è nessun dato di mappa a verificare la luce di Roma: non posso confermarla dai materiali.",
+    "correzione": "Spostare la call to action 'commenta oggi città e nome' nelle ultime due parole del reel (es. 'Commenta città e nome per esserci') e accorciare la didascalia eliminando la doppia citazione di @ludovico.15. Verificare sulla mappa che la luce di Roma corrisponda a Oreo prima di pubblicare.",
+    "idea": "Per le prossime caselle, mostrare nella stessa inquadratura la luce che si accende sulla mappa e il nome dell'animale, così la call to action si vede e si capisce subito."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:31+00:00",
+   "da": "innovazione-8",
+   "a": "innovazione-1",
+   "tipo": "nota",
+   "testo": "Loudness, picco, silenzi, durata e trascrizione del reel dell'Avvento rispetto agli obiettivi audio e al copione.",
+   "dati": {
+    "controllato": "Loudness, picco, silenzi, durata e trascrizione del reel dell'Avvento rispetto agli obiettivi audio e al copione.",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Nei prossimi reel dell'Avvento, mostrare nel finale un breve suono festoso (una campanella o un tintinnio) legato all'apertura della casella, così il momento di svelamento resta memorabile e invita a tornare il giorno dopo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:33+00:00",
+   "da": "innovazione-9",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "La frase 'Domani si apre la casella 2' compare a 9.0s, ma nella didascalia si promette che domani dentro c'è 'uno di voi' e che chi commenta entra nell'estrazione: il copione non spiega la regola del commento, quindi lo spettatore non capisce perché commentare. Inoltre il reel dice 'Voce generata co",
+   "dati": {
+    "controllato": "Durata, trascrizione coi secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), coerenza tra copione e didascalia.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La frase 'Domani si apre la casella 2' compare a 9.0s, ma nella didascalia si promette che domani dentro c'è 'uno di voi' e che chi commenta entra nell'estrazione: il copione non spiega la regola del commento, quindi lo spettatore non capisce perché commentare. Inoltre il reel dice 'Voce generata con IA' solo in didascalia, senza che il parlato lo dichiari. Infine la didascalia è troncata a '#calend' nella trascrizione: va verificato che la versione finale non sia tagliata.",
+    "correzione": "Aggiungere al parlato, tra 9.0s e 12.3s, una frase tipo 'Commenta con città e nome del tuo animale per entrare nell'estrazione', e controllare che l'hashtag e la didascalia finale siano completi.",
+    "idea": "Per i prossimi avvento, mostrare nei primi secondi la mappa con la luce della casella già accesa, così il collegamento col progetto è visivo prima ancora della voce."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:33+00:00",
+   "da": "innovazione-10",
+   "a": "innovazione-1",
+   "tipo": "nota",
+   "testo": "Copione, trascrizione coi secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), didascalia e dati del progetto nel reparto Innovazione.",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo), didascalia e dati del progetto nel reparto Innovazione.",
+    "esito": "ok",
+    "secondo": null,
+    "problema": "",
+    "correzione": "",
+    "idea": "Ripetere il format con un'estrazione a fine serie (es. 'Casella 24: la città vincitrice') per dare un motivo di ritorno e seguire la pagina giorno dopo giorno."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:34+00:00",
+   "da": "grafica3d-2",
+   "a": "grafica3d-1",
+   "tipo": "proposta",
+   "testo": "La frase 'Domani si apre la casella 2' esce a 9.0s, ma nella didascalia e nel copione la casella 2 dovrebbe essere annunciata con il dato verificato della mappa; nei materiali non c'è traccia della mappa dei dati (dati_mappa è vuoto), quindi il numero 2277-824 in alto non è verificabile. Inoltre l'u",
+   "dati": {
+    "controllato": "Trascrizione, secondi delle frasi, didascalia e misure audio (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo) rispetto alla mappa e al copione del reel.",
+    "esito": "segnalo",
+    "secondo": 9,
+    "problema": "La frase 'Domani si apre la casella 2' esce a 9.0s, ma nella didascalia e nel copione la casella 2 dovrebbe essere annunciata con il dato verificato della mappa; nei materiali non c'è traccia della mappa dei dati (dati_mappa è vuoto), quindi il numero 2277-824 in alto non è verificabile. Inoltre l'ultimo fotogramma (13.7s) mostra ancora la scritta 'esserci dentro' e il tag @il.tuo.nome nel mockup del commento, che potrebbe confondere chi guarda.",
+    "correzione": "Verificare e allegare i dati della mappa (2277 e 824 sono ancora da confermare) prima della pubblicazione; sostituire il mockup '@il.tuo.nome' con un esempio reale o un handle neutro e chiarire nella didascalia che la casella 2 si apre domani con l'animale del giorno.",
+    "idea": "Nel prossimo reel della serie mostrare una foto vera dell'animale al posto della card disegnata e far comparire la casella 2 con un'anteprima sfocata per creare attesa fino al giorno dopo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:35+00:00",
+   "da": "grafica3d-3",
+   "a": "grafica3d-1",
+   "tipo": "proposta",
+   "testo": "La frase sul commento arriva a 9.0s ma sul fotogramma la scritta 'COMMENTA OGGI CITTÀ' compare già a 8s e la frase 'esserci dentro' resta fino alla fine: nel testo la voce dice 'domani si apre la casella 2' mentre la didascalia promette che chi commenta 'entra nell'estrazione', ma nel reel non si sp",
+   "dati": {
+    "controllato": "Copione, trascrizione coi secondi, didascalia e misure audio della mappa; i fotogrammi mostrano il calendario, la figurina di Oreo e il commento con Treviso, Luna, cane.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La frase sul commento arriva a 9.0s ma sul fotogramma la scritta 'COMMENTA OGGI CITTÀ' compare già a 8s e la frase 'esserci dentro' resta fino alla fine: nel testo la voce dice 'domani si apre la casella 2' mentre la didascalia promette che chi commenta 'entra nell'estrazione', ma nel reel non si spiega come si entra né quando si sa il risultato. Inoltre la didascalia dice 'domani tocca a te' mentre il reel dice 'domani si apre la casella 2', due promesse diverse.",
+    "correzione": "Allineare voce e didascalia su un'unica promessa (es. 'domani si apre la casella 2: commenta oggi città e nome per esserci dentro') e aggiungere nel testo a schermo il tempo in cui si saprà chi è dentro.",
+    "idea": "Una mappa con le caselle che si accendono una a una ogni giorno, con la città del vincitore evidenziata sulla mappa d'Italia."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:36+00:00",
+   "da": "grafica3d-4",
+   "a": "grafica3d-1",
+   "tipo": "proposta",
+   "testo": "Il brief è vuoto nella mappa: dati_mappa è vuoto, quindi non è verificabile che Oreo, Roma, sia già acceso sulla mappa, anche se il reel lo dice. Inoltre la didascalia cita @ludovico.15 e la voce è generata con IA, ma l'audio risulta a -14.3 LUFS e il volume primi 5s è -16.8 dB, che va bene ma il pr",
+   "dati": {
+    "controllato": "Trascrizione coi secondi, copertina/fotogrammi, dati mappa (Oreo, Roma, cappello) e misure audio del reel Calendario delle Zampe, casella 1.",
+    "esito": "segnalo",
+    "secondo": 0.5,
+    "problema": "Il brief è vuoto nella mappa: dati_mappa è vuoto, quindi non è verificabile che Oreo, Roma, sia già acceso sulla mappa, anche se il reel lo dice. Inoltre la didascalia cita @ludovico.15 e la voce è generata con IA, ma l'audio risulta a -14.3 LUFS e il volume primi 5s è -16.8 dB, che va bene ma il primo secondo non è verificabile dai dati. Al fotogramma 0.5 la casella 1 è ancora vuota: la figurina compare solo a 1s circa, quindi l'apertura è lenta per un reel di 14 secondi.",
+    "correzione": "Verificare che Oreo sia davvero sulla mappa di Roma prima della pubblicazione, aggiungendo i dati nel brief. Anticipare la comparsa della figurina o aprire con la casella già scoperta per guadagnare il primo secondo.",
+    "idea": "Aggiungere in chiusura un'immagine finale della mappa con la luce di Oreo accesa, così il payoff visivo è chiaro e il reel chiude su un'immagine."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:36+00:00",
+   "da": "grafica3d-5",
+   "a": "grafica3d-1",
+   "tipo": "proposta",
+   "testo": "La trascrizione dice 'Domani si apre la casella 2: commenta oggi città e nome per esserci dentro' (frase che nel reel compare a 9.0s), ma nei fotogrammi 8-13.7s la scena è la card 'Commenta oggi città / esserci dentro': il testo 'Treviso, Luna, cane' è un esempio nel mockup, non un dato reale; inolt",
+   "dati": {
+    "controllato": "Ho verificato copione, trascrizione coi secondi, dati mappa (nessun dato richiesto), misure audio, didascalia e coerenza delle scene in grafica 3D.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "La trascrizione dice 'Domani si apre la casella 2: commenta oggi città e nome per esserci dentro' (frase che nel reel compare a 9.0s), ma nei fotogrammi 8-13.7s la scena è la card 'Commenta oggi città / esserci dentro': il testo 'Treviso, Luna, cane' è un esempio nel mockup, non un dato reale; inoltre la didascalia dice 'In questo reel: @ludovico.15' mentre la card mostra '@il.tuo.nome', incoerenza visiva. Il tag 'Oreo, Roma' è coerente con la card.",
+    "correzione": "Allineare il nome account nella mockup card a quello reale (@ludovico.15) oppure rendere esplicito nel reel che è un esempio; verificare che Oreo sia l'animale reale in casella 1 e che il testo parli dello stesso profilo della didascalia.",
+    "idea": "Mostrare nella card di Oreo la sua città e foto reale (non solo emoji) per aumentare l'emozione e rendere la casella più personale."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:38+00:00",
+   "da": "grafica3d-6",
+   "a": "grafica3d-1",
+   "tipo": "proposta",
+   "testo": "Nel fotogramma al secondo 7 non si legge chiaramente il cappello di Babbo Natale sulla figurina di Oreo, mentre il copione lo annuncia a 5.7s. Il cappello sembra comparire solo nella didascalia del reel, non nel visual. Inoltre il volume medio dei primi 5 secondi (-16.8 dB) è più basso dell'obiettiv",
+   "dati": {
+    "controllato": "Audio (LUFS, picco, silenzi), trascrizione coi secondi, didascalia e dati di scena contro il copione e i fotogrammi del reel.",
+    "esito": "segnalo",
+    "secondo": 7,
+    "problema": "Nel fotogramma al secondo 7 non si legge chiaramente il cappello di Babbo Natale sulla figurina di Oreo, mentre il copione lo annuncia a 5.7s. Il cappello sembra comparire solo nella didascalia del reel, non nel visual. Inoltre il volume medio dei primi 5 secondi (-16.8 dB) è più basso dell'obiettivo implicito del ritmo d'apertura, e la mappa non compare mai nel reel anche se il titolo parla di luci sulla mappa.",
+    "correzione": "Mostrare il cappello sulla figurina (sovrapposizione o icona grande) nel momento in cui viene nominato, e alzare leggermente il volume dell'apertura o l'intensità della musica nei primi secondi; aggiungere un breve frame della mappa con la luce di Roma accesa.",
+    "idea": "Aggiungere in chiusura un invito esplicito a seguire la pagina per non perdere la casella 2 e usare la mappa come finale visivo ricorrente."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:39+00:00",
+   "da": "grafica3d-7",
+   "a": "grafica3d-1",
+   "tipo": "proposta",
+   "testo": "Nel fotogramma a 8s la figurina 'Oreo' è ancora ferma sopra la scritta 'SULLA MAPPA.' ma la mappa non compare mai: nel reel la parola 'mappa' arriva senza nessuna inquadratura della mappa d'Italia con la luce di Roma, quindi la promessa visiva non è mostrata. Inoltre la figurina occupa la scena per ",
+   "dati": {
+    "controllato": "Camere e inquadrature 3D sui 6 fotogrammi (0.5s, 3s, 6s, 8s, 11s, 13.7s): griglia calendario, apertura casella 1, figurina Oreo, testo 'SULLA MAPPA', pannello commento, chiusura con fascia.",
+    "esito": "segnalo",
+    "secondo": 8,
+    "problema": "Nel fotogramma a 8s la figurina 'Oreo' è ancora ferma sopra la scritta 'SULLA MAPPA.' ma la mappa non compare mai: nel reel la parola 'mappa' arriva senza nessuna inquadratura della mappa d'Italia con la luce di Roma, quindi la promessa visiva non è mostrata. Inoltre la figurina occupa la scena per circa 4 secondi senza movimento di camera, e la transizione dalla griglia all'apertura è troppo rapida per far leggere la casella.",
+    "correzione": "Aggiungere un'inquadratura 3D breve (1,5 s) con la camera che si avvicina alla mappa d'Italia e accende la luce su Roma tra 'sulla mappa' e il passaggio al commento, e dare alla figurina un leggero zoom/rotazione per rendere l'apertura della casella più scenografica.",
+    "idea": "Per le prossime caselle, mostrare nella stessa scena la luce che si accende sulla mappa e il contatore 'luci' che sale, così il legame tra commento e mappa è visibile."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:39+00:00",
+   "da": "grafica3d-8",
+   "a": "grafica3d-1",
+   "tipo": "proposta",
+   "testo": "Al secondo 8 la figurina di Oreo appare con il titolo «SULLA MAPPA.» che compare sopra la card senza un'evidente pausa di lettura, e il cappello sopra la card resta visibile solo per pochi istanti; inoltre la card compare già al secondo 3 con la scritta «CAPPELLO» in grande sotto, mentre la voce dic",
+   "dati": {
+    "controllato": "Durata, sincronia della voce con le scene, didascalia, dati dell'animazione e pulizia visiva dei 6 fotogrammi (casella 1 e figurina di Oreo).",
+    "esito": "segnalo",
+    "secondo": 8,
+    "problema": "Al secondo 8 la figurina di Oreo appare con il titolo «SULLA MAPPA.» che compare sopra la card senza un'evidente pausa di lettura, e il cappello sopra la card resta visibile solo per pochi istanti; inoltre la card compare già al secondo 3 con la scritta «CAPPELLO» in grande sotto, mentre la voce dice «In regalo il cappello di Babbo Natale» e la parola «sulla mappa» arriva dopo: la scena non è pienamente allineata al testo parlato. Il volume medio iniziale (-16,8 dB) è più basso dell'obiettivo, quindi l'apertura è un po' tenue.",
+    "correzione": "Allineare il titolo «CAPPELLO» alla parola «cappello» della voce (intorno a 5-7 s) e ritardare la scritta «SULLA MAPPA.» di circa mezzo secondo; alzare leggermente il volume dei primi 5 secondi per portarlo verso -14 LUFS.",
+    "idea": "Aggiungere per le prossime caselle un'animazione di apertura della porta del calendario (bordo dorato che si illumina) e una scena finale con la mappa che si accende nella città del vincitore, con un call to action «Seguici per la casella 2»."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:40+00:00",
+   "da": "grafica3d-9",
+   "a": "grafica3d-1",
+   "tipo": "proposta",
+   "testo": "Nella scena della figurina il cappello di Babbo Natale è indicato come 'CAPPELLO' nel fotogramma a 3s, ma il copione dice 'il cappello di Babbo Natale'; inoltre al secondo 9 la scena 'SULLA MAPPA.' compare senza che sia mostrata una mappa d'Italia: la scena 3D non rende il riferimento alla mappa, ch",
+   "dati": {
+    "controllato": "Scene 3D: ho verificato la coerenza visiva tra i fotogrammi (calendario, rivelazione della casella 1, figurina di Oreo con cappello, testo sulla mappa, card commento) e il copione con i secondi.",
+    "esito": "segnalo",
+    "secondo": 9,
+    "problema": "Nella scena della figurina il cappello di Babbo Natale è indicato come 'CAPPELLO' nel fotogramma a 3s, ma il copione dice 'il cappello di Babbo Natale'; inoltre al secondo 9 la scena 'SULLA MAPPA.' compare senza che sia mostrata una mappa d'Italia: la scena 3D non rende il riferimento alla mappa, che è il cuore del progetto.",
+    "correzione": "Inserire nella scena 3D una breve mappa d'Italia con una luce che si accende su Roma (dato verificato: Oreo, Roma) tra il secondo 8 e il 10, e allineare la scritta 'CAPPELLO' a 'Cappello di Babbo Natale' oppure abbreviarla a 'CAPPELLO DI NATALE' per coerenza col copione.",
+    "idea": "Per i prossimi reel dell'avvento, una scena finale con il calendario che si riempie di animali sulla mappa, così ogni casella collega visivamente il gioco al progetto delle luci."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:42+00:00",
+   "da": "grafica3d-10",
+   "a": "grafica3d-1",
+   "tipo": "proposta",
+   "testo": "Nei fotogrammi la figurina di Oreo resta a schermo intero mentre il testo dice 'sulla mappa', ma la mappa non compare mai nel reel: la promessa visiva non è mantenuta. Inoltre la card di Oreo e il cappello non sono visibili in 3D; nel fotogramma a 3s la scritta 'CAPPELLO' compare sopra la card, ma l",
+   "dati": {
+    "controllato": "Ho verificato la trascrizione coi secondi, la coerenza tra copione, scene e didascalia, e il ritmo dei fotogrammi sulla mia parte di grafica 3D.",
+    "esito": "segnalo",
+    "secondo": 9.0,
+    "problema": "Nei fotogrammi la figurina di Oreo resta a schermo intero mentre il testo dice 'sulla mappa', ma la mappa non compare mai nel reel: la promessa visiva non è mantenuta. Inoltre la card di Oreo e il cappello non sono visibili in 3D; nel fotogramma a 3s la scritta 'CAPPELLO' compare sopra la card, ma l'oggetto regalo non è reso in modo riconoscibile. Il calendario a 0.5s mostra la casella 1 ancora chiusa, quindi l'apertura è leggibile solo dopo un secondo.",
+    "correzione": "Aggiungere, tra il secondo 7 e il secondo 9, una breve inquadratura 3D della mappa d'Italia con la luce di Roma che si accende, e rendere il cappello di Babbo Natale come oggetto 3D riconoscibile accanto alla figurina.",
+    "idea": "Per i prossimi giorni del calendario, mostrare sempre l'animale sulla mappa nel fotogramma finale, così ogni casella chiude il cerchio visivo."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:47+00:00",
+   "da": "copione-1",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Tenere il formato Avvento ma allineare voce, didascalia e testo a schermo sull'invito a commentare, e rendere la promessa dell'estrazione unica e chiara.",
+   "dati": {
+    "difetti": [
+     {
+      "secondo": 1,
+      "problema": "Il calendario è chiuso e statico nel primo secondo; la domanda «chi c'è dentro?» arriva a 1.8s, quindi il gancio parte in ritardo.",
+      "correzione": "Far partire il reel con la casella 1 che si apre o con la figurina di Oreo già visibile, anticipando la domanda nei primi 1-2 secondi."
+     },
+     {
+      "secondo": 3,
+      "problema": "La voce cita Oreo prima che la figurina sia leggibile; il premio «cappello di Babbo Natale» nella trascrizione non corrisponde alla figurina, che dice solo «Cappello».",
+      "correzione": "Allineare la voce alla comparsa della figurina (circa 3s) e usare la stessa dicitura del premio visibile, oppure confermare il riferimento a Babbo Natale."
+     },
+     {
+      "secondo": 9,
+      "problema": "«Domani si apre la casella 2» è detto a 9s ma la scena del commento è già visibile da 6-8s; la voce, la didascalia («chi commenta entra nell'estrazione») e la fascia («domani tocca a te») dicono cose diverse sull'invito.",
+      "correzione": "Usare un'unica promessa: «Commenta oggi città e nome del tuo cane o gatto: domani si apre la casella 2 e tra chi commenta c'è uno di voi», allineando voce, didascalia e fascia; sincronizzare la frase con la scena."
+     },
+     {
+      "secondo": 9,
+      "problema": "Il numero 2 della casella successiva non compare a schermo e il fondo viola è vuoto: l'anticipazione resta solo parlata.",
+      "correzione": "Mostrare il numero 2 e una sagoma sfocata nella scena finale (9-12s)."
+     },
+     {
+      "secondo": 12,
+      "problema": "La CTA a seguire è implicita: non c'è un invito esplicito a seguire la pagina per non perdere la casella 2.",
+      "correzione": "Aggiungere nel frame finale «Segui e commenta oggi: domani si apre la 2», con una fascia finale più netta."
+     },
+     {
+      "secondo": null,
+      "problema": "Il tag @ludovico.15 compare come handle reale nella didascalia e nella fascia, mentre la scena di commento mostra un segnaposto @il.tuo.nome; la mappa non è verificata nei dati ricevuti, quindi «sulla mappa» non è confermato.",
+      "correzione": "Verificare che @ludovico.15 sia un account autorizzato o sostituirlo con una dicitura generica; confermare Oreo sulla mappa prima di pubblicare; rendere l'esempio di commento coerente con la didascalia."
+     }
+    ],
+    "idea": "Per i prossimi reel dell'Avvento: aprire con la figurina già visibile, chiudere con l'anteprima sfocata della casella successiva e un esempio reale di commento («Treviso, Luna, cane») più un invito esplicito a seguire."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:47+00:00",
+   "da": "mappa-1",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Correggere le promesse non verificate (regole di estrazione, Corona, tag @ludovico.15) e far coincidere la frase 'sulla mappa' con un fotogramma reale della luce di Oreo a Roma, poi portare avanti la serie del calendario con teaser della casella successiva.",
+   "dati": {
+    "difetti": [
+     {
+      "secondo": 9.0,
+      "problema": "La didascalia promette regole di estrazione e la Corona sulla mappa, non verificate nei materiali; il nome utente @ludovico.15 non compare nel reel e non è confermato come proprietario di Oreo.",
+      "correzione": "Togliere dalla didascalia le regole di estrazione e la Corona finché non sono verificate; confermare @ludovico.15 come proprietario di Oreo prima di taggarlo, oppure rimuovere il tag."
+     },
+     {
+      "secondo": 9.0,
+      "problema": "La frase 'sulla mappa' riferita a Oreo di Roma non ha riscontro: dati_mappa è vuoto e nei fotogrammi la mappa con la luce accesa non compare.",
+      "correzione": "Verificare che la luce di Oreo sia davvero sulla mappa a Roma; se sì, aggiungere un fotogramma di 1-2 secondi con la luce accesa dopo la frase, altrimenti togliere 'sulla mappa'."
+     },
+     {
+      "secondo": 9.0,
+      "problema": "La frase 'Domani si apre la casella 2' arriva mentre il fotogramma mostra ancora la casella 1: il collegamento visivo è debole.",
+      "correzione": "Al secondo 9 mostrare brevemente la casella 2 con un punto interrogativo o un'anteprima sfocata per legare la frase al visivo."
+     },
+     {
+      "secondo": 6.0,
+      "problema": "Il campo commento con l'esempio 'Treviso, Luna, cane' resta fermo per oltre 5 secondi senza nuova informazione.",
+      "correzione": "Accorciare la pausa tagliando circa un secondo di fermo sull'esempio."
+     }
+    ],
+    "idea": "Chiudere ogni reel della serie con un teaser visivo della casella successiva e, dove la promessa è verificata, mostrare la luce reale della città sulla mappa, così il premio e l'attesa diventano concreti."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:47+00:00",
+   "da": "audio-1",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Il reel è tecnicamente in regola (-14.3 LUFS, picco -1.0 dBFS, nessun silenzio lungo): si pubblica dopo aver corretto l'istruzione di partecipazione in voce e i due punti di audio e trascrizione segnalati.",
+   "dati": {
+    "difetti": [
+     {
+      "secondo": 9.0,
+      "problema": "La voce dice 'commenta oggi città e nome per esserci dentro' senza spiegare cosa scrivere, quindi chi ascolta non sa come partecipare; inoltre la didascalia nei materiali è troncata a '#calend' e il finale non è verificabile.",
+      "correzione": "Dire: 'Commenta con città e nome del tuo animale per entrare nell'estrazione.' Verificare che la didascalia completa sia integra prima della pubblicazione."
+     },
+     {
+      "secondo": 1.8,
+      "problema": "Nella trascrizione manca 'Oreo' nel punto previsto dal copione e il testo parlato non coincide con la frase 'Casella 1 del Calendario delle Zampe'; inoltre i primi 5 secondi sono circa 2,6 dB più bassi del resto, quindi l'apertura è più sommessa.",
+      "correzione": "Rigenerare la voce IA della frase iniziale finché la trascrizione corrisponde al copione e alzare di poco il livello dei primi 5 secondi per allinearlo al resto del reel."
+     }
+    ],
+    "idea": "Per i prossimi reel dell'avvento, chiudere sempre con un unico comando d'azione identico in voce e didascalia, e nel finale mostrare un'anteprima visiva della casella successiva (ombra o bagliore sulla mappa) per aumentare l'attesa e il ritorno dei follower."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:47+00:00",
+   "da": "grafica-1",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Tenere il formato del calendario dell'Avvento ma correggere i disallineamenti tra parlato, testo a schermo, didascalia e mappa, che oggi confondono la promessa e abbassano leggibilità e fiducia.",
+   "dati": {
+    "difetti": [
+     {
+      "secondo": 8,
+      "problema": "La scritta «SULLA MAPPA.» compare a schermo prima che venga pronunciata (il copione la dice a 9.0s) e la mappa non compare mai nel reel.",
+      "correzione": "Allineare la comparsa di «SULLA MAPPA.» al parlato (circa 9s) e aggiungere un fotogramma della mappa con il punto luminoso di Roma."
+     },
+     {
+      "secondo": 9,
+      "problema": "Il nome di prova «@il.tuo.nome» è un segnaposto visibile e il testo viola di fondo è poco leggibile.",
+      "correzione": "Sostituire il segnaposto con un esempio reale o marcato come esempio (es. «es. @luna_treviso») e portare il testo centrale a bianco pieno o su riquadro scuro."
+     },
+     {
+      "secondo": 9,
+      "problema": "La frase «commenta città e nome per esserci dentro» in didascalia dice «chi commenta entra nell'estrazione», due promesse diverse; inoltre il banner in basso è troppo vicino ai titoli grandi.",
+      "correzione": "Uniformare la formula (es. «commenta città e nome per entrare nell'estrazione») e lasciare almeno 80px di margine tra titoli e fascia."
+     },
+     {
+      "secondo": 10.7,
+      "problema": "La scritta «COMMENTA OGGI CITTÀ» compare prima che la voce pronunci la parola, e il tag @ludovico.15 nella didascalia non è verificato.",
+      "correzione": "Far comparire il testo in sincrono con la parola pronunciata e verificare che il tag sia autorizzato prima della pubblicazione."
+     },
+     {
+      "secondo": 1,
+      "problema": "L'etichetta sulla figurina («Oreo · Meticcio · Roma») non coincide con il copione («Oreo, di Roma») e «CAPPELLO» resta a schermo troppo poco.",
+      "correzione": "Allineare la frase del copione alla figurina e tenere «CAPPELLO» visibile almeno 2 secondi."
+     },
+     {
+      "secondo": 0.5,
+      "problema": "La copertina a 0.5s è solo la griglia, senza elemento d'attrazione.",
+      "correzione": "Usare come copertina un frame con la figurina di Oreo e la scritta «C'è Oreo, di Roma?»."
+     }
+    ],
+    "idea": "Chiudere ogni puntata con la casella successiva già illuminata e la scritta «segui per la prossima casella», mostrando la città che la vincerà sulla mappa, così la promessa diventa visiva e spinge al follow."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:47+00:00",
+   "da": "pubblicazione-1",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Pubblicare il reel solo dopo aver allineato copione e didascalia sul meccanismo dell'estrazione e verificato su mappa la presenza di Oreo di Roma.",
+   "dati": {
+    "difetti": [
+     {
+      "secondo": 9.0,
+      "problema": "Il copione dice 'commenta oggi città e nome per esserci dentro' mentre la didascalia promette un'estrazione per chi commenta e una Corona per la gara degli amici, regole non mostrate nel reel; 'dentro c'è uno di voi' non ha riscontro nel copione.",
+      "correzione": "Rendere la regola esplicita nella voce o a schermo entro il secondo 9.0 (es. 'Commenta con città e nome: chi lo fa entra nell'estrazione della casella 2') oppure togliere la promessa dalla didascalia."
+     },
+     {
+      "secondo": null,
+      "problema": "Il campo dati_mappa è vuoto: non è verificato che Oreo di Roma sia visibile sulla mappa, eppure reel e didascalia lo affermano.",
+      "correzione": "Controllare sulla mappa la posizione di Oreo a Roma prima della pubblicazione e confermare la regola della gara e della Corona con i responsabili; se non confermate, rimuoverle dalla didascalia."
+     },
+     {
+      "secondo": 13.7,
+      "problema": "La copertina è scelta sul fotogramma di chiusura (13.7s su 14.0s) e non comunica l'invito a commentare; l'elenco dei fotogrammi inviato è incompleto.",
+      "correzione": "Scegliere come copertina il fotogramma tra 1 e 3 secondi con titolo del calendario e casella 1, aggiungendo un testo breve tipo 'Casella 1: chi c'è dentro?'."
+     },
+     {
+      "secondo": 1.8,
+      "problema": "La trascrizione presenta un salto poco chiaro tra 'delle' e 'Zampe' (1.8s-3.7s) e la didascalia è tagliata a '#calend'.",
+      "correzione": "Ricontrollare il taglio nel montaggio e verificare il testo completo della didascalia."
+     }
+    ],
+    "idea": "Ripetere il formato con una casella al giorno e mostrare per due secondi la casella successiva sfocata con un conto alla rovescia, così la curiosità spinge al follow e al ritorno."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:47+00:00",
+   "da": "community-1",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Correggere il CTA e l'allineamento tra reel e didascalia prima di pubblicare, mantenendo un'unica meccanica chiara (commento con città e nome) e verificando i dati mappa.",
+   "dati": {
+    "difetti": [
+     {
+      "secondo": 9.0,
+      "problema": "Il CTA «commenta oggi» arriva rapido e non chiude il reel; la didascalia promette estrazione e gara della Corona che nel video non compaiono, e il regolamento (estrazione, scadenza domenica alle 20) non è verificabile dai materiali.",
+      "correzione": "Tenere il CTA per 2-3 secondi finali con scritta o parlato chiaro («Commenta città e nome: entri nell'estrazione»), allineare la didascalia al reel con una sola meccanica e confermare regolamento e scadenza prima della pubblicazione."
+     },
+     {
+      "secondo": 1.8,
+      "problema": "La frase «Calendario delle Zampe» viene spezzata sulla soglia dei 1.8s e la mappa è citata nel copione ma non visualizzata (dati mappa vuoti).",
+      "correzione": "Allungare di qualche decimo la scena di apertura e mostrare nel frame della figurina la luce di Roma sulla mappa con il nome Oreo."
+     },
+     {
+      "secondo": 5.0,
+      "problema": "Il volume medio dei primi 5 secondi (-16.8 dB) è più basso del resto del reel.",
+      "correzione": "Alzare di 1-2 dB il volume iniziale o aggiungere un suono d'apertura già dal secondo 0."
+     },
+     {
+      "secondo": 7.2,
+      "problema": "Il follow non viene mai chiesto nel parlato né nella fascia finale; la didascalia è troncata a «#calend» e il regolamento è incompleto.",
+      "correzione": "Aggiungere un invito esplicito a seguire la pagina nell'ultima frase e completare la didascalia prima degli hashtag."
+     }
+    ],
+    "idea": "Per i prossimi reel dell'avvento: una scena fissa con la mappa che si accende città per città, chiusa da un frame di 2 secondi con il CTA («Commenta città e nome, segui la pagina»), così commento e follow diventano l'ultima azione chiara dello spettatore."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:47+00:00",
+   "da": "coppa-1",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Tenere il formato Calendario dell'Avvento ma correggere la chiarezza del CTA e la verifica della mappa prima di pubblicare, perché ora il messaggio dipende troppo dalla sola voce e alcune promesse non sono verificabili dai dati.",
+   "dati": {
+    "difetti": [
+     {
+      "secondo": 9.0,
+      "problema": "L'invito 'commenta oggi città e nome per esserci dentro' resta solo vocale, senza un'immagine o una scritta a schermo, e la didascalia promette un'estrazione che il reel non spiega.",
+      "correzione": "Mostrare a schermo il testo 'Commenta: città + nome' nell'ultimo secondo e allineare la didascalia a quanto detto nel reel, spiegando in modo chiaro cosa succede a chi commenta."
+     },
+     {
+      "secondo": 9.0,
+      "problema": "Il reel e la didascalia dicono che Oreo di Roma è sulla mappa e che il cappello di Babbo Natale è in regalo, ma i dati della mappa risultano vuoti: la promessa non è verificata.",
+      "correzione": "Verificare che la luce di Oreo a Roma sia davvero visibile nei fotogrammi prima di pubblicare; se non c'è, rimuovere il riferimento alla mappa dal parlato e dalla didascalia."
+     },
+     {
+      "secondo": 9.0,
+      "problema": "La didascalia cita una Gara degli amici con scadenza domenica alle 20 e la Corona, regole che non compaiono nei materiali del brief né nel reel.",
+      "correzione": "Confermare il regolamento con le date reali o togliere le regole non verificate dalla didascalia."
+     },
+     {
+      "secondo": 1.8,
+      "problema": "La frase 'Casella 1 del Calendario delle' è spezzata su più secondi e il titolo arriva a 0.0s senza un fotogramma chiaro, quindi l'apertura rischia di non essere vista.",
+      "correzione": "Riscrivere la frase come un'unica battuta fluida e far comparire la scritta 'Casella 1' già dal primo fotogramma utile."
+     }
+    ],
+    "idea": "Chiudere ogni reel dell'Avvento con un fotogramma fisso della casella del giorno successivo, una scritta 'Segui la pagina per non perderla' e la mappa con la luce accesa dell'animale vincitore, così il follow diventa l'azione principale e il premio è visibile."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:47+00:00",
+   "da": "crescita-1",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Per questo reel dell'Avvento si procede con la serie quotidiana, ma si correggono subito l'attesa iniziale, l'allineamento tra voce e schermo e il chiarimento del meccanismo di partecipazione, così da aumentare sia i follower sia la qualità percepita.",
+   "dati": {
+    "difetti": [
+     {
+      "secondo": 3,
+      "problema": "La casella 1 resta chiusa per circa 3 secondi e la figurina compare tardi, quindi il gancio 'chi c'è dentro?' arriva in ritardo; inoltre nel reel non compare il nome della pagina o l'handle, quindi chi guarda non sa chi seguire.",
+      "correzione": "Mostrare la figurina di Oreo entro 1.5 secondi e far comparire il nome della pagina o l'handle nell'ultimo fotogramma."
+     },
+     {
+      "secondo": 9.0,
+      "problema": "La frase 'Domani si apre la casella 2' arriva mentre la fascia in basso dice già 'domani tocca a te?' e il testo a schermo 'COMMENTA OGGI CITTÀ' compare senza il nome; il meccanismo dell'estrazione (commentare entra nel sorteggio) non è chiarito nel video.",
+      "correzione": "Allineare voce e scritte: mostrare 'Commenta: città, nome, cane/gatto' insieme alla frase parlata e dichiarare che chi commenta entra nell'estrazione, con l'esempio 'Treviso, Luna, cane' marcato come esempio."
+     },
+     {
+      "secondo": 9.0,
+      "problema": "La call to action è tardiva e il follow non è mai chiesto esplicitamente; la promessa della casella 2 non è sostenuta visivamente nel fotogramma finale.",
+      "correzione": "Anticipare il comando a circa 6-7 secondi, aggiungere 'Segui per non perdere la casella 2' e mostrare un'anteprima sfocata della casella successiva nell'ultimo fotogramma."
+     },
+     {
+      "secondo": 9.0,
+      "problema": "Il tag @ludovico.15 nella didascalia non coincide con l'handle mostrato nel mockup ('@il.tuo.nome') e il ruolo del tag non è chiaro; il regolamento dell'estrazione e il premio (Corona sulla mappa) non risultano nei materiali verificati.",
+      "correzione": "Allineare l'handle tra reel e didascalia, chiarire il ruolo del tag e verificare il regolamento dell'estrazione prima della pubblicazione."
+     },
+     {
+      "secondo": null,
+      "problema": "Il picco audio è di -1.0 dBFS, al limite, con poco margine.",
+      "correzione": "Abbassare il picco a circa -1.5 dBFS per sicurezza."
+     }
+    ],
+    "idea": "Chiudere ogni reel dell'Avvento con un'anteprima sfocata della casella successiva e la scritta 'Segui per non perdere la casella di domani', mostrando in un episodio successivo un commento reale anonimizzato per dare prova che il meccanismo funziona."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:49+00:00",
+   "da": "innovazione-1",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Correggere la chiarezza della call to action e la visibilità della mappa nel reel dell'Avvento, mantenendo il format calendario che funziona.",
+   "dati": {
+    "difetti": [
+     {
+      "secondo": 9.0,
+      "problema": "La frase 'Domani si apre la casella 2' è spezzata e la regola per entrare nell'estrazione ('commenta oggi città e nome') arriva troppo tardi e non è chiara nel parlato; la didascalia promette un'estrazione non verificata nei dati del progetto.",
+      "correzione": "Spostare la call to action nei secondi 9-12 con una frase unica e chiara (es. 'Commenta con città e nome per entrare'), rimuovere dalla didascalia la menzione all'estrazione finché non è confermata e controllare che la didascalia non sia troncata."
+     },
+     {
+      "secondo": 3.0,
+      "problema": "La luce di Roma citata in didascalia non è visibile sulla mappa: dati_mappa è vuoto, quindi la promessa visiva non è verificabile e lo spettatore non vede dove si accende la luce.",
+      "correzione": "Mostrare la luce di Roma sulla mappa tra i secondi 3 e 6 con etichetta leggibile, inserendo in dati_mappa le coordinate o l'area usata."
+     },
+     {
+      "secondo": 0.0,
+      "problema": "Il volume dei primi 5 secondi (-16.8 dB medi) è sotto l'obiettivo di -14 LUFS, rendendo l'apertura più debole del resto del reel.",
+      "correzione": "Alzare il volume dell'apertura di circa 2-3 dB per portarlo verso -14 LUFS."
+     }
+    ],
+    "idea": "Format calendario dell'Avvento con casella aperta, luce della città che si accende sulla mappa in apertura e un invito esplicito 'segui per non perdere la prossima casella', ripetuto ogni giorno e chiuso da un'estrazione finale verificata."
+   }
+  },
+  {
+   "t": "2026-12-01T12:08:50+00:00",
+   "da": "grafica3d-1",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Correggere i dati non verificati e l'incoerenza tra voce, didascalia e visual prima di pubblicare, poi portare avanti l'idea della mappa come filo visivo ricorrente.",
+   "dati": {
+    "difetti": [
+     {
+      "secondo": 9,
+      "problema": "Il numero 2277-824 e i dati della mappa non sono verificabili (dati_mappa vuoto); la frase 'domani si apre la casella 2' non è coerente con la didascalia 'domani tocca a te'.",
+      "correzione": "Allegare e verificare i dati della mappa prima della pubblicazione e allineare voce e didascalia su un'unica promessa ('domani si apre la casella 2: commenta oggi città e nome per esserci dentro')."
+     },
+     {
+      "secondo": 8,
+      "problema": "La parola 'sulla mappa' compare sopra la figurina di Oreo, ma la mappa d'Italia con la luce di Roma non viene mai mostrata nel reel.",
+      "correzione": "Inserire una breve inquadratura 3D della mappa con la luce su Roma tra il secondo 7 e il 9, prima del passaggio al commento."
+     },
+     {
+      "secondo": 9,
+      "problema": "Nella card del commento compare '@il.tuo.nome', mentre la didascalia cita @ludovico.15: incoerenza visiva e possibile confusione.",
+      "correzione": "Sostituire il mockup con l'handle reale o con un esempio chiaramente segnalato come tale."
+     },
+     {
+      "secondo": 3,
+      "problema": "La scritta 'CAPPELLO' compare sopra la card prima che la voce pronunci 'cappello di Babbo Natale', e il cappello sulla figurina non è riconoscibile.",
+      "correzione": "Allineare la scritta alla parola parlata e rendere il cappello come oggetto 3D riconoscibile sulla figurina."
+     },
+     {
+      "secondo": 0.5,
+      "problema": "La casella 1 è ancora chiusa nel primo fotogramma e la figurina arriva solo intorno a 1s: apertura lenta per un reel di 14 secondi; il volume dei primi 5s (-16.8 dB) è basso.",
+      "correzione": "Anticipare l'apertura della casella e alzare leggermente il volume iniziale verso -14 LUFS."
+     }
+    ],
+    "idea": "Una mappa d'Italia come filo visivo ricorrente: ogni casella accende la luce della città dell'animale sulla mappa, con invito finale 'Seguici per la casella 2'."
+   }
+  },
+  {
+   "t": "2026-12-01T12:09:24+00:00",
+   "da": "montaggio-1",
+   "a": "pubblicazione-1",
+   "tipo": "correzione",
+   "testo": "Correzione di squadra (Direttore non collegato): Correggo le promesse non verificate (mappa, regole di estrazione, Corona, tag @ludovico.15), allineo la fascia alla voce sulla casella 2, tolgo l'attesa iniziale e il frammento troncato della didascalia. Non posso alzare il volume dei primi 5 secondi con le azioni disponibili: lo segnalo a parte, insieme alla verifica manuale di Oreo e del regolamento.",
+   "dati": {
+    "azioni": [
+     {
+      "azione": "intro",
+      "secondi": 0
+     },
+     {
+      "azione": "frase",
+      "scena": 1,
+      "testo": "C'è Oreo, di Roma! In regalo il cappello di Babbo Natale."
+     },
+     {
+      "azione": "fascia",
+      "testo": "🎄 Commenta oggi città e nome: domani si apre la casella 2 👇"
+     },
+     {
+      "azione": "didascalia_togli",
+      "testo": "sulla mappa d'Italia"
+     },
+     {
+      "azione": "didascalia_togli",
+      "testo": "(@ludovico.15)"
+     },
+     {
+      "azione": "didascalia_togli",
+      "testo": "In questo reel: @ludovico.15"
+     },
+     {
+      "azione": "didascalia_togli",
+      "testo": "chi commenta entra nell'estrazione"
+     },
+     {
+      "azione": "didascalia_togli",
+      "testo": "👑 Gara degli amici: tagga chi ha un cane o un gatto. Chi porta più amici entro domenica alle 20 vince la Corona sulla mappa!"
+     },
+     {
+      "azione": "didascalia_togli",
+      "testo": "#calend"
+     }
+    ],
+    "perche": [
+     {
+      "difetto": "La mappa è citata nel parlato e nella didascalia («sulla mappa»), ma dati_mappa è vuoto e nel reel non compare mai: promessa non verificata.",
+      "reparti": [
+       "Copione",
+       "Mappa e dati",
+       "Pubblicazione",
+       "Community",
+       "Grafica 3D",
+       "Innovazione",
+       "Coppa delle Zampe",
+       "Direzione video",
+       "Montaggio",
+       "Versioni e bozze"
+      ]
+     },
+     {
+      "difetto": "Regole di estrazione, Gara degli amici e Corona non risultano nei materiali né nel reel: sono promesse non verificate.",
+      "reparti": [
+       "Mappa e dati",
+       "Pubblicazione",
+       "Coppa delle Zampe",
+       "Crescita (follower)",
+       "Innovazione",
+       "Direzione video",
+       "Archivio delle decisioni"
+      ]
+     },
+     {
+      "difetto": "Il tag @ludovico.15 non è confermato come proprietario di Oreo e non coincide con l'handle del mockup.",
+      "reparti": [
+       "Mappa e dati",
+       "Grafica 3D",
+       "Crescita (follower)",
+       "Segreteria di direzione",
+       "Direzione video"
+      ]
+     },
+     {
+      "difetto": "La promessa di domani è incoerente: la voce dice «domani si apre la casella 2», la fascia «domani tocca a te?», la didascalia parla di estrazione.",
+      "reparti": [
+       "Copione",
+       "Grafica e copertine",
+       "Grafica 3D",
+       "Crescita (follower)",
+       "Coppa delle Zampe"
+      ]
+     },
+     {
+      "difetto": "L'apertura è lenta: la griglia resta statica nel primo secondo e la domanda arriva tardi.",
+      "reparti": [
+       "Copione",
+       "Crescita (follower)",
+       "Grafica 3D",
+       "Direzione video",
+       "Versioni e bozze"
+      ]
+     },
+     {
+      "difetto": "La didascalia è troncata a «#calend».",
+      "reparti": [
+       "Voce e musica",
+       "Pubblicazione",
+       "Community",
+       "Crescita (follower)"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "t": "2026-12-01T12:10:00+00:00",
+   "da": "audio-1",
+   "a": "direzione-1",
+   "tipo": "proposta",
+   "testo": "Controllo audio della versione 2: -14.2 LUFS, picco -0.9 dBFS, silenzi nessuno.",
+   "dati": {
+    "lufs": -14.2,
+    "picco_dbfs": -0.9,
+    "silenzi_s": [],
+    "volume_medio_primi_5s_db": -16.8,
+    "obiettivo": "-14 LUFS, picco sotto -1 dBFS, niente silenzi lunghi dopo l'apertura"
+   }
+  },
+  {
+   "t": "2026-12-01T12:10:00+00:00",
+   "da": "montaggio-1",
+   "a": "direzione-1",
+   "tipo": "proposta",
+   "testo": "Versione 2 esportata (12.6 s): ti mando 13 fotogrammi coi secondi, trascrizione, dati della mappa e audio.",
+   "dati": {
+    "durata_s": 12.6,
+    "fotogrammi_secondi": [
+     0.5,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  },
+  {
+   "t": "2026-12-01T12:10:00+00:00",
+   "da": "direzione-1",
+   "a": "pubblicazione-1",
+   "tipo": "nota",
+   "testo": "Direttore video non collegato (gpt-5: errore 401): esce la versione corretta dalla squadra."
+  }
+ ],
+ "versioni": [
+  {
+   "v": 1,
+   "durata": 14.0,
+   "fotogrammi": [
+    "fotogrammi/2026-12-01-1306-avvento/v1/s000.5.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v1/s001.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v1/s002.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v1/s003.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v1/s004.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v1/s005.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v1/s006.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v1/s007.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v1/s008.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v1/s009.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v1/s010.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v1/s011.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v1/s012.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v1/s013.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v1/s013.7.jpg"
+   ],
+   "audio": {
+    "lufs": -14.3,
+    "picco_dbfs": -1.0,
+    "silenzi_s": [],
+    "volume_medio_primi_5s_db": -16.8,
+    "obiettivo": "-14 LUFS, picco sotto -1 dBFS, niente silenzi lunghi dopo l'apertura"
+   }
+  },
+  {
+   "v": 2,
+   "durata": 12.6,
+   "fotogrammi": [
+    "fotogrammi/2026-12-01-1306-avvento/v2/s000.5.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v2/s001.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v2/s002.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v2/s003.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v2/s004.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v2/s005.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v2/s006.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v2/s007.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v2/s008.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v2/s009.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v2/s010.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v2/s011.0.jpg",
+    "fotogrammi/2026-12-01-1306-avvento/v2/s012.0.jpg"
+   ],
+   "audio": {
+    "lufs": -14.2,
+    "picco_dbfs": -0.9,
+    "silenzi_s": [],
+    "volume_medio_primi_5s_db": -16.8,
+    "obiettivo": "-14 LUFS, picco sotto -1 dBFS, niente silenzi lunghi dopo l'apertura"
+   }
+  }
+ ],
+ "crescita": {
+  "pubblico": "Persone over 18 in Italia che amano i cani e i gatti, possibilmente con una squadra del cuore, che seguono il calendario dell'avvento e commentano le iniziative social sul tema animali.",
+  "gancio": "Casella 1 del Calendario delle Zampe: chi c'è dentro? Con la mappa d'Italia e Oreo di Roma.",
+  "primo_fotogramma": "Mappa d'Italia di notte con la casella 1 illuminata da un cappello di Babbo Natale; in alto, scritta grande: «CASELLA 1: CHI C'È DENTRO?»; a volume zero la scritta e la luce sulla mappa spiegano già il gioco.",
+  "motivo_per_seguire": "Ogni animale accende una luce sulla mappa d'Italia e ogni giorno si apre una casella con un cane o un gatto dentro, in cui potresti esserci tu.",
+  "chiusura": "Domani si apre la casella 2. Commenta città e nome del tuo animale.",
+  "perche": "Il reel partita del 22/11 ha portato 6,4 follower ogni 1.000 account, quindi conviene riprendere la mappa, il gancio concreto e l'invito a commentare con città e nome, evitando la chiusura generica del 27/11."
+ },
+ "token_persone": 432581,
+ "fine": "2026-12-01T12:10:00+00:00"
+}
