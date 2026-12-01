@@ -23399,6 +23399,9 @@
 ],
 "mariacristinaa.aa|animale|margo": [
 "fiocco"
+],
+"ludovico.15|animale|oreo": [
+"cappello"
 ]
 },
 "missioni_fatte": {},
@@ -23415,7 +23418,8 @@
 "Lombardia": "jacopo.cavadini|animale|yuki",
 "Puglia": "mariacristinaa.aa|animale|margo",
 "Sardegna": "irenesaba560|animale|max",
-"Campania": "contedelia51|animale|ottavio"
+"Campania": "contedelia51|animale|ottavio",
+"Lazio": "ludovico.15|animale|oreo"
 },
 "corsa": {
 "2026-W47": {
@@ -28103,7 +28107,9 @@
 }
 ]
 },
-"avvento_fatti": [],
+"avvento_fatti": [
+"2026-12-01-1306-avvento"
+],
 "coppa_albo": [
 {
 "turno": 1,
@@ -31027,6 +31033,7 @@
 "feste_presidente": [
 "Puglia|b9adcfe6",
 "Sardegna|b2450d8b",
-"Campania|618285fe"
+"Campania|618285fe",
+"Lazio|9350a0c1"
 ]
 }
