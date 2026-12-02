@@ -8751,6 +8751,7 @@
 "18121821161088592",
 "18121827826976431",
 "18121829584955664",
+"18121834168998045",
 "18121840105985144",
 "18121845836285592",
 "18121846993948938",
@@ -13600,9 +13601,7 @@
 "18798213136033257"
 ],
 "risposte": [
-1796205042.8754795,
-1796205045.5647683,
-1796205046.6930807
+1796212808.831303
 ],
 "bonus": {
 "thor_golden_life": "2026-10-26",
@@ -16038,7 +16037,8 @@
 "jacopo89775": "2026-12-02",
 "ma_rts.__": "2026-12-02",
 "pi_dou": "2026-12-01",
-"ciarciaflavio": "2026-12-02"
+"ciarciaflavio": "2026-12-02",
+"feliceperillo9": "2026-12-02"
 },
 "media_letti": {},
 "pezzi": {
@@ -23499,10 +23499,11 @@
 "da63410277da1ca8",
 "774d5f0d21e83660",
 "8f7dfb14e0c57e59",
-"b2051eaa3feac0ea"
+"b2051eaa3feac0ea",
+"414629f01c4d750e"
 ],
 "privati_ora": [
-1796195801.4586697
+1796212808.8313675
 ],
 "derby_premiati": [
 "2026-10-28NARM",
@@ -27550,7 +27551,8 @@
 "Pozzallo|RG": 3,
 "Asola|MN": 1,
 "Fiumicino|RM": 3,
-"Ragusa|RG": 1
+"Ragusa|RG": 1,
+"Giugliano in Campania|NA": 1
 },
 "giocatori": {
 "Asola|MN": [
@@ -27660,6 +27662,15 @@
 "t": "2026-12-02T07:16+00:00",
 "sorpasso": "Ragusa|RG",
 "su": "Raiano|AQ",
+"punti": [
+1,
+0
+]
+},
+{
+"t": "2026-12-02T12:00+00:00",
+"sorpasso": "Giugliano in Campania|NA",
+"su": "Matera|MT",
 "punti": [
 1,
 0
@@ -27933,6 +27944,16 @@
 ],
 "chiuse": 0,
 "log": []
+},
+"Giugliano in Campania|NA": {
+"u": [
+"feliceperillo9"
+],
+"c": [
+"18121834168998045"
+],
+"chiuse": 0,
+"log": []
 }
 },
 "luci": [
@@ -27946,7 +27967,8 @@
 "annaluce_equestrian|animale|irma",
 "jacopo89775|animale|ares",
 "ma_rts.__|animale|saetta",
-"ciarciaflavio|animale|lulu"
+"ciarciaflavio|animale|lulu",
+"feliceperillo9|animale|tiffany"
 ]
 },
 "gara_follower": [
@@ -29684,18 +29706,18 @@
 },
 "campionato": {
 "partita": {
-"giornata": 10,
-"a": "inter",
-"b": "napoli",
-"stadio": "SAN SIRO",
-"citta": "Milano",
+"giornata": 11,
+"a": "roma",
+"b": "genoa",
+"stadio": "STADIO OLIMPICO",
+"citta": "Roma",
 "gol": {
-"inter": 0,
-"napoli": 0
+"roma": 0,
+"genoa": 0
 },
 "marcatori": [],
-"inizio": "2026-12-01T13:01+01:00",
-"fine": "2026-12-02T12:30+01:00"
+"inizio": "2026-12-02T13:00+01:00",
+"fine": "2026-12-03T12:30+01:00"
 },
 "giocate": [
 {
@@ -29778,14 +29800,23 @@
 "gb": 0,
 "stadio": "STADIO OLIMPICO",
 "fine": "2026-12-01T12:30+01:00"
+},
+{
+"giornata": 10,
+"a": "inter",
+"b": "napoli",
+"ga": 0,
+"gb": 0,
+"stadio": "SAN SIRO",
+"fine": "2026-12-02T12:30+01:00"
 }
 ],
 "classifica": {
 "inter": {
-"pt": 9,
-"g": 3,
+"pt": 10,
+"g": 4,
 "v": 3,
-"n": 0,
+"n": 1,
 "p": 0,
 "gf": 57,
 "gs": 47
@@ -29836,10 +29867,10 @@
 "gs": 41
 },
 "napoli": {
-"pt": 3,
-"g": 1,
+"pt": 4,
+"g": 2,
 "v": 1,
-"n": 0,
+"n": 1,
 "p": 0,
 "gf": 34,
 "gs": 26
