@@ -603,3 +603,8 @@ Dove andavano i soldi: le sessioni lunghe di Claude Code (Officina ogni giorno +
 - 2026-11-22-2111-serie: 4 follower in totale, 3.0 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (6) hanno una mediana di 3.1. Non riprovare così com'è: è sotto la mediana dei reel simili.
 - 2026-11-23-1314-coppa_verdetto: 4 follower in totale, 7.3 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (1) hanno una mediana di 1.3. Riprovare: apertura «mappa», gancio «Verdetto della Coppa delle Zampe: vince Roma, 59 a 6 contro Torino!», chiusura «Da oggi si riparte. La tua città vuole la Coppa? Scrivi città e nome!» (formato coppa_verdetto).
 - 2026-11-23-2108-serie: 2 follower in totale, 3.3 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (6) hanno una mediana di 3.0. Riprovare: apertura «mappa», gancio «Ventiquattro giorni per trovare casa.», chiusura «Prossima puntata: micia o festa in piazza? Scrivi MICIA o PIAZZA nei commenti.» (formato serie).
+
+
+## 2026-12-02 — verbale dei 7 giorni (automatico, motore/verbale.py)
+
+- 2026-11-24-2116-serie: 4 follower in totale, 3.0 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (7) hanno una mediana di 3.0. Non riprovare così com'è: è sotto la mediana dei reel simili.
