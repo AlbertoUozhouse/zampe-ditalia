@@ -608,3 +608,8 @@ Dove andavano i soldi: le sessioni lunghe di Claude Code (Officina ogni giorno +
 ## 2026-12-02 — verbale dei 7 giorni (automatico, motore/verbale.py)
 
 - 2026-11-24-2116-serie: 4 follower in totale, 3.0 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (7) hanno una mediana di 3.0. Non riprovare così com'è: è sotto la mediana dei reel simili.
+
+
+## 2026-12-03 — verbale dei 7 giorni (automatico, motore/verbale.py)
+
+- 2026-11-25-1307-partita: 5 follower in totale, 2.6 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (5) hanno una mediana di 4.1. Non riprovare così com'è: è sotto la mediana dei reel simili.

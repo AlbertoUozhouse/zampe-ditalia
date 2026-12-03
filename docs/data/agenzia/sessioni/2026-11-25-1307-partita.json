@@ -2195,6 +2195,34 @@
    "a": "pubblicazione-1",
    "tipo": "nota",
    "testo": "Direttore video non collegato (gpt-5: errore 401): il reel esce con la revisione della sola squadra."
+  },
+  {
+   "t": "2026-12-03T09:27:45+00:00",
+   "da": "crescita-10",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Verbale dei 7 giorni: 5 follower in totale, 2.6 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (5) hanno una mediana di 4.1. Non riprovare così com'è: è sotto la mediana dei reel simili.",
+   "dati": {
+    "id": "18183322684452705",
+    "file": "2026-11-25-1307-partita",
+    "formato": "partita",
+    "uscita": "2026-11-25T12:15:41+00:00",
+    "follower": 5,
+    "reach_7g": 1900,
+    "follower_ogni_1000": 2.6,
+    "mediana_simili": 4.1,
+    "simili": 5,
+    "scelte": {
+     "formato": "partita",
+     "apertura": "mappa",
+     "voce": true,
+     "gancio": "Finale a San Siro: Inter ventuno, Juventus sedici! Tre punti all'Inter!",
+     "chiusura": "Ogni commento è un gol: scrivi forza Juventus o forza Milan, con città e nome del tuo cane. Si gioca fino a venerdì alle dodici e trenta."
+    },
+    "esito": "5 follower in totale, 2.6 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (5) hanno una mediana di 4.1.",
+    "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
+    "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+   }
   }
  ],
  "versioni": [
