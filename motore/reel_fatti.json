@@ -88,7 +88,6 @@
   "Napoli"
  ],
  "temi": [
-  "giorno",
   "aurora",
   "notte",
   "neon",
@@ -97,9 +96,10 @@
   "notte",
   "neon",
   "giorno",
-  "aurora"
+  "aurora",
+  "neon"
  ],
- "variante_n": 73,
+ "variante_n": 74,
  "varianti": {
   "2026-11-01-1509-presidente": "voce-solita-48",
   "2026-11-01-1637-derby": "muto-solita-48",
@@ -173,7 +173,8 @@
   "2026-11-30-1310-coppa_verdetto": "voce-solita-32",
   "2026-12-01-1306-avvento": "voce-fissa-45",
   "2026-12-01-2116-fondatore": "voce-solita-32",
-  "2026-12-02-1304-avvento": "voce-fissa-45"
+  "2026-12-02-1304-avvento": "voce-fissa-45",
+  "2026-12-03-1311-avvento": "voce-fissa-45"
  },
  "seguono_prima": [
   "13_prvt._",
@@ -994,10 +995,6 @@
  ],
  "intruso_n": 1,
  "taggati": {
-  "ale_ghezzii": "2026-11-18",
-  "basile_christian014": "2026-11-18",
-  "cosimo.marangi__": "2026-11-18",
-  "die.trommino": "2026-11-18",
   "azzuu_privato2": "2026-11-19",
   "christian_marfella014": "2026-11-19",
   "gioi_lazze": "2026-11-19",
@@ -1039,7 +1036,8 @@
   "azzurra_pitzeri": "2026-11-28",
   "ludovico.15": "2026-12-01",
   "miky20264": "2026-12-01",
-  "matteoo.boi": "2026-12-02"
+  "matteoo.boi": "2026-12-02",
+  "ema_gira09": "2026-12-03"
  },
  "serie_storia": [
   {
@@ -1145,6 +1143,16 @@
    "n": "Kora",
    "c": "San Martino Siccomario",
    "premio": "sciarpa"
+  },
+  "3": {
+   "u": "ema_gira09",
+   "id": "ema_gira09|animale|maya",
+   "t": "cane",
+   "razza": "golden",
+   "seme": 65,
+   "n": "Maya",
+   "c": "San Benedetto del Tronto",
+   "premio": "albero"
   }
  }
 }
