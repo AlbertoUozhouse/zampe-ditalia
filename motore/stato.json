@@ -10514,6 +10514,7 @@
 "18140575838499508",
 "18140600752551923",
 "18140609062537886",
+"18140636719657952",
 "18140639743714479",
 "18140679400733158",
 "18140740774616536",
@@ -13666,7 +13667,9 @@
 "18668921470032586",
 "18798213136033257"
 ],
-"risposte": [],
+"risposte": [
+1796328525.6983898
+],
 "bonus": {
 "thor_golden_life": "2026-10-26",
 "albertomarchesin": "2026-11-18",
@@ -15414,7 +15417,7 @@
 "mini_spi29": "2026-11-01",
 "dimaio_13": "2026-11-01",
 "n_o_t_m_a_r_y_j_a_n_e": "2026-11-01",
-"katia_carlo_": "2026-11-01",
+"katia_carlo_": "2026-12-03",
 "zuppa.francesco": "2026-11-01",
 "cri_sibo": "2026-11-21",
 "denny.nsfw.07": "2026-11-01",
@@ -27700,7 +27703,8 @@
 "Giugliano in Campania|NA": 1,
 "Napoli|NA": 3,
 "Genova|GE": 1,
-"Bologna|BO": 1
+"Bologna|BO": 1,
+"Foggia|FG": 1
 },
 "giocatori": {
 "Asola|MN": [
@@ -28221,6 +28225,16 @@
 ],
 "chiuse": 0,
 "log": []
+},
+"Foggia|FG": {
+"u": [
+"katia_carlo_"
+],
+"c": [
+"18140636719657952"
+],
+"chiuse": 0,
+"log": []
 }
 },
 "luci": [
@@ -28239,7 +28253,8 @@
 "giusepperusso831|animale|camilla",
 "_.melania._012|animale|dakota",
 "its_dieghino|animale|susanna",
-"a.k_desy|animale|rocky"
+"a.k_desy|animale|rocky",
+"katia_carlo_|animale|carlo"
 ]
 },
 "gara_follower": [
