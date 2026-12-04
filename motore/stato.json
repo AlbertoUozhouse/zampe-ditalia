@@ -4890,6 +4890,7 @@
 "18069633350786144",
 "18069889832716497",
 "18070020323772919",
+"18070149923796264",
 "18070183490784656",
 "18070203068786322",
 "18070278488760230",
@@ -5095,6 +5096,7 @@
 "18077094890734575",
 "18077143313464891",
 "18077154281755382",
+"18077154713549227",
 "18077164166729858",
 "18077164211749779",
 "18077181893743773",
@@ -6450,6 +6452,7 @@
 "18102609638322609",
 "18102611546163097",
 "18102614171531465",
+"18102614306402573",
 "18102617186171947",
 "18102625244423549",
 "18102640754322399",
@@ -11464,6 +11467,7 @@
 "18178706569443435",
 "18178707361456172",
 "18178730440451329",
+"18178759429454207",
 "18178906576431132",
 "18178924999459192",
 "18178977232451914",
@@ -12364,6 +12368,7 @@
 "18347813995272958",
 "18347849752285469",
 "18347864929249518",
+"18347870332279286",
 "18347875873269248",
 "18348299962251010",
 "18348469483280025",
@@ -13677,8 +13682,9 @@
 "18798213136033257"
 ],
 "risposte": [
-1796382553.2879257,
-1796385801.6352382
+1796392077.7328622,
+1796392081.958427,
+1796392083.7415252
 ],
 "bonus": {
 "thor_golden_life": "2026-10-26",
@@ -15552,7 +15558,7 @@
 "dilettaaa_f": "2026-11-02",
 "_enigma_rotto_": "2026-11-02",
 "francesco_chirico2018": "2026-11-26",
-"cicc.iomodugno": "2026-12-02",
+"cicc.iomodugno": "2026-12-04",
 "kev_in.ds_": "2026-11-02",
 "mikim2013": "2026-11-02",
 "gretacatalano95": "2026-11-02",
@@ -15603,7 +15609,7 @@
 "_lisa_pratesi_": "2026-11-02",
 "_lory_giaco": "2026-11-02",
 "taniapluchino": "2026-11-02",
-"sofia_13esp": "2026-12-01",
+"sofia_13esp": "2026-12-04",
 "ugopugliese": "2026-11-02",
 "__nicoleborsato__": "2026-11-02",
 "just_rora_148": "2026-11-02",
@@ -16119,9 +16125,10 @@
 "sandra_lena__": "2026-12-02",
 "giusepperusso831": "2026-12-02",
 "_.melania._012": "2026-12-02",
-"its_dieghino": "2026-12-02",
+"its_dieghino": "2026-12-04",
 "a.k_desy": "2026-12-02",
-"_4lulu3_": "2026-12-04"
+"_4lulu3_": "2026-12-04",
+"scala_samuele": "2026-12-04"
 },
 "media_letti": {},
 "pezzi": {
@@ -18412,7 +18419,7 @@
 "giannikarol": 50,
 "dilettaaa_f": 30,
 "milomusesti": 40,
-"cicc.iomodugno": 108,
+"cicc.iomodugno": 118,
 "dosse_13": 55,
 "cri_sibo": 20,
 "just_matew_": 50,
@@ -18713,7 +18720,7 @@
 "marysol.dayy": 10,
 "jambawamba_14": 5,
 "annalisayesiam": 5,
-"sofia_13esp": 5,
+"sofia_13esp": 15,
 "silvi_adreams": 30,
 "0nepiece15": 10,
 "giadina_2110": 30,
@@ -18722,7 +18729,8 @@
 "ciarciaflavio": 15,
 "giusepperusso831": 10,
 "_elia.nmi_": 5,
-"_4lulu3_": 10
+"_4lulu3_": 10,
+"its_dieghino": 20
 },
 "inviti_giorno": {},
 "seguono": {
@@ -19665,7 +19673,8 @@
 "__.samuelee.__24": "premiato",
 "giusepperusso831": "premiato",
 "katia_carlo_": "premiato",
-"_4lulu3_": "premiato"
+"_4lulu3_": "premiato",
+"its_dieghino": "premiato"
 },
 "storie": [
 "9f34f4677f3c7e64",
@@ -23621,10 +23630,11 @@
 "d497226e0d8365cc",
 "69d9442da7351d23",
 "11d934784996937d",
-"0eeeaafa3982f508"
+"0eeeaafa3982f508",
+"586f05a94583281d"
 ],
 "privati_ora": [
-1796382553.2879412
+1796392083.7415514
 ],
 "derby_premiati": [
 "2026-10-28NARM",
@@ -23657,6 +23667,9 @@
 ],
 "ema_gira09|animale|maya": [
 "albero"
+],
+"annac_g012|animale|kimba": [
+"cappello"
 ]
 },
 "missioni_fatte": {},
@@ -23675,7 +23688,8 @@
 "Sardegna": "irenesaba560|animale|max",
 "Campania": "contedelia51|animale|ottavio",
 "Lazio": "ludovico.15|animale|oreo",
-"Marche": "ema_gira09|animale|maya"
+"Marche": "ema_gira09|animale|maya",
+"Friuli-Venezia Giulia": "annac_g012|animale|kimba"
 },
 "corsa": {
 "2026-W47": {
@@ -23718,7 +23732,7 @@
 "2026-12-01": 2179,
 "2026-12-02": 2183,
 "2026-12-03": 2177,
-"2026-12-04": 2177
+"2026-12-04": 2178
 },
 "gioco_pappa": {
 "2026-W46": {
@@ -25569,6 +25583,10 @@
 [
 "2026-12-04T11:09+00:00",
 2177
+],
+[
+"2026-12-04T13:48+00:00",
+2178
 ]
 ],
 "coppa": {
@@ -27739,9 +27757,9 @@
 "Fiumicino|RM": 3,
 "Ragusa|RG": 3,
 "Giugliano in Campania|NA": 1,
-"Napoli|NA": 3,
+"Napoli|NA": 4,
 "Genova|GE": 1,
-"Bologna|BO": 1,
+"Bologna|BO": 3,
 "Foggia|FG": 3,
 "Frosinone|FR": 3
 },
@@ -27960,7 +27978,8 @@
 "lory05.08",
 "__.samuelee.__24",
 "vittoriaaaaaaa012",
-"pamelainsalaco"
+"pamelainsalaco",
+"sofia_13esp"
 ],
 "c": [
 "18134066593862469",
@@ -27968,7 +27987,8 @@
 "18512600254101913",
 "18119977700615737",
 "18099247643161127",
-"18087271592392006"
+"18087271592392006",
+"18070149923796264"
 ],
 "chiuse": 2,
 "log": [
@@ -28206,10 +28226,12 @@
 },
 "Napoli|NA": {
 "u": [
-"giusepperusso831"
+"giusepperusso831",
+"scala_samuele"
 ],
 "c": [
-"18071199728526616"
+"18071199728526616",
+"18347870332279286"
 ],
 "chiuse": 0,
 "log": []
@@ -28323,7 +28345,8 @@
 "its_dieghino|animale|susanna",
 "a.k_desy|animale|rocky",
 "katia_carlo_|animale|carlo",
-"_4lulu3_|animale|lucky"
+"_4lulu3_|animale|lucky",
+"scala_samuele|animale|pulce"
 ]
 },
 "gara_follower": [
@@ -28706,6 +28729,10 @@
 {
 "k": "Frosinone|FR",
 "t": "2026-12-04T12:03+00:00"
+},
+{
+"k": "Bologna|BO",
+"t": "2026-12-04T13:48+00:00"
 }
 ],
 "staffette_log": [
@@ -29019,7 +29046,8 @@
 "avvento_fatti": [
 "2026-12-01-1306-avvento",
 "2026-12-02-1304-avvento",
-"2026-12-03-1311-avvento"
+"2026-12-03-1311-avvento",
+"2026-12-04-1308-avvento"
 ],
 "coppa_albo": [
 {
@@ -31977,6 +32005,7 @@
 "Sardegna|b2450d8b",
 "Campania|618285fe",
 "Lazio|9350a0c1",
-"Marche|ba8d0ac3"
+"Marche|ba8d0ac3",
+"Friuli-Venezia Giulia|cd8f31cb"
 ]
 }
