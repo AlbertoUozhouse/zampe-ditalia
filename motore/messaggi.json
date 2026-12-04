@@ -1323,6 +1323,7 @@
 "8bc0b1cce9bcbcc2",
 "8bc486501cc544f8",
 "8bf225d9746f8118",
+"8c3ff1ef637c7a55",
 "8c4ac0c733d2ba32",
 "8c6ad1c9c5f4a1fc",
 "8c7c125d8e3c2169",
@@ -1516,6 +1517,7 @@
 "a0fd26cfb2e7bbb8",
 "a11b6d14ce6a4988",
 "a124ffeb41e12f95",
+"a1322589ba5095f6",
 "a1406feecbd539cb",
 "a19c2705b99c6a55",
 "a1db032092b2992a",
@@ -2416,12 +2418,35 @@
 "ffd691c69733657e",
 "ffda5e1b67b21e46"
 ],
-"in_attesa": [],
+"in_attesa": [
+{
+"storia": "cartoline/6a94b4bec04dd199.png",
+"url": [
+"https://zampeditalia.it/cartoline/6a94b4bec04dd199.png"
+],
+"t": 1796392360.6996665
+},
+{
+"storia": "cartoline/4497facb398a9502.png",
+"url": [
+"https://zampeditalia.it/cartoline/4497facb398a9502.png"
+],
+"t": 1796392362.0674765
+}
+],
 "storie_v1": true,
 "grazie_v1": true,
 "storie_nostre": {
 "2026-11-27": 1
 },
 "prenota_attesa": {},
-"foto_attesa": {}
+"foto_attesa": {
+"f7eb1f81a218e1e1": {
+"url": "https://lookaside.fbsbx.com/ig_messaging_cdn/?asset_id=1520925319852684&signature=Ab2k4msJcUhbycfVPjN4LkcjQdWkfxkxbtbkUhbZaR4ILYRJ4RyshWxqJJsSZmZdjlkZj4myLDw7VJ12TCbvzXRsW3u2X7IS3uqHT2xbRF_jK7E61cVRzNZ4oux7tXo1HrsvZvsXXx76yWTviGINTZMHb97fiyrxxWw8u5uXmB2bG0nW14Y3NxNspIR55zjwabv0xvAjZlv-omc_x0xdLqHqJOtg9S8",
+"t": 1796392355.596256,
+"igsid": "2559316504543063",
+"giudicata": true,
+"video": false
+}
+}
 }
