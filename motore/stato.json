@@ -18732,7 +18732,8 @@
 "giusepperusso831": 10,
 "_elia.nmi_": 5,
 "_4lulu3_": 10,
-"its_dieghino": 20
+"its_dieghino": 20,
+"scala_samuele": 10
 },
 "inviti_giorno": {},
 "seguono": {
@@ -19676,7 +19677,8 @@
 "giusepperusso831": "premiato",
 "katia_carlo_": "premiato",
 "_4lulu3_": "premiato",
-"its_dieghino": "premiato"
+"its_dieghino": "premiato",
+"scala_samuele": "premiato"
 },
 "storie": [
 "9f34f4677f3c7e64",
@@ -23735,7 +23737,7 @@
 "2026-12-01": 2179,
 "2026-12-02": 2183,
 "2026-12-03": 2177,
-"2026-12-04": 2177
+"2026-12-04": 2178
 },
 "gioco_pappa": {
 "2026-W46": {
@@ -25594,6 +25596,10 @@
 [
 "2026-12-04T19:18+00:00",
 2177
+],
+[
+"2026-12-04T21:54+00:00",
+2178
 ]
 ],
 "coppa": {
@@ -27764,7 +27770,7 @@
 "Fiumicino|RM": 3,
 "Ragusa|RG": 3,
 "Giugliano in Campania|NA": 1,
-"Napoli|NA": 4,
+"Napoli|NA": 6,
 "Genova|GE": 1,
 "Bologna|BO": 3,
 "Foggia|FG": 3,
@@ -27926,6 +27932,15 @@
 "punti": [
 1,
 0
+]
+},
+{
+"t": "2026-12-04T22:01+00:00",
+"sorpasso": "Napoli|NA",
+"su": "Roma|RM",
+"punti": [
+6,
+4
 ]
 }
 ],
@@ -28740,6 +28755,10 @@
 {
 "k": "Bologna|BO",
 "t": "2026-12-04T13:48+00:00"
+},
+{
+"k": "Napoli|NA",
+"t": "2026-12-04T22:01+00:00"
 }
 ],
 "staffette_log": [
