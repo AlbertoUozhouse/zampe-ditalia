@@ -8745,6 +8745,7 @@
 "18121363763074080",
 "18121370959962524",
 "18121379179750823",
+"18121380674598692",
 "18121382053913325",
 "18121403944749850",
 "18121404055988429",
@@ -10538,6 +10539,7 @@
 "18140748292532600",
 "18140759257545492",
 "18140773636716326",
+"18140785870658511",
 "18140819491714148",
 "18140827405642161",
 "18140855233645299",
@@ -13687,7 +13689,10 @@
 "18668921470032586",
 "18798213136033257"
 ],
-"risposte": [],
+"risposte": [
+1796479997.690514,
+1796480000.1102269
+],
 "bonus": {
 "thor_golden_life": "2026-10-26",
 "albertomarchesin": "2026-11-18",
@@ -16117,7 +16122,7 @@
 "ary_cornale": "2026-12-01",
 "silvi_adreams": "2026-12-03",
 "0nepiece15": "2026-12-01",
-"giadina_2110": "2026-12-03",
+"giadina_2110": "2026-12-05",
 "annaluce_equestrian": "2026-12-01",
 "jacopo89775": "2026-12-02",
 "ma_rts.__": "2026-12-02",
@@ -18725,7 +18730,7 @@
 "sofia_13esp": 15,
 "silvi_adreams": 30,
 "0nepiece15": 10,
-"giadina_2110": 30,
+"giadina_2110": 35,
 "ma_rts.__": 25,
 "jacopo89775": 25,
 "ciarciaflavio": 15,
@@ -23675,6 +23680,9 @@
 ],
 "annac_g012|animale|kimba": [
 "cappello"
+],
+"its_dieghino|animale|susanna": [
+"sciarpa"
 ]
 },
 "missioni_fatte": {},
@@ -23694,7 +23702,8 @@
 "Campania": "contedelia51|animale|ottavio",
 "Lazio": "ludovico.15|animale|oreo",
 "Marche": "ema_gira09|animale|maya",
-"Friuli-Venezia Giulia": "annac_g012|animale|kimba"
+"Friuli-Venezia Giulia": "annac_g012|animale|kimba",
+"Emilia-Romagna": "its_dieghino|animale|susanna"
 },
 "corsa": {
 "2026-W47": {
@@ -29082,7 +29091,8 @@
 "2026-12-01-1306-avvento",
 "2026-12-02-1304-avvento",
 "2026-12-03-1311-avvento",
-"2026-12-04-1308-avvento"
+"2026-12-04-1308-avvento",
+"2026-12-05-1313-avvento"
 ],
 "coppa_albo": [
 {
@@ -32050,6 +32060,7 @@
 "Campania|618285fe",
 "Lazio|9350a0c1",
 "Marche|ba8d0ac3",
-"Friuli-Venezia Giulia|cd8f31cb"
+"Friuli-Venezia Giulia|cd8f31cb",
+"Emilia-Romagna|f283c19b"
 ]
 }
