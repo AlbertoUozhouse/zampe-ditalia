@@ -1144,6 +1144,7 @@
 "79a86406f850c844",
 "79b67bc1af0f6f8b",
 "79c48cbca15bb530",
+"79caa631a8635528",
 "79dc232b4f7342aa",
 "7a351079093f1025",
 "7a61ba783fce6637",
@@ -2422,20 +2423,20 @@
 "ffd691c69733657e",
 "ffda5e1b67b21e46"
 ],
-"in_attesa": [],
+"in_attesa": [
+{
+"igsid": "1486145070132264",
+"url": [
+"https://zampeditalia.it/cartoline/a3b182b866e7cac5.png"
+],
+"t": 1796470682.4928143
+}
+],
 "storie_v1": true,
 "grazie_v1": true,
 "storie_nostre": {
 "2026-11-27": 1
 },
 "prenota_attesa": {},
-"foto_attesa": {
-"f7eb1f81a218e1e1": {
-"url": "https://lookaside.fbsbx.com/ig_messaging_cdn/?asset_id=1520925319852684&signature=Ab2k4msJcUhbycfVPjN4LkcjQdWkfxkxbtbkUhbZaR4ILYRJ4RyshWxqJJsSZmZdjlkZj4myLDw7VJ12TCbvzXRsW3u2X7IS3uqHT2xbRF_jK7E61cVRzNZ4oux7tXo1HrsvZvsXXx76yWTviGINTZMHb97fiyrxxWw8u5uXmB2bG0nW14Y3NxNspIR55zjwabv0xvAjZlv-omc_x0xdLqHqJOtg9S8",
-"t": 1796392355.596256,
-"igsid": "2559316504543063",
-"giudicata": true,
-"video": false
-}
-}
+"foto_attesa": {}
 }
