@@ -48,26 +48,7 @@
   "2026-12-02 13:00": "avvento",
   "2026-12-03 13:00": "avvento",
   "2026-12-04 13:00": "avvento",
-  "2026-12-05 13:00": "avvento",
-  "2026-12-06 13:00": "avvento",
-  "2026-12-07 13:00": "avvento",
-  "2026-12-08 13:00": "avvento",
-  "2026-12-09 13:00": "avvento",
-  "2026-12-10 13:00": "avvento",
-  "2026-12-11 13:00": "avvento",
-  "2026-12-12 13:00": "avvento",
-  "2026-12-13 13:00": "avvento",
-  "2026-12-14 13:00": "avvento",
-  "2026-12-15 13:00": "avvento",
-  "2026-12-16 13:00": "avvento",
-  "2026-12-17 13:00": "avvento",
-  "2026-12-18 13:00": "avvento",
-  "2026-12-19 13:00": "avvento",
-  "2026-12-20 13:00": "avvento",
-  "2026-12-21 13:00": "avvento",
-  "2026-12-22 13:00": "avvento",
-  "2026-12-23 13:00": "avvento",
-  "2026-12-24 13:00": "avvento"
+  "2026-12-05 13:00": "avvento"
  },
  "serie_dal": "2026-11-17",
  "campionato": {
@@ -80,11 +61,11 @@
  ],
  "settimanali": {
   "lun 13:00": "coppa_verdetto",
-  "mar 21:00": "serie",
+  "mar 13:00": "partita",
   "mer 13:00": "partita",
-  "gio 21:00": "serie",
+  "gio 13:00": "partita",
   "ven 13:00": "partita",
-  "sab 21:00": "serie",
+  "sab 13:00": "partita",
   "dom 13:00": "partita"
  },
  "test_crescita": {

@@ -618,3 +618,7 @@ Dove andavano i soldi: le sessioni lunghe di Claude Code (Officina ogni giorno +
 ## 2026-12-04 — verbale dei 7 giorni (automatico, motore/verbale.py)
 
 - 2026-11-27-1309-partita: -1 follower in totale, -0.8 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (6) hanno una mediana di 3.3. Non riprovare così com'è: è sotto la mediana dei reel simili.
+
+## 2026-12-05 — Alberto: «poche views a video e follower bloccati»
+
+Dati: follower 2.179 il 1/12 e 2.179 il 5/12 (fermi da 5 giorni; +30/48 al giorno il 17-22/11 col Campionato ogni giorno, +6/15 dopo il 23/11). L'Avvento alle 13 ha preso il posto del Campionato: 1.378, 587, 484, 261, 333 views, durata vista 5-7 s, zero follower. Paolino è fermo dalla puntata 8 (24/11): da allora alle 21 esce il fondatore di riserva (563-665 views, 0 follower) o niente. Decisione: Avvento chiuso dal 6/12, Paolino in pausa (niente più 21:00), Campionato tutti i giorni alle 13 (lunedì il verdetto della Coppa). Sempre un reel al giorno, costo invariato.
