@@ -48,7 +48,9 @@
   "2026-12-02 13:00": "avvento",
   "2026-12-03 13:00": "avvento",
   "2026-12-04 13:00": "avvento",
-  "2026-12-05 13:00": "avvento"
+  "2026-12-05 13:00": "avvento",
+  "2026-12-09 21:00": "serie",
+  "2026-12-12 21:00": "serie"
  },
  "serie_dal": "2026-11-17",
  "campionato": {
@@ -60,7 +62,7 @@
   "18121405274055603"
  ],
  "settimanali": {
-  "lun 13:00": "coppa_verdetto",
+  "lun 13:00": "tifo",
   "mar 13:00": "partita",
   "mer 13:00": "partita",
   "gio 13:00": "partita",

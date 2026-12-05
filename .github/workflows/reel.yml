@@ -191,10 +191,10 @@ jobs:
           for i in 1 2 3; do git pull -q --rebase --autostash -X theirs && { python3 -I motore/agenzia.py registro; git add docs/data/agenzia/registro.json; git diff --cached --quiet || git commit -q -m "Registro dell'agenzia"; } && git push -q && break; sleep 15; done
       - name: Reel di riserva
         if: failure() && inputs.pubblica && !inputs.riserva
-        # un reel fallito non lascia il buco: parte un Fondatore (diverso da tutti gli altri), ma solo se nelle ultime 2 ore non è uscito niente
+        # un reel fallito non lascia il buco: parte il tifo (5/12: il fondatore faceva 600 views e 0 follower), ma solo se nelle ultime 2 ore non è uscito niente
         run: |
           python3 -I motore/orari.py --poco-fa 120 && { echo "è uscito un reel da poco: niente riserva"; exit 0; }
-          for t in 1 2 3; do gh workflow run reel.yml -f formato=fondatore -f riserva=true && break; sleep 20; done
+          for t in 1 2 3; do gh workflow run reel.yml -f formato=tifo -f riserva=true && break; sleep 20; done
       - name: Avvisa Alberto se qualcosa va storto
         if: failure() && inputs.pubblica
         run: |

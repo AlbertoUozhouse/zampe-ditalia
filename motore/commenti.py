@@ -1202,8 +1202,9 @@ def serie_commento(stato, u, testi, ultima):
     if voto and u.lower() not in gia:
         gia.append(u.lower()); v = S.setdefault("voti_p", {}).setdefault(mid, {}); v[voto] = v.get(voto, 0) + 1
         a, b = list(parole) + [None] * (2 - len(parole))
-        return f"🗳️ Voto per {parole[voto]} contato! Per ora {parole.get(a, '')} {v.get(a, 0)} – {v.get(b, 0)} {parole.get(b, '')}. Domani alle 21 Paolino fa quello che vince. 🏠 FAMIGLIA {fam}%: ogni commento lo avvicina a casa!"
-    return f"🏠 Grazie! Ogni commento avvicina Paolino a casa: FAMIGLIA {fam}%. Domani cosa fa? Scrivi {' o '.join(parole.values())} 👇" if parole else None
+        if b is None: return f"🏠 {parole[voto]}: contato! Siete già in {v.get(a, 0)}. Nella prossima puntata, l'ultima, si vede se Paolino trova casa. FAMIGLIA {fam}%!"  # 5/12: una sola scelta (il finale)
+        return f"🗳️ Voto per {parole[voto]} contato! Per ora {parole.get(a, '')} {v.get(a, 0)} – {v.get(b, 0)} {parole.get(b, '')}. Nella prossima puntata Paolino fa quello che vince. 🏠 FAMIGLIA {fam}%: ogni commento lo avvicina a casa!"
+    return f"🏠 Grazie! Ogni commento avvicina Paolino a casa: FAMIGLIA {fam}%. Nella prossima puntata cosa fa? Scrivi {' o '.join(parole.values())} 👇" if parole else None
 
 def paolino_sito(stato):
     """Per il riquadro «Paolino» del sito (docs/app.js): il giorno, la famiglia, il voto per domani e le puntate uscite."""

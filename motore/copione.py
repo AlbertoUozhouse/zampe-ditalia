@@ -1499,7 +1499,7 @@ def tifo(D, rng, st):
     else:  # il campionato
         righe = [{"nome": squadre.nome(k), "valore": n} for k, n in top[:6]]
         (k1, n1), (k2, n2) = top[0], top[1]
-        frasi.append((f"{squadre.nome(k1)} in testa con {n1} tifosi a quattro zampe. {squadre.nome(k2)} a {n1 - n2}.", {"tipo": "barre", "titolo": "🏆 Il Campionato delle Zampe", "righe": righe}))
+        frasi.append((f"{squadre.nome(k1)} in testa con {n1} tifosi a quattro zampe. {squadre.nome(k2)} insegue a {n2}.", {"tipo": "barre", "titolo": "🏆 Il Campionato delle Zampe", "righe": righe}))
         sp = scena_padroni(D, st, [a for a in tifosi if a["sq"] == k1], f"⚽ I tifosi *{squadre.nome(k1)}*")
         if sp: frasi.append((f"Ecco chi porta in alto la {squadre.nome(k1)}.", sp))
         frasi.append(("La tua squadra non c'è? Scrivi città, nome e squadra: il tuo cane mette la sciarpa.", {"tipo": "commento", "testo": f"Luna, forza {squadre.nome(top[2][0] if len(top) > 2 else k2)}"[:21]}))
@@ -1686,11 +1686,13 @@ SERIE_OPZIONI = {  # chiave: (emoji, come si scrive sulla carta, parola da comme
     "bagno": ("🛁", "IL BAGNO", "BAGNO"), "veterinario": ("🩺", "IL VETERINARIO", "VETERINARIO"), "colloquio": ("📝", "IL COLLOQUIO", "COLLOQUIO"),
     "tv": ("📺", "IN TV", "TV"), "concorso": ("🏆", "IL CONCORSO", "CONCORSO"), "fuga": ("🏃", "LA FUGA", "FUGA"),
     "piazza": ("🎄", "LA FESTA IN PIAZZA", "PIAZZA"), "agility": ("🚧", "L'AGILITY", "AGILITY"), "micia": ("🐱", "MICIA", "MICIA"), "alexa": ("💘", "ALEXA AL PARCO", "ALEXA"),
+    "casa": ("🏠", "LA FAMIGLIA", "CASA"),  # 5/12: il finale
 }
 # 16/11, Alberto: «quello che mi hai detto di fare non mi piace… fai te la scelta». Puntate nuove con un cast fisso (come la nonna e i dentisti di Ugo):
 # Nonna Pina (volontaria anziana che lo vizia), il direttore Gino (sempre arrabbiato), Micia (la gatta che comanda il canile).
 # Ogni puntata: 3 foto diverse (posto, azione, sorpresa finale che cresce fino all'assurdo) + la foto della scelta.
 SERIE_PUNTATE = {  # titolo, sfondo, muso, sporco dopo, frasi (voce, testo grande, oggetti)
+    "casa": ("HA TROVATO CASA", "canile", "felice", False, []),  # 5/12: il finale (solo a cartone)
     "inizio": ("30 GIORNI PER TROVARE CASA", "canile", "triste", True, [
         ("Questo è Paolino. Vive in un canile, ha le pulci e un alito terribile.", "PAOLINO, 4 ANNI, PULCI", []),
         ("Ha trenta giorni per trovare una famiglia prima di Natale. Oggi ha provato a farsi bello per la foto…", "LA FOTO PER L'ADOZIONE", []),
@@ -1789,6 +1791,21 @@ A = lambda img, x=540, y=1670, h=740, anim=("pop", "respira"), **k: {"img": img,
 ET = lambda t, c="giallo", x=60, y=420, r=-4, z=64, t0=0.3: {"t": t, "c": c, "x": x, "y": y, "r": r, "z": z, "t0": t0}
 NV = lambda t, x=80, y=600, w=460, coda="sx", t0=0.5: {"t": t, "x": x, "y": y, "w": w, "coda": coda, "t0": t0}
 SERIE_CARTONE = {
+    "casa": [  # 5/12: il finale prima di Natale, coi disegni che ci sono già (la famiglia del colloquio torna a prenderlo)
+        ("Stamattina al canile suona il campanello.",
+         {"sfondo": "canile", "attori": [A("dolce", 540, 1680, 720, ("pop", "respira"), t0=0.2)],
+          "etichette": [ET("DIN DON!", "giallo", 60, 330, -4, 64, 0.3)], "sfx": {"t": "CHI È?", "x": 600, "y": 700, "t0": 0.9}}),
+        ("È la famiglia del colloquio. Hanno letto tutti i vostri commenti.",
+         {"sfondo": "canile", "attori": [A("famiglia", 800, 1690, 860, ("entra_dx",), flip=True), A("felice", 300, 1680, 740, ("pop", "salta"), t0=0.5)],
+          "etichette": [ET("È TORNATA LA FAMIGLIA", "rosa", 60, 330, -4, 60, 0.3), ET("COMMENTI: LETTI TUTTI", "verde", 500, 600, 5, 52, 1.1)]}),
+        ("Nonna Pina piange. Anche il direttore Gino, ma dice che è il raffreddore.",
+         {"sfondo": "canile", "attori": [A("nonna", 250, 1680, 940, ("respira",)), A("felice", 790, 1670, 740, ("pop", "salta"), t0=0.4)],
+          "oggetti": [{"e": "💧", "x": 330, "y": 820, "z": 90, "t0": 0.7}], "etichette": [ET("NONNA PINA: IN LACRIME", "blu", 60, 330, -4, 58, 0.3)]}),
+        ("Paolino ha trovato casa. Per Natale. Grazie a voi.",
+         {"sfondo": "parco", "attori": [A("famiglia", 800, 1690, 860, ("respira",), flip=True), A("felice", 300, 1680, 740, ("pop", "salta"), t0=0.3)],
+          "oggetti": [{"e": "🏠", "x": 470, "y": 760, "z": 170, "t0": 0.6}, {"e": "🎄", "x": 140, "y": 900, "z": 120, "t0": 0.9}, {"e": "💛", "x": 820, "y": 860, "z": 120, "t0": 1.1, "vola": True}],
+          "etichette": [ET("FAMIGLIA: 100%", "verde", 60, 330, -4, 66, 0.3)], "sfx": {"t": "A CASA!", "x": 560, "y": 560, "t0": 1.3}}),
+    ],
     "inizio": [  # 16/11 sera, Alberto: «rifacciamo tutto da capo e domani usciamo di nuovo col cartone»
         ("Questo è Paolino. Ha trenta giorni per trovare casa.",
          {"sfondo": "canile", "numero": {"n": 30, "sotto": "PER TROVARE CASA"}, "attori": [A("triste", 540, 1680, 740, ("pop", "respira"), t0=0.2)],
@@ -1984,13 +2001,14 @@ def serie_cartone(n, ep, opzioni, famiglia, famiglia_ieri, voti_ieri, st, rinvio
     """La puntata a cartone: apertura col numero, il voto di ieri, le parole vostre, la storia, la scelta per domani."""
     giorni = 31 - n; base = {"tipo": "cartone", "giorni": giorni, "famiglia": famiglia}
     titolo = SERIE_PUNTATE[ep][0]
-    a, b = (SERIE_OPZIONI[k] for k in opzioni)
+    a, b = ([SERIE_OPZIONI[k] for k in opzioni] + [None, None])[:2]
+    if ep == "casa": famiglia = 100; base["famiglia"] = 100
     st["cartone"] = True; st["parole_colore"] = SERIE_COLORI
     if ep == "inizio":  # il Giorno 1: la storia ha già il numero gigante in apertura
         st["copertina"] = {"paolino": {"giorno": n, "titolo": "LA FOTO PER L'ADOZIONE", "posa": "triste", "giorni": giorni}}
         return [(voce, {**base, **sc}) for voce, sc in SERIE_CARTONE[ep]] + [_serie_scelta(base, a, b)]
     parola = SERIE_OPZIONI[ep][1]; chiave = SERIE_OPZIONI[ep][2]
-    frasi = [(f"{NUMERI_IT[giorni].capitalize()} giorni per trovare casa.",
+    frasi = [((f"Ultima puntata. Paolino ha ancora {NUMERI_IT[giorni]} giorni per trovare casa." if ep == "casa" else f"{NUMERI_IT[giorni].capitalize()} giorni per trovare casa."),
               {**base, "sfondo": "canile", "numero": {"n": giorni, "sotto": "PER TROVARE CASA", **({"prima": giorni + 1} if giorni < 30 else {})},  # 23/11: il foglio di ieri si strappa
                "attori": [A("triste", 540, 1680, 740, ("pop", "respira"), t0=0.2)],
                "etichette": [ET("PAOLINO", "rosso", 40, 900, -6, 70, 0.7), ET("PULCI: 37", "verde", 790, 960, 6, 50, 1.0)],
@@ -1998,18 +2016,27 @@ def serie_cartone(n, ep, opzioni, famiglia, famiglia_ieri, voti_ieri, st, rinvio
     scelto = rinvio or ep; p_sc, k_sc = SERIE_OPZIONI[scelto][1], SERIE_OPZIONI[scelto][2]
     tot = sum(voti_ieri.values()); pc = round(voti_ieri.get(scelto, 0) / tot * 100) if tot else None
     gia_rinviata = rinvio and any(x.get("rinvio") == rinvio for x in st.get("serie_storia", []))  # 21/11: la seconda volta una scusa diversa
-    scusa = (SERIE_RINVII_ANCORA if gia_rinviata else SERIE_RINVII).get(rinvio, "è rimandato a domani") if rinvio else ""
+    scusa = f"{p_sc.lower()} è saltata per la pioggia" if rinvio else ""  # 5/12: non è disegnata, quindi non torna più (prima: «rimandata a domani», per sempre)
     frasi.append((f"Ieri avete scelto: {p_sc.lower()}!" + (f" Ma {scusa}. Intanto…" if rinvio else ""),
                   {**base, "sfondo": "canile", "voto": {"parola": p_sc, "chiave": k_sc, **({"pc": pc} if pc is not None else {})},
                    "attori": [A("felice", 540, 1680, 700, ("pop", "salta"), t0=0.5)],
-                   **({"etichette": [ET("RIMANDATO A DOMANI!", "rosso", 120, 860, -4, 72, 1.6)]} if rinvio else {})}))
+                   **({"etichette": [ET("SALTATA: PIOGGIA", "rosso", 120, 1040, -4, 72, 1.6)]} if rinvio else {})}))
     pv = parole_vostre(k_sc)
     if pv:
         frasi.append((f"Parole vostre: {pv['t']}", {**base, "sfondo": "canile", "commento": {**pv, "t0": 0.2}, "attori": [A("dolce", 540, 1680, 640, ("pop", "respira"), t0=0.3)]}))
     for voce, sc in SERIE_CARTONE[ep]:
         frasi.append((voce, {**base, **sc}))
-    frasi.append(_serie_scelta(base, a, b))
-    st["copertina"] = {"paolino": {"giorno": n, "titolo": titolo, "posa": {"bagno": "sapone", "veterinario": "paura", "fuga": "corre", "colloquio": "dolce", "tv": "felice", "concorso": "felice", "alexa": "dolce", "micia": "triste"}.get(ep, "triste"), "giorni": giorni}}
+    if ep == "casa":
+        frasi.append(("Fine. Ce l'ha fatta grazie ai vostri commenti. Seguici: la prossima storia la scegliete voi.",
+                      {**base, "sfondo": "parco", "attori": [A("felice", 540, 1680, 740, ("pop", "salta"), t0=0.2)],
+                       "etichette": [ET("GRAZIE A VOI", "giallo", 140, 790, -3, 66, 0.6)]}))
+    elif b is None:
+        frasi.append((f"Nella prossima puntata, l'ultima: Paolino troverà casa? Scrivi {a[2]} nei commenti.",
+                      {**base, "sfondo": "canile", "attori": [A("dolce", 540, 1680, 700, ("pop", "respira"), t0=0.3)],
+                       "etichette": [ET(f"SCRIVI {a[2]}", "giallo", 140, 790, -3, 66, 1.2)]}))
+    else:
+        frasi.append(_serie_scelta(base, a, b))
+    st["copertina"] = {"paolino": {"giorno": n, "titolo": titolo, "posa": {"bagno": "sapone", "veterinario": "paura", "fuga": "corre", "colloquio": "dolce", "tv": "felice", "concorso": "felice", "alexa": "dolce", "micia": "triste", "casa": "felice"}.get(ep, "triste"), "giorni": giorni}}
     return frasi
 
 
@@ -2031,8 +2058,13 @@ def foto_sito(ep):
     return f"media/paolino/{ep}.jpg"
 
 
+SERIE_PROVA_FINALE = [False]
+
+
 def serie(D, rng, st):
     """Una puntata al giorno. Quale puntata: il giorno 1 è l'inizio; poi vince l'opzione più votata sotto la puntata di ieri."""
+    if SERIE_PROVA_FINALE[0]:  # solo anteprima (reel.yml in prova non salva lo stato)
+        return _serie_fine(10, "casa", [], SERIE_PUNTATE["casa"][0], 100, None, None, serie_cartone(10, "casa", [], 100, 99, {"casa": 7}, st), [], st)
     dal = carica(ROOT / "motore/config.json", {}).get("serie_dal", "")  # 16/11: si riparte da capo col cartone (il Giorno 1 con le foto non conta)
     PS = [x for x in carica(ROOT / "motore/pubblicati.json", []) if x.get("tipo") == "REELS" and "-serie." in x.get("media", "") and x.get("ts", "")[:10] >= dal]
     uscite = len(PS)
@@ -2041,12 +2073,13 @@ def serie(D, rng, st):
     S = carica(ROOT / "motore/stato.json", {}).get("serie", {})
     storia = [x for x in st.get("serie_storia", []) if x.get("data", "") >= dal][:uscite]  # solo le puntate uscite davvero
     fatte = {x["ep"] for x in storia}
+    if "casa" in fatte: raise Salta("la serie è finita: Paolino ha trovato casa")
     voti = S.get("voti_p", {}).get(PS[-1]["id"], {}) if PS else {}  # i voti sotto la puntata di ieri (motore/commenti.py serie_commento)
     if n == 1: ep = "inizio"
     else:
         ieri = storia[-1] if storia else {"opzioni": ["bagno", "veterinario"]}
         ep = max(ieri["opzioni"], key=lambda k: (voti.get(k, 0), -ieri["opzioni"].index(k)))
-        if ep in fatte: ep = next((k for k in SERIE_PUNTATE if k not in fatte and k != "inizio"), ep)
+        if ep in fatte: ep = next((k for k in SERIE_PUNTATE if k not in fatte and k not in ("inizio", "casa") and _disegnabile(k)), "casa")
     # 19/11: la puntata scelta non ha ancora i disegni (es. il colloquio senza la famiglia): si rimanda a domani e intanto va in onda
     # un'altra puntata già disegnata. Il voto si rispetta: la scelta vincente torna domani come prima opzione.
     rinvio = None
@@ -2054,12 +2087,13 @@ def serie(D, rng, st):
         alt = next((k for k in ieri["opzioni"] if k != ep and k not in fatte and _disegnabile(k)), None) or next((k for k in SERIE_ORDINE if k not in fatte and k != ep and _disegnabile(k)), None)
         if alt: print(f"serie: «{ep}» non è ancora disegnata, rimandata a domani; oggi «{alt}»"); rinvio, ep = ep, alt
     # 16/11: le scelte in un ordine fisso (chi perde torna in gara il giorno dopo), così Alberto sa sempre quali foto preparare
-    restanti = [k for k in SERIE_ORDINE if k not in fatte | {ep, "inizio"}] + [k for k in SERIE_PUNTATE if k not in SERIE_ORDINE and k not in fatte | {ep, "inizio"}]
-    opzioni = ["bagno", "veterinario"] if n == 1 else ([rinvio] + [k for k in restanti if k != rinvio])[:2] if rinvio else restanti[:2]
-    if len(opzioni) < 2: raise Salta("finite le puntate scritte della serie: scriverne di nuove")
+    restanti = [k for k in SERIE_ORDINE if k not in fatte | {ep, "inizio"}] + [k for k in SERIE_PUNTATE if k not in SERIE_ORDINE and k not in fatte | {ep, "inizio", "casa"}]
+    # 5/12: tra le scelte solo puntate già disegnate (la piazza e l'agility non lo sono: si votavano e saltavano per sempre); in fondo il finale
+    restanti = [k for k in restanti if _disegnabile(k) and k != "casa"] + ([] if ep == "casa" else ["casa"])
+    opzioni = ["bagno", "veterinario"] if n == 1 else [] if ep == "casa" else restanti[:2]
     tot = int(S.get("commenti_serie", 0)); famiglia = min(99, round(tot / 20)); famiglia_ieri = storia[-1].get("famiglia", famiglia) if storia else famiglia
     titolo, sfondo, muso, sporco, scene = SERIE_PUNTATE[ep]
-    a, b = (SERIE_OPZIONI[k] for k in opzioni)
+    a, b = ([SERIE_OPZIONI[k] for k in opzioni] + [None, None])[:2]
     st["serie_rinvio"] = rinvio
     if _disegnabile(ep):
         frasi = serie_cartone(n, ep, opzioni, famiglia, famiglia_ieri, voti, st, rinvio)
@@ -2091,10 +2125,12 @@ def _serie_fine(n, ep, opzioni, titolo, famiglia, a, b, frasi, storia, st):
     st["serie_info"] = {"giorno": n, "ep": ep, "opzioni": opzioni, "parole": {k: SERIE_OPZIONI[k][2] for k in opzioni},
                         "voci": {k: list(SERIE_OPZIONI[k][:2]) for k in opzioni}, "foto": foto_sito(ep)}
     did = (f"Giorno {n} di 30 🐶 " + (f"Paolino vive in un canile, ha le pulci e un alito terribile. Ha 30 giorni per trovare una famiglia prima di Natale. Oggi la foto per l'adozione… è andata così." if n == 1 else
-           (f"Avete scelto {SERIE_OPZIONI[rv][1].lower()}, ma è rimandato a domani! Intanto… {titolo.lower()}." if rv else f"Avete scelto {titolo.lower()}. È andata così…")) + "\n\n"
-           f"👇 Domani cosa fa Paolino? Scrivi {a[2]} oppure {b[2]} nei commenti: vince il più commentato.\n"
-           f"🏠 Ogni commento lo avvicina a casa: FAMIGLIA {famiglia}%.\n➕ Seguici per vedere se ce la fa entro Natale.")
-    st["banner_reel"] = f"👇 Scrivi {a[2]} o {b[2]}"
+           (f"Avete scelto {SERIE_OPZIONI[rv][1].lower()}, ma è saltata per la pioggia! Intanto… {titolo.lower()}." if rv else f"Avete scelto {(SERIE_OPZIONI[ep][1] if ep == 'casa' else titolo).lower()}. È andata così…")) + "\n\n" +
+           (f"🏠 Paolino ha trovato casa, per Natale: ce l'ha fatta grazie ai vostri commenti. Grazie a tutti! 💛\n➕ Seguici: la prossima storia la scegliete voi." if ep == "casa" else
+            f"👇 Nella prossima puntata, l'ultima: Paolino troverà casa? Scrivi {a[2]} nei commenti.\n🏠 FAMIGLIA {famiglia}%.\n➕ Seguici per vedere se ce la fa entro Natale." if b is None else
+            f"👇 Nella prossima puntata cosa fa Paolino? Scrivi {a[2]} oppure {b[2]} nei commenti: vince il più commentato.\n"
+            f"🏠 Ogni commento lo avvicina a casa: FAMIGLIA {famiglia}%.\n➕ Seguici per vedere se ce la fa entro Natale."))
+    st["banner_reel"] = "🏠 Grazie a voi" if ep == "casa" else f"👇 Scrivi {a[2]}" if b is None else f"👇 Scrivi {a[2]} o {b[2]}"
     st["schermo_pulito"] = True  # Alberto: «il cane va a tutto schermo»: niente testata né fascia sopra Paolino
     st["hashtag"] = "#cani #canile #adozione #adottanonComprare #natale #animalidomestici "
     st["senza_bonus"] = True
@@ -2257,6 +2293,7 @@ def main():
     parti = sys.argv[1].split(":")
     formato, uscita = parti[0], sys.argv[2]  # «fondatore:prova» è un Trial Reel: il copione è lo stesso; «paese_al_buio:testo» è la versione solo testo del test
     variante_test = next((x for x in parti[1:] if x in ("voce", "testo")), None)
+    SERIE_PROVA_FINALE[0] = "finale" in parti[1:]  # 5/12: «serie:finale» con pubblica=false = l'anteprima del finale di Paolino
     if formato == "sera_18": formato = scelta_18()  # il copione e il rendimento portano il nome vero del format
     if formato == "sera_21": formato = scelta_21()
     if formato == "giorno_13": formato = scelta_13()
