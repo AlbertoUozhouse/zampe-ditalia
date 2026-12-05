@@ -30151,18 +30151,18 @@
 },
 "campionato": {
 "partita": {
-"giornata": 13,
-"a": "roma",
-"b": "sampdoria",
-"stadio": "STADIO OLIMPICO",
-"citta": "Roma",
+"giornata": 14,
+"a": "inter",
+"b": "genoa",
+"stadio": "SAN SIRO",
+"citta": "Milano",
 "gol": {
-"roma": 0,
-"sampdoria": 0
+"inter": 0,
+"genoa": 0
 },
 "marcatori": [],
-"inizio": "2026-12-04T13:03+01:00",
-"fine": "2026-12-05T12:30+01:00"
+"inizio": "2026-12-05T12:34+01:00",
+"fine": "2026-12-06T12:30+01:00"
 },
 "giocate": [
 {
@@ -30272,6 +30272,15 @@
 "gb": 0,
 "stadio": "SAN SIRO",
 "fine": "2026-12-04T12:30+01:00"
+},
+{
+"giornata": 13,
+"a": "roma",
+"b": "sampdoria",
+"ga": 0,
+"gb": 0,
+"stadio": "STADIO OLIMPICO",
+"fine": "2026-12-05T12:30+01:00"
 }
 ],
 "classifica": {
@@ -30294,10 +30303,10 @@
 "gs": 62
 },
 "roma": {
-"pt": 9,
-"g": 6,
+"pt": 10,
+"g": 7,
 "v": 3,
-"n": 0,
+"n": 1,
 "p": 3,
 "gf": 129,
 "gs": 107
@@ -30321,10 +30330,10 @@
 "gs": 42
 },
 "sampdoria": {
-"pt": 1,
-"g": 1,
+"pt": 2,
+"g": 2,
 "v": 0,
-"n": 1,
+"n": 2,
 "p": 0,
 "gf": 41,
 "gs": 41
