@@ -1,0 +1,86 @@
+{
+ "voce": true,
+ "variante": "voce-fissa-45",
+ "tema": "tramonto",
+ "id": "2026-12-05-1313-avvento",
+ "formato": "avvento",
+ "testata": {
+  "titolo": "🎄 CASELLA 5"
+ },
+ "conteggio": {
+  "cani": 2288,
+  "gatti": 829
+ },
+ "frasi": [
+  {
+   "testo": "Casella 5 del Calendario delle Zampe: chi c'è dentro?",
+   "scena": {
+    "tipo": "avvento",
+    "giorno": 5,
+    "aperte": {
+     "1": {
+      "t": "cane",
+      "razza": "meticcio",
+      "seme": 66
+     },
+     "2": {
+      "t": "cane",
+      "razza": "cane_corso",
+      "seme": 7
+     },
+     "3": {
+      "t": "cane",
+      "razza": "golden",
+      "seme": 65
+     },
+     "4": {
+      "t": "cane",
+      "razza": "meticcio",
+      "seme": 6
+     }
+    },
+    "nuova": {
+     "t": "cane",
+     "razza": "meticcio",
+     "seme": 64
+    }
+   }
+  },
+  {
+   "testo": "C'è Susanna, di Bologna! In regalo la sciarpa di Natale, sulla mappa.",
+   "scena": {
+    "tipo": "figurina",
+    "t": "cane",
+    "razza_k": "meticcio",
+    "seme": 64,
+    "nome": "Susanna",
+    "comune": "Bologna",
+    "razza": "Meticcio",
+    "numero": 5,
+    "totale": 24,
+    "rarita": "leggendaria",
+    "motivo": "🎁 Sciarpa",
+    "busta": true
+   }
+  },
+  {
+   "testo": "Domani si apre la casella 6: commenta oggi città e nome per esserci dentro.",
+   "scena": {
+    "tipo": "commento",
+    "testo": "Treviso, Luna, cane"
+   }
+  }
+ ],
+ "banner": "🎄 Commenta oggi: domani tocca a te? 👇",
+ "didascalia": "🎄 Il Calendario dell'Avvento delle Zampe · Casella 5: c'è Susanna di Bologna (@its_dieghino)! In regalo la sciarpa di Natale 🧣, sulla mappa d'Italia.\n\n👇 Domani si apre la casella 6: dentro c'è uno di voi. Commenta oggi qui sotto città e nome del tuo cane o gatto (es. «Treviso, Luna, cane»): chi commenta entra nell'estrazione.\n👥 Tagga gli amici: più siete, più caselle per la vostra città!\n👑 Gara degli amici: tagga chi ha un cane o un gatto. Chi porta più amici entro domenica alle 20 vince la Corona sulla mappa!\n\n🐾 In questo reel: @its_dieghino\n\nVoce generata con IA.\n\n#cani #gatti #natale #calendariodellavvento #avvento #animalidomestici #bologna",
+ "tag": [
+  "its_dieghino"
+ ],
+ "collab": [],
+ "copertina": null,
+ "avvento": {
+  "giorno": 5,
+  "id": "its_dieghino|animale|susanna",
+  "premio": "sciarpa"
+ }
+}

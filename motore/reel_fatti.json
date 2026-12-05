@@ -89,7 +89,6 @@
   "Napoli"
  ],
  "temi": [
-  "notte",
   "neon",
   "tramonto",
   "giorno",
@@ -98,9 +97,10 @@
   "giorno",
   "aurora",
   "neon",
-  "notte"
+  "notte",
+  "tramonto"
  ],
- "variante_n": 75,
+ "variante_n": 76,
  "varianti": {
   "2026-11-01-1509-presidente": "voce-solita-48",
   "2026-11-01-1637-derby": "muto-solita-48",
@@ -176,7 +176,8 @@
   "2026-12-01-2116-fondatore": "voce-solita-32",
   "2026-12-02-1304-avvento": "voce-fissa-45",
   "2026-12-03-1311-avvento": "voce-fissa-45",
-  "2026-12-04-1308-avvento": "voce-fissa-45"
+  "2026-12-04-1308-avvento": "voce-fissa-45",
+  "2026-12-05-1313-avvento": "voce-fissa-45"
  },
  "seguono_prima": [
   "13_prvt._",
@@ -998,11 +999,7 @@
  "intruso_n": 1,
  "taggati": {
   "lollogatta": "2026-11-30",
-  "edo_vigna_": "2026-11-20",
-  "emanueleali__": "2026-11-20",
-  "ercaccia_andrea_": "2026-11-20",
   "joeloliva014": "2026-11-30",
-  "marassi_17": "2026-11-20",
   "marinanespeca": "2026-11-30",
   "_rob_99_": "2026-11-21",
   "angelotortorella16": "2026-11-21",
@@ -1035,7 +1032,8 @@
   "miky20264": "2026-12-01",
   "matteoo.boi": "2026-12-02",
   "ema_gira09": "2026-12-03",
-  "annac_g012": "2026-12-04"
+  "annac_g012": "2026-12-04",
+  "its_dieghino": "2026-12-05"
  },
  "serie_storia": [
   {
@@ -1161,6 +1159,16 @@
    "n": "Kimba",
    "c": "Valvasone Arzene",
    "premio": "cappello"
+  },
+  "5": {
+   "u": "its_dieghino",
+   "id": "its_dieghino|animale|susanna",
+   "t": "cane",
+   "razza": "meticcio",
+   "seme": 64,
+   "n": "Susanna",
+   "c": "Bologna",
+   "premio": "sciarpa"
   }
  }
 }
