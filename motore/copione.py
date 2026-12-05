@@ -2126,7 +2126,7 @@ def _serie_fine(n, ep, opzioni, titolo, famiglia, a, b, frasi, storia, st):
                         "voci": {k: list(SERIE_OPZIONI[k][:2]) for k in opzioni}, "foto": foto_sito(ep)}
     did = (f"Giorno {n} di 30 🐶 " + (f"Paolino vive in un canile, ha le pulci e un alito terribile. Ha 30 giorni per trovare una famiglia prima di Natale. Oggi la foto per l'adozione… è andata così." if n == 1 else
            (f"Avete scelto {SERIE_OPZIONI[rv][1].lower()}, ma è saltata per la pioggia! Intanto… {titolo.lower()}." if rv else f"Avete scelto {(SERIE_OPZIONI[ep][1] if ep == 'casa' else titolo).lower()}. È andata così…")) + "\n\n" +
-           (f"🏠 Paolino ha trovato casa, per Natale: ce l'ha fatta grazie ai vostri commenti. Grazie a tutti! 💛\n➕ Seguici: la prossima storia la scegliete voi." if ep == "casa" else
+           (f"🏠 Paolino ha trovato casa, per Natale. Grazie a tutti voi! 💛\n➕ Seguici: la prossima storia la scegliete voi." if ep == "casa" else
             f"👇 Nella prossima puntata, l'ultima: Paolino troverà casa? Scrivi {a[2]} nei commenti.\n🏠 FAMIGLIA {famiglia}%.\n➕ Seguici per vedere se ce la fa entro Natale." if b is None else
             f"👇 Nella prossima puntata cosa fa Paolino? Scrivi {a[2]} oppure {b[2]} nei commenti: vince il più commentato.\n"
             f"🏠 Ogni commento lo avvicina a casa: FAMIGLIA {famiglia}%.\n➕ Seguici per vedere se ce la fa entro Natale."))
