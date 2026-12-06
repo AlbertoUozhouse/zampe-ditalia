@@ -840,6 +840,7 @@
 "17908647594571510",
 "17908701858664629",
 "17908709262595432",
+"17908729125673168",
 "17908732629571363",
 "17908772337604775",
 "17908779291576985",
@@ -1457,12 +1458,14 @@
 "17919265437457742",
 "17919271185527006",
 "17919275067512042",
+"17919284499502284",
 "17919292077526977",
 "17919355470510617",
 "17919357039463077",
 "17919394752463074",
 "17919472635521307",
 "17919473076461514",
+"17919485988552223",
 "17919499281263659",
 "17919499695453869",
 "17919516786496537",
@@ -10236,6 +10239,7 @@
 "18135373259497209",
 "18135377965748373",
 "18135381208761071",
+"18135384988893039",
 "18135439906663553",
 "18135443587801780",
 "18135453229741920",
@@ -11641,6 +11645,7 @@
 "18184728445424571",
 "18184743376438876",
 "18184791616420528",
+"18184823827429291",
 "18184954342434818",
 "18185140417441569",
 "18185379880427383",
@@ -13061,6 +13066,7 @@
 "18447190744130818",
 "18447429664180409",
 "18447797077122378",
+"18447921952182719",
 "18448261549120311",
 "18448328074125565",
 "18448443793131308",
@@ -13761,14 +13767,8 @@
 "18798213136033257"
 ],
 "risposte": [
-1796577486.8800757,
-1796577493.2071579,
-1796577500.0495212,
-1796577502.869376,
-1796577506.27598,
-1796578388.5295355,
-1796578389.6933112,
-1796578390.7477438
+1796587702.0539305,
+1796587706.2588682
 ],
 "bonus": {
 "thor_golden_life": "2026-10-26",
@@ -18832,7 +18832,9 @@
 "its_dieghino": 20,
 "scala_samuele": 10,
 "sve_015": 20,
-"christian.stasi1": 10
+"christian.stasi1": 10,
+"adam_taai": 10,
+"bear.67993835": 10
 },
 "inviti_giorno": {},
 "seguono": {
@@ -19778,7 +19780,9 @@
 "_4lulu3_": "premiato",
 "its_dieghino": "premiato",
 "scala_samuele": "premiato",
-"sve_015": "premiato"
+"sve_015": "premiato",
+"adam_taai": "premiato",
+"bear.67993835": "premiato"
 },
 "storie": [
 "9f34f4677f3c7e64",
@@ -23766,7 +23770,8 @@
 "2026-11-01MITO",
 "2026-11-08LIPI",
 "2026-11-15BGBS",
-"2026-11-22TVVE"
+"2026-11-22TVVE",
+"2026-11-29BALE"
 ],
 "acquisti": {
 "nicolassctt|animale|artur": [
@@ -23863,7 +23868,7 @@
 "2026-12-03": 2177,
 "2026-12-04": 2178,
 "2026-12-05": 2179,
-"2026-12-06": 2186
+"2026-12-06": 2187
 },
 "gioco_pappa": {
 "2026-W46": {
@@ -23876,11 +23881,11 @@
 "stacado59": 532
 }
 },
-"elezione": "2026-11-29",
-"bello_sett": "2026-48",
+"elezione": "2026-12-06",
+"bello_sett": "2026-49",
 "piu_bello": {
-"id": "contedelia51|animale|ottavio",
-"giorno": "2026-11-29"
+"id": "ema_gira09|animale|maya",
+"giorno": "2026-12-06"
 },
 "follower_ore": [
 [
@@ -25762,6 +25767,10 @@
 [
 "2026-12-06T14:40+00:00",
 2186
+],
+[
+"2026-12-06T20:08+00:00",
+2187
 ]
 ],
 "coppa": {
@@ -28180,7 +28189,7 @@
 ]
 }
 ],
-"chiuso": false,
+"chiuso": true,
 "prima": [],
 "quartiere": {
 "Taranto|TA": {
@@ -29060,6 +29069,14 @@
 {
 "k": "Catania|CT",
 "t": "2026-12-05T19:53+00:00"
+},
+{
+"k": "Montegranaro|FM",
+"t": "2026-12-06T20:08+00:00"
+},
+{
+"k": "Malnate|VA",
+"t": "2026-12-06T20:08+00:00"
 }
 ],
 "staffette_log": [
@@ -30330,6 +30347,150 @@
 "pc": 0
 }
 ]
+},
+{
+"turno": 4,
+"fine": "2026-12-06",
+"vincitori": [
+{
+"c": "Napoli|NA",
+"p": 6,
+"contro": "Roma|RM",
+"pc": 4
+},
+{
+"c": "Catania|CT",
+"p": 3,
+"contro": "Palermo|PA",
+"pc": 0
+},
+{
+"c": "Venezia|VE",
+"p": 3,
+"contro": "Bari|BA",
+"pc": 0
+},
+{
+"c": "Bologna|BO",
+"p": 3,
+"contro": "Cosenza|CS",
+"pc": 0
+},
+{
+"c": "Avellino|AV",
+"p": 3,
+"contro": "Foggia|FG",
+"pc": 3
+},
+{
+"c": "Foggia|FG",
+"p": 3,
+"contro": "Avellino|AV",
+"pc": 3
+},
+{
+"c": "Salerno|SA",
+"p": 3,
+"contro": "Trapani|TP",
+"pc": 0
+},
+{
+"c": "Fiumicino|RM",
+"p": 3,
+"contro": "Fonni|NU",
+"pc": 0
+},
+{
+"c": "Lecco|LC",
+"p": 3,
+"contro": "Latisana|UD",
+"pc": 0
+},
+{
+"c": "Frosinone|FR",
+"p": 3,
+"contro": "Francavilla Fontana|BR",
+"pc": 0
+},
+{
+"c": "Pozzallo|RG",
+"p": 3,
+"contro": "Porto San Giorgio|FM",
+"pc": 0
+},
+{
+"c": "Ragusa|RG",
+"p": 3,
+"contro": "Raiano|AQ",
+"pc": 0
+},
+{
+"c": "Milano|MI",
+"p": 2,
+"contro": "Torino|TO",
+"pc": 2
+},
+{
+"c": "Torino|TO",
+"p": 2,
+"contro": "Milano|MI",
+"pc": 2
+},
+{
+"c": "Taranto|TA",
+"p": 2,
+"contro": "San Rufo|SA",
+"pc": 0
+},
+{
+"c": "Genova|GE",
+"p": 1,
+"contro": "Brescia|BS",
+"pc": 0
+},
+{
+"c": "Messina|ME",
+"p": 1,
+"contro": "Bergamo|BG",
+"pc": 0
+},
+{
+"c": "Caserta|CE",
+"p": 1,
+"contro": "Barletta|BT",
+"pc": 0
+},
+{
+"c": "Pescara|PE",
+"p": 1,
+"contro": "Rieti|RI",
+"pc": 0
+},
+{
+"c": "Giugliano in Campania|NA",
+"p": 1,
+"contro": "Matera|MT",
+"pc": 0
+},
+{
+"c": "Siena|SI",
+"p": 1,
+"contro": "Spresiano|TV",
+"pc": 0
+},
+{
+"c": "Asola|MN",
+"p": 1,
+"contro": "Asiago|VI",
+"pc": 0
+},
+{
+"c": "Montegranaro|FM",
+"p": 1,
+"contro": "Salemi|TP",
+"pc": 0
+}
+]
 }
 ],
 "coppa_misure": [
@@ -30374,6 +30535,20 @@
 "staffette": 2,
 "staffette_quartiere": 2,
 "partecipanti_quartiere": 46
+},
+{
+"turno": 4,
+"inizio": "2026-11-30",
+"fine": "2026-12-06",
+"giocatori": 1,
+"tornano": 0,
+"piu_giorni": 0,
+"nuovi_da_instagram": 0,
+"punti": 57,
+"comuni": 24,
+"staffette": 2,
+"staffette_quartiere": 3,
+"partecipanti_quartiere": 56
 }
 ],
 "serie": {
