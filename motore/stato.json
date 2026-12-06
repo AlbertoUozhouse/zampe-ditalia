@@ -2990,6 +2990,7 @@
 "17978620608169018",
 "17978621430145893",
 "17978653547930452",
+"17978670759163801",
 "17978693475129021",
 "17978720730170091",
 "17978773821137679",
@@ -10296,6 +10297,7 @@
 "18135981404497776",
 "18135984826840625",
 "18135999418737825",
+"18136005022808532",
 "18136037854731806",
 "18136054669675024",
 "18136058452741837",
@@ -23873,7 +23875,7 @@
 "2026-12-03": 2177,
 "2026-12-04": 2178,
 "2026-12-05": 2179,
-"2026-12-06": 2187
+"2026-12-06": 2186
 },
 "gioco_pappa": {
 "2026-W46": {
@@ -25776,120 +25778,128 @@
 [
 "2026-12-06T20:08+00:00",
 2187
+],
+[
+"2026-12-06T22:59+00:00",
+2186
 ]
 ],
 "coppa": {
-"turno": 4,
-"inizio": "2026-11-30T00:00:00+01:00",
-"fine": "2026-12-06T20:00:00+01:00",
+"turno": 5,
+"inizio": "2026-12-07T00:00:00+01:00",
+"fine": "2026-12-13T20:00:00+01:00",
 "coppie": [
 [
-"Roma|RM",
-"Napoli|NA"
+"Asola|MN",
+"Roma|RM"
 ],
 [
-"Milano|MI",
-"Torino|TO"
+"Napoli|NA",
+"Milano|MI"
 ],
 [
-"Genova|GE",
-"Brescia|BS"
+"Torino|TO",
+"Genova|GE"
 ],
 [
 "Catania|CT",
-"Palermo|PA"
+"Brescia|BS"
 ],
 [
-"Cagliari|CA",
-"Firenze|FI"
+"Palermo|PA",
+"Cagliari|CA"
 ],
 [
-"Bari|BA",
-"Venezia|VE"
+"Firenze|FI",
+"Bari|BA"
 ],
 [
-"Bergamo|BG",
-"Messina|ME"
+"Venezia|VE",
+"Bergamo|BG"
 ],
 [
-"Modena|MO",
-"Bisceglie|BT"
+"Messina|ME",
+"Modena|MO"
 ],
 [
-"Bologna|BO",
+"Bisceglie|BT",
+"Bologna|BO"
+],
+[
+"Salerno|SA",
 "Cosenza|CS"
 ],
 [
 "Reggio di Calabria|RC",
-"Livorno|LI"
-],
-[
-"Ravenna|RA",
-"Verona|VR"
-],
-[
-"Barletta|BT",
 "Caserta|CE"
+],
+[
+"Livorno|LI",
+"Ravenna|RA"
+],
+[
+"Verona|VR",
+"Barletta|BT"
 ],
 [
 "Latina|LT",
 "Mordano|BO"
 ],
 [
-"Cecina|LI",
+"Avellino|AV",
+"Cecina|LI"
+],
+[
+"Foggia|FG",
 "Padova|PD"
 ],
 [
-"Avellino|AV",
-"Foggia|FG"
+"Trapani|TP",
+"Vicenza|VI"
 ],
 [
-"Salerno|SA",
-"Trapani|TP"
+"Cesena|FC",
+"Como|CO"
 ],
 [
-"Vicenza|VI",
-"Cesena|FC"
+"Lecce|LE",
+"Pisa|PI"
 ],
 [
-"Como|CO",
-"Lecce|LE"
-],
-[
-"Pisa|PI",
-"Rezzato|BS"
+"Rezzato|BS",
+"Taranto|TA"
 ],
 [
 "Trieste|TS",
 "Perugia|PG"
 ],
 [
-"Trento|TN",
-"Treviso|TV"
-],
-[
-"Ancona|AN",
-"Brindisi|BR"
-],
-[
-"Grosseto|GR",
-"Orvieto|TR"
-],
-[
 "Pescara|PE",
+"Trento|TN"
+],
+[
+"Treviso|TV",
+"Ancona|AN"
+],
+[
+"Brindisi|BR",
+"Grosseto|GR"
+],
+[
+"Orvieto|TR",
 "Rieti|RI"
 ],
 [
 "San Rufo|SA",
-"Taranto|TA"
+"Varese|VA"
 ],
 [
-"Varese|VA",
-"Belluno|BL"
+"Belluno|BL",
+"Castellammare di Stabia|NA"
 ],
 [
-"Castellammare di Stabia|NA",
-"Cesenatico|FC"
+"Cesenatico|FC",
+"Giugliano in Campania|NA"
 ],
 [
 "Reggio nell'Emilia|RE",
@@ -25900,111 +25910,107 @@
 "Vercelli|VC"
 ],
 [
-"Giugliano in Campania|NA",
-"Matera|MT"
+"Matera|MT",
+"Muggia|TS"
 ],
 [
-"Muggia|TS",
-"Piacenza|PC"
+"Piacenza|PC",
+"Quartu Sant'Elena|CA"
 ],
 [
-"Quartu Sant'Elena|CA",
-"Tivoli|RM"
+"Tivoli|RM",
+"Busto Arsizio|VA"
 ],
 [
-"Busto Arsizio|VA",
-"Carrara|MS"
+"Carrara|MS",
+"Catanzaro|CZ"
 ],
 [
-"Catanzaro|CZ",
-"Ferrara|FE"
+"Ferrara|FE",
+"Formia|LT"
 ],
 [
-"Formia|LT",
-"L'Aquila|AQ"
+"L'Aquila|AQ",
+"Modica|RG"
 ],
 [
-"Modica|RG",
-"Molfetta|BA"
+"Molfetta|BA",
+"Mussolente|VI"
 ],
 [
-"Mussolente|VI",
-"Parma|PR"
+"Parma|PR",
+"Agliana|PT"
 ],
 [
-"Agliana|PT",
-"Anzio|RM"
+"Anzio|RM",
+"Ascoli Piceno|AP"
 ],
 [
-"Ascoli Piceno|AP",
-"Assemini|CA"
+"Assemini|CA",
+"Asti|AT"
 ],
 [
-"Asti|AT",
-"Campobasso|CB"
+"Campobasso|CB",
+"Castelfranco di Sotto|PI"
 ],
 [
-"Castelfranco di Sotto|PI",
-"Cervia|RA"
+"Cervia|RA",
+"Giffoni Valle Piana|SA"
 ],
 [
-"Giffoni Valle Piana|SA",
-"Ivrea|TO"
+"Ivrea|TO",
+"Marsala|TP"
 ],
 [
-"Marsala|TP",
-"Paese|TV"
+"Paese|TV",
+"Pavia|PV"
 ],
 [
-"Pavia|PV",
-"Pesaro|PU"
+"Pesaro|PU",
+"Pozzuoli|NA"
 ],
 [
-"Pozzuoli|NA",
-"Prato|PO"
+"Prato|PO",
+"Ribera|AG"
 ],
 [
-"Ribera|AG",
-"San Vincenzo|LI"
+"San Vincenzo|LI",
+"Udine|UD"
 ],
 [
-"Udine|UD",
-"Velletri|RM"
+"Velletri|RM",
+"Ventimiglia|IM"
 ],
 [
-"Ventimiglia|IM",
-"Viareggio|LU"
+"Viareggio|LU",
+"Alessandria|AL"
 ],
 [
-"Alessandria|AL",
-"Alghero|SS"
+"Alghero|SS",
+"Anagni|FR"
 ],
 [
-"Anagni|FR",
-"Aosta|AO"
+"Aosta|AO",
+"Aprilia|LT"
 ],
 [
-"Aprilia|LT",
-"Aversa|CE"
+"Aversa|CE",
+"Bassano del Grappa|VI"
 ],
 [
-"Bassano del Grappa|VI",
-"Bolzano|BZ"
+"Bolzano|BZ",
+"Bresso|MI"
 ],
 [
-"Bresso|MI",
-"Briosco|MB"
+"Briosco|MB",
+"Calvi|BN"
 ],
 [
-"Calvi|BN",
-"Casal di Principe|CE"
+"Casal di Principe|CE",
+"Cassano Magnago|VA"
 ],
 [
-"Cassano Magnago|VA",
-"Castrezzato|BS"
-],
-[
-"Cerveteri|RM",
+"Castrezzato|BS",
 "Chioggia|VE"
 ],
 [
@@ -26061,30 +26067,34 @@
 ],
 [
 "Scandicci|FI",
-"Spoleto|PG"
+"Siena|SI"
 ],
 [
-"Torre di Santa Maria|SO",
-"Vasto|CH"
+"Spoleto|PG",
+"Torre di Santa Maria|SO"
 ],
 [
-"Vigodarzere|PD",
-"Vittorio Veneto|TV"
+"Vasto|CH",
+"Vigodarzere|PD"
 ],
 [
-"Acerra|NA",
-"Aci Catena|CT"
+"Vittorio Veneto|TV",
+"Acerra|NA"
 ],
 [
-"Afragola|NA",
-"Arese|MI"
+"Aci Catena|CT",
+"Afragola|NA"
 ],
 [
-"Arezzo|AR",
-"Argenta|FE"
+"Arese|MI",
+"Arezzo|AR"
 ],
 [
-"Arzano|NA",
+"Argenta|FE",
+"Arzano|NA"
+],
+[
+"Avezzano|AQ",
 "Bagnacavallo|RA"
 ],
 [
@@ -26116,11 +26126,15 @@
 "Castelfranco Veneto|TV"
 ],
 [
-"Codevigo|PD",
-"Faenza|RA"
+"Cerveteri|RM",
+"Codevigo|PD"
 ],
 [
-"Ferentino|FR",
+"Faenza|RA",
+"Ferentino|FR"
+],
+[
+"Fiumicino|RM",
 "Forlì|FC"
 ],
 [
@@ -26128,39 +26142,39 @@
 "Grumento Nova|PZ"
 ],
 [
-"Marino|RM",
-"Marostica|VI"
+"Lecco|LC",
+"Marino|RM"
 ],
 [
-"Mirandola|MO",
-"Monfumo|TV"
+"Marostica|VI",
+"Mirandola|MO"
 ],
 [
-"Montegiorgio|FM",
-"Morciano di Romagna|RN"
+"Monfumo|TV",
+"Montegiorgio|FM"
 ],
 [
-"Paternò|CT",
-"Pistoia|PT"
+"Morciano di Romagna|RN",
+"Paternò|CT"
 ],
 [
-"Pomezia|RM",
-"San Benedetto del Tronto|AP"
+"Pistoia|PT",
+"Pomezia|RM"
 ],
 [
-"San Sebastiano al Vesuvio|NA",
-"San Valentino Torio|SA"
+"San Benedetto del Tronto|AP",
+"San Sebastiano al Vesuvio|NA"
 ],
 [
-"San Zenone degli Ezzelini|TV",
-"Savona|SV"
+"San Valentino Torio|SA",
+"San Zenone degli Ezzelini|TV"
 ],
 [
-"Sciacca|AG",
-"Senago|MI"
+"Savona|SV",
+"Sciacca|AG"
 ],
 [
-"Siena|SI",
+"Senago|MI",
 "Spresiano|TV"
 ],
 [
@@ -26184,64 +26198,60 @@
 "Augusta|SR"
 ],
 [
-"Avezzano|AQ",
-"Basiglio|MI"
+"Basiglio|MI",
+"Bibbiena|AR"
 ],
 [
-"Bibbiena|AR",
-"Bra|CN"
+"Bra|CN",
+"Carosino|TA"
 ],
 [
-"Carosino|TA",
-"Casoria|NA"
+"Casoria|NA",
+"Cassino|FR"
 ],
 [
-"Cassino|FR",
-"Castelmauro|CB"
+"Castelmauro|CB",
+"Castelvetro di Modena|MO"
 ],
 [
-"Castelvetro di Modena|MO",
-"Cattolica|RN"
+"Cattolica|RN",
+"Cava de' Tirreni|SA"
 ],
 [
-"Cava de' Tirreni|SA",
-"Cavaion Veronese|VR"
+"Cavaion Veronese|VR",
+"Cefalù|PA"
 ],
 [
-"Cefalù|PA",
-"Cogliate|MB"
+"Cogliate|MB",
+"Cogoleto|GE"
 ],
 [
-"Cogoleto|GE",
-"Colloredo di Monte Albano|UD"
+"Colloredo di Monte Albano|UD",
+"Cressa|NO"
 ],
 [
-"Cressa|NO",
-"Domodossola|VB"
+"Domodossola|VB",
+"Ercolano|NA"
 ],
 [
-"Ercolano|NA",
-"Fasano|BR"
-],
-[
-"Fiumicino|RM",
+"Fasano|BR",
 "Fonni|NU"
 ],
 [
 "Fontaniva|PD",
-"Gavardo|BS"
+"Frosinone|FR"
 ],
 [
-"Giaveno|TO",
-"Isernia|IS"
+"Gavardo|BS",
+"Giaveno|TO"
 ],
 [
-"Itri|LT",
-"Lamezia Terme|CZ"
+"Isernia|IS",
+"Itri|LT"
 ],
 [
-"Latisana|UD",
-"Lecco|LC"
+"Lamezia Terme|CZ",
+"Latisana|UD"
 ],
 [
 "Lucca|LU",
@@ -26304,236 +26314,236 @@
 "Pordenone|PN"
 ],
 [
-"Recanati|MC",
-"Rignano Flaminio|RM"
+"Pozzallo|RG",
+"Recanati|MC"
 ],
 [
-"Rivarolo Canavese|TO",
-"Robbio|PV"
+"Rignano Flaminio|RM",
+"Rivarolo Canavese|TO"
 ],
 [
-"Ronciglione|VT",
-"Rovereto|TN"
+"Robbio|PV",
+"Ronciglione|VT"
 ],
 [
-"Salò|BS",
-"San Bonifacio|VR"
+"Rovereto|TN",
+"Salò|BS"
 ],
 [
-"San Giovanni Valdarno|AR",
-"San Severo|FG"
+"San Bonifacio|VR",
+"San Giovanni Valdarno|AR"
 ],
 [
-"Sanremo|IM",
-"Santa Maria Capua Vetere|CE"
+"San Severo|FG",
+"Sanremo|IM"
 ],
 [
-"Santa Maria Maggiore|VB",
-"Schio|VI"
+"Santa Maria Capua Vetere|CE",
+"Santa Maria Maggiore|VB"
 ],
 [
-"Sepino|CB",
-"Seriate|BG"
+"Schio|VI",
+"Sepino|CB"
 ],
 [
-"Sessa Aurunca|CE",
-"Settimo Torinese|TO"
+"Seriate|BG",
+"Sessa Aurunca|CE"
 ],
 [
-"Siniscola|NU",
-"Siziano|PV"
+"Settimo Torinese|TO",
+"Siniscola|NU"
 ],
 [
-"Soliera|MO",
-"Solopaca|BN"
+"Siziano|PV",
+"Soliera|MO"
 ],
 [
-"Sorrento|NA",
-"Tarquinia|VT"
+"Solopaca|BN",
+"Sorrento|NA"
 ],
 [
-"Terni|TR",
-"Tezze sul Brenta|VI"
+"Tarquinia|VT",
+"Terni|TR"
 ],
 [
-"Torre Annunziata|NA",
-"Trevi nel Lazio|FR"
+"Tezze sul Brenta|VI",
+"Torre Annunziata|NA"
 ],
 [
-"Treviglio|BG",
-"Varallo|VC"
+"Trevi nel Lazio|FR",
+"Treviglio|BG"
 ],
 [
-"Venaria Reale|TO",
-"Verbania|VB"
+"Varallo|VC",
+"Venaria Reale|TO"
 ],
 [
-"Vibo Valentia|VV",
-"Vieste|FG"
+"Verbania|VB",
+"Vibo Valentia|VV"
 ],
 [
-"Vignola|MO",
-"Viterbo|VT"
+"Vieste|FG",
+"Vignola|MO"
 ],
 [
-"Abbiategrasso|MI",
-"Acate|RG"
+"Viterbo|VT",
+"Abbiategrasso|MI"
 ],
 [
-"Acquanegra sul Chiese|MN",
-"Acquaviva delle Fonti|BA"
+"Acate|RG",
+"Acquanegra sul Chiese|MN"
 ],
 [
-"Agrigento|AG",
-"Alba Adriatica|TE"
+"Acquaviva delle Fonti|BA",
+"Agrigento|AG"
 ],
 [
-"Albaredo d'Adige|VR",
-"Albisola Superiore|SV"
+"Alba Adriatica|TE",
+"Albaredo d'Adige|VR"
 ],
 [
-"Alcara li Fusi|ME",
-"Amelia|TR"
+"Albisola Superiore|SV",
+"Alcara li Fusi|ME"
 ],
 [
-"Andalo|TN",
-"Ardea|RM"
+"Amelia|TR",
+"Andalo|TN"
 ],
 [
-"Ariano nel Polesine|RO",
-"Assisi|PG"
+"Ardea|RM",
+"Ariano nel Polesine|RO"
 ],
 [
-"Avigliana|TO",
-"Bagno di Romagna|FC"
+"Assisi|PG",
+"Avigliana|TO"
 ],
 [
-"Baiano|AV",
-"Bellinzago Novarese|NO"
+"Bagno di Romagna|FC",
+"Baiano|AV"
 ],
 [
-"Besnate|VA",
-"Bitonto|BA"
+"Bellinzago Novarese|NO",
+"Besnate|VA"
 ],
 [
-"Borgo San Dalmazzo|CN",
-"Borgo San Giacomo|BS"
+"Bitonto|BA",
+"Borgo San Dalmazzo|CN"
 ],
 [
-"Borgo San Lorenzo|FI",
-"Borgo Valsugana|TN"
+"Borgo San Giacomo|BS",
+"Borgo San Lorenzo|FI"
 ],
 [
-"Bovisio-Masciago|MB",
-"Brusciano|NA"
+"Borgo Valsugana|TN",
+"Bovisio-Masciago|MB"
 ],
 [
-"Bubbio|AT",
-"Buja|UD"
+"Brusciano|NA",
+"Bubbio|AT"
 ],
 [
-"Caivano|NA",
-"Calcinaia|PI"
+"Buja|UD",
+"Caivano|NA"
 ],
 [
-"Calderara di Reno|BO",
-"Campomorone|GE"
+"Calcinaia|PI",
+"Calderara di Reno|BO"
 ],
 [
-"Camponogara|VE",
-"Camporosso|IM"
+"Campomorone|GE",
+"Camponogara|VE"
 ],
 [
-"Cantù|CO",
-"Capri Leone|ME"
+"Camporosso|IM",
+"Cantù|CO"
 ],
 [
-"Carate Brianza|MB",
-"Carini|PA"
+"Capri Leone|ME",
+"Carate Brianza|MB"
 ],
 [
-"Carpegna|PU",
-"Carpi|MO"
+"Carini|PA",
+"Carpegna|PU"
 ],
 [
-"Casalecchio di Reno|BO",
-"Casarano|LE"
+"Carpi|MO",
+"Casalecchio di Reno|BO"
 ],
 [
-"Casirate d'Adda|BG",
-"Castelnuovo Berardenga|SI"
+"Casarano|LE",
+"Casirate d'Adda|BG"
 ],
 [
-"Cerchio|AQ",
-"Cesate|MI"
+"Castelnuovo Berardenga|SI",
+"Cerchio|AQ"
 ],
 [
-"Chiaromonte|PZ",
-"Ciampino|RM"
+"Cesate|MI",
+"Chiaromonte|PZ"
 ],
 [
-"Cingoli|MC",
-"Cittadella|PD"
+"Ciampino|RM",
+"Cingoli|MC"
 ],
 [
-"Civitanova Marche|MC",
-"Civitavecchia|RM"
+"Cittadella|PD",
+"Civitanova Marche|MC"
 ],
 [
-"Codigoro|FE",
-"Colleferro|RM"
+"Civitavecchia|RM",
+"Codigoro|FE"
 ],
 [
-"Cologna Veneta|VR",
-"Comacchio|FE"
+"Colleferro|RM",
+"Cologna Veneta|VR"
 ],
 [
-"Comiso|RG",
-"Concordia sulla Secchia|MO"
+"Comacchio|FE",
+"Comiso|RG"
 ],
 [
-"Cossato|BI",
-"Cuneo|CN"
+"Concordia sulla Secchia|MO",
+"Cossato|BI"
 ],
 [
-"Cureggio|NO",
-"Curtatone|MN"
+"Cuneo|CN",
+"Cureggio|NO"
 ],
 [
-"Desana|VC",
-"Desenzano del Garda|BS"
+"Curtatone|MN",
+"Desana|VC"
 ],
 [
-"Desio|MB",
-"Desulo|NU"
+"Desenzano del Garda|BS",
+"Desio|MB"
 ],
 [
-"Diano Castello|IM",
-"Dolo|VE"
+"Desulo|NU",
+"Diano Castello|IM"
 ],
 [
-"Este|PD",
-"Fabriano|AN"
+"Dolo|VE",
+"Este|PD"
 ],
 [
-"Feltre|BL",
-"Fermo|FM"
+"Fabriano|AN",
+"Feltre|BL"
 ],
 [
-"Fiesso d'Artico|VE",
-"Fondi|LT"
+"Fermo|FM",
+"Fiesso d'Artico|VE"
 ],
 [
-"Forlimpopoli|FC",
-"Formigine|MO"
+"Fondi|LT",
+"Forlimpopoli|FC"
 ],
 [
-"Fornovo di Taro|PR",
-"Forte dei Marmi|LU"
+"Formigine|MO",
+"Fornovo di Taro|PR"
 ],
 [
-"Francavilla Fontana|BR",
-"Frosinone|FR"
+"Forte dei Marmi|LU",
+"Francavilla Fontana|BR"
 ],
 [
 "Fucecchio|FI",
@@ -26609,83 +26619,79 @@
 ],
 [
 "Mirano|VE",
-"Modugno|BA"
+"Mogoro|OR"
 ],
 [
-"Mogoro|OR",
-"Monasterace|RC"
+"Monasterace|RC",
+"Moncalieri|TO"
 ],
 [
-"Moncalieri|TO",
-"Monfalcone|GO"
+"Monfalcone|GO",
+"Montebelluna|TV"
 ],
 [
-"Montebelluna|TV",
-"Montefalcone Appennino|FM"
+"Montefalcone Appennino|FM",
+"Montefalco|PG"
 ],
 [
-"Montefalco|PG",
-"Montelupo Fiorentino|FI"
+"Montelupo Fiorentino|FI",
+"Monterotondo|RM"
 ],
 [
-"Monterotondo|RM",
-"Montese|MO"
+"Montese|MO",
+"Morolo|FR"
 ],
 [
-"Morolo|FR",
-"Motta di Livenza|TV"
+"Motta di Livenza|TV",
+"Narni|TR"
 ],
 [
-"Narni|TR",
-"Nichelino|TO"
+"Nichelino|TO",
+"Noto|SR"
 ],
 [
-"Noto|SR",
-"Noventa di Piave|VE"
+"Noventa di Piave|VE",
+"Novoli|LE"
 ],
 [
-"Novoli|LE",
-"Oderzo|TV"
+"Oderzo|TV",
+"Oleggio|NO"
 ],
 [
-"Oleggio|NO",
-"Olgiate Olona|VA"
+"Olgiate Olona|VA",
+"Opera|MI"
 ],
 [
-"Opera|MI",
-"Oristano|OR"
+"Oristano|OR",
+"Orta Nova|FG"
 ],
 [
-"Orta Nova|FG",
-"Orzivecchi|BS"
+"Orzivecchi|BS",
+"Osimo|AN"
 ],
 [
-"Osimo|AN",
-"Ostuni|BR"
+"Ostuni|BR",
+"Pachino|SR"
 ],
 [
-"Pachino|SR",
-"Paglieta|CH"
+"Paglieta|CH",
+"Palazzolo Acreide|SR"
 ],
 [
-"Palazzolo Acreide|SR",
-"Palestrina|RM"
+"Palestrina|RM",
+"Parabita|LE"
 ],
 [
-"Parabita|LE",
-"Partinico|PA"
+"Partinico|PA",
+"Petriolo|MC"
 ],
 [
-"Petriolo|MC",
-"Pisogne|BS"
+"Pisogne|BS",
+"Pojana Maggiore|VI"
 ],
 [
-"Pojana Maggiore|VI",
-"Pomigliano d'Arco|NA"
-],
-[
-"Porto San Giorgio|FM",
-"Pozzallo|RG"
+"Pomigliano d'Arco|NA",
+"Porto San Giorgio|FM"
 ],
 [
 "Pradamano|UD",
@@ -26693,171 +26699,171 @@
 ],
 [
 "Quarto|NA",
-"Rivoli|TO"
+"Ragusa|RG"
 ],
 [
-"Rocca Canavese|TO",
-"Ronago|CO"
+"Rivoli|TO",
+"Rocca Canavese|TO"
 ],
 [
-"Roncofreddo|FC",
-"Rosta|TO"
+"Ronago|CO",
+"Roncofreddo|FC"
 ],
 [
-"Rovigo|RO",
-"Saint-Vincent|AO"
+"Rosta|TO",
+"Rovigo|RO"
 ],
 [
-"Salzano|VE",
-"San Donà di Piave|VE"
+"Saint-Vincent|AO",
+"Salzano|VE"
 ],
 [
-"San Giovanni Rotondo|FG",
-"San Giuseppe Vesuviano|NA"
+"San Donà di Piave|VE",
+"San Giovanni Rotondo|FG"
 ],
 [
-"San Marco in Lamis|FG",
-"San Marzano sul Sarno|SA"
+"San Giuseppe Vesuviano|NA",
+"San Marco in Lamis|FG"
 ],
 [
-"San Michele al Tagliamento|VE",
-"San Pancrazio Salentino|BR"
+"San Marzano sul Sarno|SA",
+"San Michele al Tagliamento|VE"
 ],
 [
-"Sant'Agata sul Santerno|RA",
-"Sarzana|SP"
+"San Pancrazio Salentino|BR",
+"Sant'Agata sul Santerno|RA"
 ],
 [
-"Scafati|SA",
-"Scandiano|RE"
+"Sarzana|SP",
+"Scafati|SA"
 ],
 [
-"Scanzano Jonico|MT",
-"Selargius|CA"
+"Scandiano|RE",
+"Scanzano Jonico|MT"
 ],
 [
-"Seregno|MB",
-"Sesto San Giovanni|MI"
+"Selargius|CA",
+"Seregno|MB"
 ],
 [
-"Sestri Levante|GE",
-"Seveso|MB"
+"Sesto San Giovanni|MI",
+"Sestri Levante|GE"
 ],
 [
-"Sora|FR",
-"Spadola|VV"
+"Seveso|MB",
+"Sora|FR"
 ],
 [
-"Stanghella|PD",
-"Stienta|RO"
+"Spadola|VV",
+"Stanghella|PD"
 ],
 [
-"Stroppiana|VC",
-"Sulmona|AQ"
+"Stienta|RO",
+"Stroppiana|VC"
 ],
 [
-"Teramo|TE",
-"Termini Imerese|PA"
+"Sulmona|AQ",
+"Teramo|TE"
 ],
 [
-"Terracina|LT",
-"Tombolo|PD"
+"Termini Imerese|PA",
+"Terracina|LT"
 ],
 [
-"Torretta|PA",
-"Trezzano sul Naviglio|MI"
+"Tombolo|PD",
+"Torretta|PA"
 ],
 [
-"Vado Ligure|SV",
-"Valenzano|BA"
+"Trezzano sul Naviglio|MI",
+"Vado Ligure|SV"
 ],
 [
-"Vallo della Lucania|SA",
-"Valvasone Arzene|PN"
+"Valenzano|BA",
+"Vallo della Lucania|SA"
 ],
 [
-"Varedo|MB",
-"Varese Ligure|SP"
+"Valvasone Arzene|PN",
+"Varedo|MB"
 ],
 [
-"Varzi|PV",
-"Veroli|FR"
+"Varese Ligure|SP",
+"Varzi|PV"
 ],
 [
-"Vezza d'Oglio|BS",
-"Vigarano Mainarda|FE"
+"Veroli|FR",
+"Vezza d'Oglio|BS"
 ],
 [
-"Villa di Tirano|SO",
-"Villaricca|NA"
+"Vigarano Mainarda|FE",
+"Villa di Tirano|SO"
 ],
 [
-"Villasanta|MB",
-"Visciano|NA"
+"Villaricca|NA",
+"Villasanta|MB"
 ],
 [
-"Vittoria|RG",
-"Volpago del Montello|TV"
+"Visciano|NA",
+"Vittoria|RG"
 ],
 [
-"Acqui Terme|AL",
-"Adelfia|BA"
+"Volpago del Montello|TV",
+"Acqui Terme|AL"
 ],
 [
-"Adrano|CT",
-"Adrara San Martino|BG"
+"Adelfia|BA",
+"Adrano|CT"
 ],
 [
-"Agerola|NA",
-"Agnone|IS"
+"Adrara San Martino|BG",
+"Agerola|NA"
 ],
 [
-"Aiello del Sabato|AV",
-"Alatri|FR"
+"Agnone|IS",
+"Aiello del Sabato|AV"
 ],
 [
-"Albairate|MI",
-"Albano Laziale|RM"
+"Alatri|FR",
+"Albairate|MI"
 ],
 [
-"Albano di Lucania|PZ",
-"Albissola Marina|SV"
+"Albano Laziale|RM",
+"Albano di Lucania|PZ"
 ],
 [
-"Alcamo|TP",
-"Alliste|LE"
+"Albissola Marina|SV",
+"Alcamo|TP"
 ],
 [
-"Allumiere|RM",
-"Altamura|BA"
+"Alliste|LE",
+"Allumiere|RM"
 ],
 [
-"Altofonte|PA",
-"Andrano|LE"
+"Altamura|BA",
+"Altofonte|PA"
 ],
 [
-"Andria|BT",
-"Angri|SA"
+"Andrano|LE",
+"Andria|BT"
 ],
 [
-"Apricena|FG",
-"Aradeo|LE"
+"Angri|SA",
+"Apricena|FG"
 ],
 [
-"Arcevia|AN",
-"Arce|FR"
+"Aradeo|LE",
+"Arcevia|AN"
 ],
 [
-"Ariccia|RM",
-"Arlena di Castro|VT"
+"Arce|FR",
+"Ariccia|RM"
 ],
 [
-"Artena|RM",
-"Arzignano|VI"
+"Arlena di Castro|VT",
+"Artena|RM"
 ],
 [
-"Asiago|VI",
-"Asola|MN"
+"Arzignano|VI",
+"Asiago|VI"
 ],
 [
 "Aurigo|IM",
@@ -27349,42 +27355,42 @@
 ],
 [
 "Magnago|MI",
-"Manerba del Garda|BS"
+"Malnate|VA"
 ],
 [
-"Manfredonia|FG",
-"Mansuè|TV"
+"Manerba del Garda|BS",
+"Manfredonia|FG"
 ],
 [
-"Marano Vicentino|VI",
-"Marano di Valpolicella|VR"
+"Mansuè|TV",
+"Marano Vicentino|VI"
 ],
 [
-"Marcellina|RM",
-"Marcianise|CE"
+"Marano di Valpolicella|VR",
+"Marcellina|RM"
 ],
 [
-"Marineo|PA",
-"Marnate|VA"
+"Marcianise|CE",
+"Marineo|PA"
 ],
 [
-"Martina Franca|TA",
-"Masate|MI"
+"Marnate|VA",
+"Martina Franca|TA"
 ],
 [
-"Mascali|CT",
-"Massino Visconti|NO"
+"Masate|MI",
+"Mascali|CT"
 ],
 [
-"Matelica|MC",
-"Mazara del Vallo|TP"
+"Massino Visconti|NO",
+"Matelica|MC"
 ],
 [
-"Meda|MB",
-"Melfi|PZ"
+"Mazara del Vallo|TP",
+"Meda|MB"
 ],
 [
-"Mentana|RM",
+"Melfi|PZ",
 "Meolo|VE"
 ],
 [
@@ -27408,24 +27414,28 @@
 "Missaglia|LC"
 ],
 [
-"Molare|AL",
-"Molochio|RC"
+"Modugno|BA",
+"Molare|AL"
 ],
 [
-"Mondovì|CN",
-"Monno|BS"
+"Molochio|RC",
+"Mondovì|CN"
 ],
 [
-"Monselice|PD",
-"Montaldo Scarampi|AT"
+"Monno|BS",
+"Monselice|PD"
 ],
 [
-"Montalto Pavese|PV",
-"Monte San Savino|AR"
+"Montaldo Scarampi|AT",
+"Montalto Pavese|PV"
 ],
 [
-"Montecatini-Terme|PT",
-"Montecchio Maggiore|VI"
+"Monte San Savino|AR",
+"Montecatini-Terme|PT"
+],
+[
+"Montecchio Maggiore|VI",
+"Montegranaro|FM"
 ],
 [
 "Monteiasi|TA",
@@ -27612,71 +27622,71 @@
 "Ragalna|CT"
 ],
 [
-"Ragusa|RG",
-"Raiano|AQ"
+"Raiano|AQ",
+"Rapallo|GE"
 ],
 [
-"Rapallo|GE",
-"Reggello|FI"
+"Reggello|FI",
+"Resana|TV"
 ],
 [
-"Resana|TV",
-"Rescaldina|MI"
+"Rescaldina|MI",
+"Re|VB"
 ],
 [
-"Re|VB",
-"Riccione|RN"
+"Riccione|RN",
+"Riese Pio X|TV"
 ],
 [
-"Riese Pio X|TV",
-"Riomaggiore|SP"
+"Riomaggiore|SP",
+"Ripi|FR"
 ],
 [
-"Ripi|FR",
-"Riva del Garda|TN"
+"Riva del Garda|TN",
+"Rivalta di Torino|TO"
 ],
 [
-"Rivalta di Torino|TO",
-"Rizziconi|RC"
+"Rizziconi|RC",
+"Robassomero|TO"
 ],
 [
-"Robassomero|TO",
-"Roccamorice|PE"
+"Roccamorice|PE",
+"Roccaraso|AQ"
 ],
 [
-"Roccaraso|AQ",
-"Roddi|CN"
+"Roddi|CN",
+"Rodi Garganico|FG"
 ],
 [
-"Rodi Garganico|FG",
-"Roghudi|RC"
+"Roghudi|RC",
+"Rogliano|CS"
 ],
 [
-"Rogliano|CS",
-"Romano d'Ezzelino|VI"
+"Romano d'Ezzelino|VI",
+"Ronchi dei Legionari|GO"
 ],
 [
-"Ronchi dei Legionari|GO",
-"Ronco Briantino|MB"
+"Ronco Briantino|MB",
+"Rosignano Marittimo|LI"
 ],
 [
-"Rosignano Marittimo|LI",
-"Rosolini|SR"
+"Rosolini|SR",
+"Rotondi|AV"
 ],
 [
-"Rotondi|AV",
-"Rovato|BS"
+"Rovato|BS",
+"Rovito|CS"
 ],
 [
-"Rovito|CS",
-"Rozzano|MI"
+"Rozzano|MI",
+"Rubiera|RE"
 ],
 [
-"Rubiera|RE",
-"Ruvo di Puglia|BA"
+"Ruvo di Puglia|BA",
+"Sagrado|GO"
 ],
 [
-"Sagrado|GO",
+"Salemi|TP",
 "Salsomaggiore Terme|PR"
 ],
 [
@@ -27930,757 +27940,20 @@
 [
 "Zavattarello|PV",
 "Zocca|MO"
-],
-[
-"Salemi|TP",
-"Montegranaro|FM"
 ]
 ],
-"attesa": "Malnate|VA",
-"punti": {
-"Taranto|TA": 2,
-"Salerno|SA": 3,
-"Lecco|LC": 3,
-"Roma|RM": 4,
-"Avellino|AV": 3,
-"Venezia|VE": 3,
-"Milano|MI": 2,
-"Pozzallo|RG": 3,
-"Asola|MN": 1,
-"Fiumicino|RM": 3,
-"Ragusa|RG": 3,
-"Giugliano in Campania|NA": 1,
-"Napoli|NA": 6,
-"Genova|GE": 1,
-"Bologna|BO": 3,
-"Foggia|FG": 3,
-"Frosinone|FR": 3,
-"Torino|TO": 2,
-"Catania|CT": 3,
-"Siena|SI": 1,
-"Messina|ME": 1,
-"Caserta|CE": 1,
-"Montegranaro|FM": 1,
-"Pescara|PE": 1
-},
-"giocatori": {
-"Asola|MN": [
+"attesa": null,
+"punti": {},
+"giocatori": {},
+"squadra": {},
+"giorni": {},
+"storia": [],
+"chiuso": false,
+"prima": [
 "cristoferbonelli"
-]
-},
-"squadra": {
-"cristoferbonelli": "Asola|MN"
-},
-"giorni": {
-"cristoferbonelli": [
-"2026-12-01"
-]
-},
-"storia": [
-{
-"t": "2026-11-30T08:50+00:00",
-"sorpasso": "Taranto|TA",
-"su": "San Rufo|SA",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-11-30T17:09+00:00",
-"sorpasso": "Salerno|SA",
-"su": "Trapani|TP",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-01T14:52+00:00",
-"sorpasso": "Lecco|LC",
-"su": "Latisana|UD",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-01T14:52+00:00",
-"sorpasso": "Roma|RM",
-"su": "Napoli|NA",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-01T17:27+00:00",
-"sorpasso": "Avellino|AV",
-"su": "Foggia|FG",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-01T20:06+00:00",
-"sorpasso": "Venezia|VE",
-"su": "Bari|BA",
-"punti": [
-2,
-0
-]
-},
-{
-"t": "2026-12-01T20:06+00:00",
-"sorpasso": "Milano|MI",
-"su": "Torino|TO",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-01T23:00+00:00",
-"sorpasso": "Pozzallo|RG",
-"su": "Porto San Giorgio|FM",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-01T23:00+00:00",
-"sorpasso": "Asola|MN",
-"su": "Asiago|VI",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-01T23:00+00:00",
-"sorpasso": "Fiumicino|RM",
-"su": "Fonni|NU",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-02T07:16+00:00",
-"sorpasso": "Ragusa|RG",
-"su": "Raiano|AQ",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-02T12:00+00:00",
-"sorpasso": "Giugliano in Campania|NA",
-"su": "Matera|MT",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-02T18:12+00:00",
-"sorpasso": "Genova|GE",
-"su": "Brescia|BS",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-02T18:12+00:00",
-"sorpasso": "Bologna|BO",
-"su": "Cosenza|CS",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-02T20:47+00:00",
-"sorpasso": "Roma|RM",
-"su": "Napoli|NA",
-"punti": [
-4,
-3
-]
-},
-{
-"t": "2026-12-04T11:09+00:00",
-"sorpasso": "Frosinone|FR",
-"su": "Francavilla Fontana|BR",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-04T22:01+00:00",
-"sorpasso": "Napoli|NA",
-"su": "Roma|RM",
-"punti": [
-6,
-4
-]
-},
-{
-"t": "2026-12-05T17:04+00:00",
-"sorpasso": "Torino|TO",
-"su": "Milano|MI",
-"punti": [
-2,
-1
-]
-},
-{
-"t": "2026-12-05T17:04+00:00",
-"sorpasso": "Catania|CT",
-"su": "Palermo|PA",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-05T17:04+00:00",
-"sorpasso": "Siena|SI",
-"su": "Spresiano|TV",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-06T09:12+00:00",
-"sorpasso": "Messina|ME",
-"su": "Bergamo|BG",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-06T11:45+00:00",
-"sorpasso": "Caserta|CE",
-"su": "Barletta|BT",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-06T17:18+00:00",
-"sorpasso": "Montegranaro|FM",
-"su": "Salemi|TP",
-"punti": [
-1,
-0
-]
-},
-{
-"t": "2026-12-06T17:18+00:00",
-"sorpasso": "Pescara|PE",
-"su": "Rieti|RI",
-"punti": [
-1,
-0
-]
-}
 ],
-"chiuso": true,
-"prima": [],
-"quartiere": {
-"Taranto|TA": {
-"u": [
-"jambawamba_14",
-"ary_cornale"
-],
-"c": [
-"18081385148726654",
-"18135334123794370"
-],
-"chiuse": 0,
-"log": []
-},
-"Bisceglie|BT": {
-"u": [
-"giu.se100",
-"cicc.iomodugno"
-],
-"c": [
-"18193619161406992",
-"18364021774220086"
-],
-"chiuse": 0,
-"log": []
-},
-"Sanarica|LE": {
-"u": [
-"adamstrambaci"
-],
-"c": [
-"18240636934321923"
-],
-"chiuse": 0,
-"log": []
-},
-"Salerno|SA": {
-"u": [
-"delmastromia",
-"a.k_desy"
-],
-"c": [
-"18170205775523099",
-"18039485948668058"
-],
-"chiuse": 0,
-"log": []
-},
-"Roma|RM": {
-"u": [
-"joeloliva014",
-"sofia.sardella_8",
-"lory05.08",
-"__.samuelee.__24",
-"vittoriaaaaaaa012",
-"pamelainsalaco",
-"sofia_13esp"
-],
-"c": [
-"18134066593862469",
-"18125613254320783",
-"18512600254101913",
-"18119977700615737",
-"18099247643161127",
-"18087271592392006",
-"18070149923796264"
-],
-"chiuse": 2,
-"log": [
-{
-"t": "2026-12-01T14:52+00:00",
-"prova": 1
-},
-{
-"t": "2026-12-02T20:47+00:00",
-"prova": 2
-}
-]
-},
-"Rieti|RI": {
-"u": [
-"ciubecca_privatissimissimo"
-],
-"c": [
-"17931971061184492"
-],
-"chiuse": 0,
-"log": []
-},
-"Lecco|LC": {
-"u": [
-"silvi_adreams"
-],
-"c": [
-"18061513469808791"
-],
-"chiuse": 0,
-"log": []
-},
-"Bari|BA": {
-"u": [
-"annalisayesiam"
-],
-"c": [
-"18113838668624383"
-],
-"chiuse": 0,
-"log": []
-},
-"Lanciano|CH": {
-"u": [
-"simo_life_16"
-],
-"c": [
-"18157491796499151"
-],
-"chiuse": 0,
-"log": []
-},
-"San Benedetto del Tronto|AP": {
-"u": [
-"ema_gira09"
-],
-"c": [
-"17879084478636132"
-],
-"chiuse": 0,
-"log": []
-},
-"San Martino Siccomario|PV": {
-"u": [
-"matteoo.boi"
-],
-"c": [
-"18090145907358899"
-],
-"chiuse": 0,
-"log": []
-},
-"Rogliano|CS": {
-"u": [
-"giovannipaoloooooo"
-],
-"c": [
-"17877477060649897"
-],
-"chiuse": 0,
-"log": []
-},
-"Mangone|CS": {
-"u": [
-"_.mari.stu._"
-],
-"c": [
-"17882509863651310"
-],
-"chiuse": 0,
-"log": []
-},
-"Varallo|VC": {
-"u": [
-"matteito87"
-],
-"c": [
-"18135984826840625"
-],
-"chiuse": 0,
-"log": []
-},
-"Torino|TO": {
-"u": [
-"ema.rotella",
-"fc27seba",
-"gioga712"
-],
-"c": [
-"18098162534173966",
-"18129836225482893",
-"17998317018062020"
-],
-"chiuse": 1,
-"log": [
-{
-"t": "2026-12-05T17:04+00:00",
-"prova": 1
-}
-]
-},
-"Avezzano|AQ": {
-"u": [
-"cri1_927"
-],
-"c": [
-"18345915868259519"
-],
-"chiuse": 0,
-"log": []
-},
-"Avellino|AV": {
-"u": [
-"0nepiece15"
-],
-"c": [
-"18121907860789763"
-],
-"chiuse": 0,
-"log": []
-},
-"Catania|CT": {
-"u": [
-"antua_gambino",
-"sve_015"
-],
-"c": [
-"18456645301125120",
-"17943084882402439"
-],
-"chiuse": 0,
-"log": []
-},
-"Venezia|VE": {
-"u": [
-"giadina_2110"
-],
-"c": [
-"18149175241607004"
-],
-"chiuse": 0,
-"log": []
-},
-"Milano|MI": {
-"u": [
-"annaluce_equestrian",
-"christian.stasi1"
-],
-"c": [
-"17991315342107981",
-"17998808970054541"
-],
-"chiuse": 0,
-"log": []
-},
-"Pozzallo|RG": {
-"u": [
-"jacopo89775"
-],
-"c": [
-"18388666663233552"
-],
-"chiuse": 0,
-"log": []
-},
-"Fiumicino|RM": {
-"u": [
-"ma_rts.__"
-],
-"c": [
-"17919275067512042"
-],
-"chiuse": 0,
-"log": []
-},
-"Pomezia|RM": {
-"u": [
-"pi_dou"
-],
-"c": [
-"18149635684577332"
-],
-"chiuse": 0,
-"log": []
-},
-"Ragusa|RG": {
-"u": [
-"ciarciaflavio"
-],
-"c": [
-"17944156053391419"
-],
-"chiuse": 0,
-"log": []
-},
-"Lecce|LE": {
-"u": [
-"xoxo.amaa"
-],
-"c": [
-"18437465428144804"
-],
-"chiuse": 0,
-"log": []
-},
-"Giugliano in Campania|NA": {
-"u": [
-"feliceperillo9"
-],
-"c": [
-"18121834168998045"
-],
-"chiuse": 0,
-"log": []
-},
-"Gavi|AL": {
-"u": [
-"aris_grosu"
-],
-"c": [
-"17929664691444082"
-],
-"chiuse": 0,
-"log": []
-},
-"Napoli|NA": {
-"u": [
-"giusepperusso831",
-"scala_samuele"
-],
-"c": [
-"18071199728526616",
-"18347870332279286"
-],
-"chiuse": 0,
-"log": []
-},
-"Genova|GE": {
-"u": [
-"_.melania._012"
-],
-"c": [
-"18186358264383718"
-],
-"chiuse": 0,
-"log": []
-},
-"Bologna|BO": {
-"u": [
-"its_dieghino"
-],
-"c": [
-"18051988601826243"
-],
-"chiuse": 0,
-"log": []
-},
-"Siena|SI": {
-"u": [
-"noemipollinii",
-"bassoali_ce"
-],
-"c": [
-"18123222913951407",
-"17914939137573276"
-],
-"chiuse": 0,
-"log": []
-},
-"Vigevano|PV": {
-"u": [
-"its_francescaa._"
-],
-"c": [
-"18111043544639785"
-],
-"chiuse": 0,
-"log": []
-},
-"Sciacca|AG": {
-"u": [
-"basile_christian014"
-],
-"c": [
-"18224505496351909"
-],
-"chiuse": 0,
-"log": []
-},
-"Trieste|TS": {
-"u": [
-"_elia.nmi_"
-],
-"c": [
-"17879126364624752"
-],
-"chiuse": 0,
-"log": []
-},
-"Foggia|FG": {
-"u": [
-"katia_carlo_"
-],
-"c": [
-"18140636719657952"
-],
-"chiuse": 0,
-"log": []
-},
-"Valvasone Arzene|PN": {
-"u": [
-"annac_g012"
-],
-"c": [
-"18123993580976665"
-],
-"chiuse": 0,
-"log": []
-},
-"Frosinone|FR": {
-"u": [
-"_4lulu3_"
-],
-"c": [
-"18115911976887850"
-],
-"chiuse": 0,
-"log": []
-},
-"Messina|ME": {
-"u": [
-"_nthuiz_"
-],
-"c": [
-"17956393578338461"
-],
-"chiuse": 0,
-"log": []
-},
-"Caserta|CE": {
-"u": [
-"angysbrilli"
-],
-"c": [
-"18103090589212169"
-],
-"chiuse": 0,
-"log": []
-},
-"Montegranaro|FM": {
-"u": [
-"adam_taai"
-],
-"c": [
-"18135721751500075"
-],
-"chiuse": 0,
-"log": []
-},
-"Pescara|PE": {
-"u": [
-"hmb_nicole_32k"
-],
-"c": [
-"18002337728831032"
-],
-"chiuse": 0,
-"log": []
-}
-},
-"luci": [
-"jambawamba_14|animale|giotto",
-"delmastromia|animale|lady",
-"delmastromia|animale|milu",
-"ary_cornale|animale|kiki",
-"silvi_adreams|animale|tino",
-"0nepiece15|animale|luna",
-"giadina_2110|animale|spriz",
-"annaluce_equestrian|animale|irma",
-"jacopo89775|animale|ares",
-"ma_rts.__|animale|saetta",
-"ciarciaflavio|animale|lulu",
-"feliceperillo9|animale|tiffany",
-"giusepperusso831|animale|camilla",
-"_.melania._012|animale|dakota",
-"its_dieghino|animale|susanna",
-"a.k_desy|animale|rocky",
-"katia_carlo_|animale|carlo",
-"_4lulu3_|animale|lucky",
-"scala_samuele|animale|pulce",
-"gioga712|animale|luna",
-"sve_015|animale|peter",
-"bassoali_ce|animale|teo",
-"christian.stasi1|animale|ciro",
-"_nthuiz_|animale|thiago",
-"angysbrilli|animale|vale",
-"adam_taai|animale|flo",
-"hmb_nicole_32k|animale|zeus"
-]
+"quartiere": {},
+"luci": []
 },
 "gara_follower": [
 {
