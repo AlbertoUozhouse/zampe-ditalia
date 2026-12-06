@@ -556,6 +556,7 @@
 "394340707d75d8eb",
 "39825dfcaac5c225",
 "399dd83ace2f1077",
+"39afae50cab92177",
 "39b302f5d3d35bb3",
 "39c35830a26bc6fe",
 "39cde4d79436f82d",
@@ -1137,6 +1138,7 @@
 "77d0cbc47495d17e",
 "783909c5be82aa6f",
 "785d04fcaaa96045",
+"786d3b43ff7c1ce8",
 "786f6663f648f254",
 "7889f28ce8d5a975",
 "788dbcc552d95b94",
@@ -1188,6 +1190,7 @@
 "7e2667cdf31502dc",
 "7e4982d3e8010e0c",
 "7e70c857edeccada",
+"7e7127b6b59d6aca",
 "7e7589c1c667e108",
 "7e88114f943d29f5",
 "7e8fd891de6c7339",
@@ -1699,6 +1702,7 @@
 "b20b642e2175f7ff",
 "b229ce61eb8dc33e",
 "b260635f63b45738",
+"b290432c3347d4a4",
 "b295e8bd53c03212",
 "b2971aef59d38d4b",
 "b29b845a262869e1",
@@ -2441,11 +2445,26 @@
 "ffd691c69733657e",
 "ffda5e1b67b21e46"
 ],
-"in_attesa": [],
+"in_attesa": [
+{
+"igsid": "1323231586627374",
+"url": [
+"https://zampeditalia.it/cartoline/565058b9aa6d316f.png"
+],
+"t": 1796597240.1242347
+},
+{
+"storia": "cartoline/16fab91855c03011.png",
+"url": [
+"https://zampeditalia.it/cartoline/16fab91855c03011.png"
+],
+"t": 1796597227.0363722
+}
+],
 "storie_v1": true,
 "grazie_v1": true,
 "storie_nostre": {
-"2026-11-27": 1
+"2026-12-06": 1
 },
 "prenota_attesa": {},
 "foto_attesa": {}
