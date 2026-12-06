@@ -1504,5 +1504,47 @@
   "esito": "-1 follower in totale, -0.8 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (6) hanno una mediana di 3.3.",
   "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
   "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+ },
+ {
+  "id": "18137288650664772",
+  "file": "2026-11-28-2112-fondatore",
+  "formato": "fondatore",
+  "uscita": "2026-11-28T20:19:56+00:00",
+  "follower": 0,
+  "reach_7g": 500,
+  "follower_ogni_1000": 0.0,
+  "mediana_simili": 0.0,
+  "simili": 1,
+  "scelte": {
+   "formato": "fondatore",
+   "apertura": "mappa",
+   "voce": true,
+   "gancio": "Verona o Palermo?",
+   "chiusura": "Allora: Verona o Palermo? Scrivi città e nome del tuo animale!"
+  },
+  "esito": "0 follower in totale, 0.0 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (1) hanno una mediana di 0.0.",
+  "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
+  "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+ },
+ {
+  "id": "17896724745618064",
+  "file": "2026-11-29-1312-partita",
+  "formato": "partita",
+  "uscita": "2026-11-29T12:21:01+00:00",
+  "follower": 5,
+  "reach_7g": 1612,
+  "follower_ogni_1000": 3.1,
+  "mediana_simili": 2.6,
+  "simili": 7,
+  "scelte": {
+   "formato": "partita",
+   "apertura": "mappa",
+   "voce": true,
+   "gancio": "Ieri allo Stadio Olimpico: Roma due, Inter cinque! Tre punti all'Inter!",
+   "chiusura": "Ogni commento è un gol: scrivi forza Roma o forza Juventus, con città e nome del tuo cane. Si gioca fino a domani alle dodici e trenta."
+  },
+  "esito": "5 follower in totale, 3.1 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (7) hanno una mediana di 2.6.",
+  "riprovare": "Riprovare: apertura «mappa», gancio «Ieri allo Stadio Olimpico: Roma due, Inter cinque! Tre punti all'Inter!», chiusura «Ogni commento è un gol: scrivi forza Roma o forza Juventus, con città e nome del tuo cane. Si gioca fino a domani alle dodici e trenta.» (formato partita).",
+  "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
  }
 ]

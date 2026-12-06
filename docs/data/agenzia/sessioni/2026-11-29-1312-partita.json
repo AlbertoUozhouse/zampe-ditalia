@@ -2301,6 +2301,34 @@
    "a": "pubblicazione-1",
    "tipo": "nota",
    "testo": "Direttore video non collegato (gpt-5: errore 401): esce la versione corretta dalla squadra."
+  },
+  {
+   "t": "2026-12-06T16:41:26+00:00",
+   "da": "crescita-10",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Verbale dei 7 giorni: 5 follower in totale, 3.1 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (7) hanno una mediana di 2.6. Riprovare: apertura «mappa», gancio «Ieri allo Stadio Olimpico: Roma due, Inter cinque! Tre punti all'Inter!», chiusura «Ogni commento è un gol: scrivi forza Roma o forza Juventus, con città e nome del tuo cane. Si gioca fino a domani alle dodici e trenta.» (formato partita).",
+   "dati": {
+    "id": "17896724745618064",
+    "file": "2026-11-29-1312-partita",
+    "formato": "partita",
+    "uscita": "2026-11-29T12:21:01+00:00",
+    "follower": 5,
+    "reach_7g": 1612,
+    "follower_ogni_1000": 3.1,
+    "mediana_simili": 2.6,
+    "simili": 7,
+    "scelte": {
+     "formato": "partita",
+     "apertura": "mappa",
+     "voce": true,
+     "gancio": "Ieri allo Stadio Olimpico: Roma due, Inter cinque! Tre punti all'Inter!",
+     "chiusura": "Ogni commento è un gol: scrivi forza Roma o forza Juventus, con città e nome del tuo cane. Si gioca fino a domani alle dodici e trenta."
+    },
+    "esito": "5 follower in totale, 3.1 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (7) hanno una mediana di 2.6.",
+    "riprovare": "Riprovare: apertura «mappa», gancio «Ieri allo Stadio Olimpico: Roma due, Inter cinque! Tre punti all'Inter!», chiusura «Ogni commento è un gol: scrivi forza Roma o forza Juventus, con città e nome del tuo cane. Si gioca fino a domani alle dodici e trenta.» (formato partita).",
+    "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+   }
   }
  ],
  "versioni": [
