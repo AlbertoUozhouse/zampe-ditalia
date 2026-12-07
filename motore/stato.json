@@ -9851,6 +9851,7 @@
 "18132247441881995",
 "18132255913770441",
 "18132266806684497",
+"18132276070860497",
 "18132276307915395",
 "18132278272700832",
 "18132278674684943",
@@ -10089,6 +10090,7 @@
 "18134094571673695",
 "18134102972495174",
 "18134113009768066",
+"18134118697835589",
 "18134127721779086",
 "18134130184783651",
 "18134133728505913",
@@ -13789,7 +13791,7 @@
 "18798213136033257"
 ],
 "risposte": [
-1796665902.3813925
+1796675145.906242
 ],
 "bonus": {
 "thor_golden_life": "2026-10-26",
@@ -16245,7 +16247,8 @@
 "bear.67993835": "2026-12-06",
 "gangemi_alessandro": "2026-12-07",
 "costanzo_saradi": "2026-12-07",
-"maxi137512": "2026-12-07"
+"maxi137512": "2026-12-07",
+"raffaele_fattorusso12": "2026-12-07"
 },
 "media_letti": {},
 "pezzi": {
@@ -18860,7 +18863,7 @@
 "adam_taai": 20,
 "bear.67993835": 10,
 "angysbrilli": 10,
-"disint3grato": 10
+"disint3grato": 20
 },
 "inviti_giorno": {},
 "seguono": {
@@ -19917,7 +19920,8 @@
 "57fe593307c92fe2",
 "4a54c33cbc1fecc5",
 "80e99ecd58f5db99",
-"46342583f7627bab"
+"46342583f7627bab",
+"d96a3a4f1d1acd6c"
 ],
 "solleciti": {
 "chri.marini": "2026-10-27",
@@ -23793,11 +23797,11 @@
 "fdc25a77bf50ae54",
 "ded11efc331b5457",
 "8e4c8dd7158b0adf",
-"dcc9beaf607b7e71"
+"dcc9beaf607b7e71",
+"a918fe85ae52c39e"
 ],
 "privati_ora": [
-1796644889.4469688,
-1796644893.8253224
+1796675145.9062676
 ],
 "derby_premiati": [
 "2026-10-28NARM",
@@ -27990,7 +27994,8 @@
 "punti": {
 "Pinerolo|TO": 1,
 "Piacenza|PC": 1,
-"Imperia|IM": 2
+"Imperia|IM": 2,
+"Pompei|NA": 1
 },
 "giocatori": {},
 "squadra": {},
@@ -28022,6 +28027,15 @@
 2,
 0
 ]
+},
+{
+"t": "2026-12-07T20:25+00:00",
+"sorpasso": "Pompei|NA",
+"su": "Pordenone|PN",
+"punti": [
+1,
+0
+]
 }
 ],
 "chiuso": false,
@@ -28048,11 +28062,22 @@
 ],
 "chiuse": 0,
 "log": []
+},
+"Pompei|NA": {
+"u": [
+"raffaele_fattorusso12"
+],
+"c": [
+"18134118697835589"
+],
+"chiuse": 0,
+"log": []
 }
 },
 "luci": [
 "gangemi_alessandro|animale|rio",
-"maxi137512|animale|tato"
+"maxi137512|animale|tato",
+"raffaele_fattorusso12|animale|raf"
 ]
 },
 "gara_follower": [
