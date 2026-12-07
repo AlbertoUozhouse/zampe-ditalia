@@ -489,6 +489,7 @@
 "3297480cbf3b9346",
 "32e75665e12f90c8",
 "32f2025724580d81",
+"32f37c42d9f44678",
 "32fa606ae5c22ab8",
 "335b9a29a0d6476f",
 "337ab8c4d9506bcf",
@@ -1056,6 +1057,7 @@
 "6df2cf82aa1f5913",
 "6e137be6e6bc149b",
 "6e28520399df096a",
+"6e64d86ca726b409",
 "6eada56a19d0d41c",
 "6eff5d05b98e0662",
 "6f086566e8018e1d",
@@ -1109,6 +1111,7 @@
 "7480b83ca68040c2",
 "7496a60061220c7e",
 "74a24d51cd816059",
+"74a860ef217d2287",
 "74afd0a64705db94",
 "74cfe122f5a792c6",
 "74f9a0d07dee1a6f",
@@ -1173,6 +1176,7 @@
 "7bf803f5eed4efc2",
 "7bfa48845ffc8da1",
 "7c08be71ef7c487c",
+"7c105de641333921",
 "7c109597f6c1b35d",
 "7c160147dd1ab8f1",
 "7c2b8574a6027536",
@@ -1323,6 +1327,7 @@
 "8abbdd0a3aababfe",
 "8aca35d36dccb261",
 "8ae08648a2e34c51",
+"8b20d4aabac73ce6",
 "8b2262b3d4764c7b",
 "8b33532fdb8532ab",
 "8b4280304412de95",
@@ -1644,6 +1649,7 @@
 "ac0924db16da439a",
 "ac129130ed3eca39",
 "ac434cb897872925",
+"ac87950c2a69f537",
 "ac8fc8eccb32b0d2",
 "ac941f903b8b0f5a",
 "acab6dfad4ceb3d1",
@@ -2449,7 +2455,23 @@
 "ffd691c69733657e",
 "ffda5e1b67b21e46"
 ],
-"in_attesa": [],
+"in_attesa": [
+{
+"igsid": "2193962181326405",
+"url": [
+"https://zampeditalia.it/cartoline/79186b72bcbf5937.png",
+"https://zampeditalia.it/cartoline/eee41a361a64da77.png"
+],
+"t": 1796655809.557175
+},
+{
+"igsid": "2382073065940807",
+"url": [
+"https://zampeditalia.it/cartoline/61621fce83a5f2ac.png"
+],
+"t": 1796655809.557177
+}
+],
 "storie_v1": true,
 "grazie_v1": true,
 "storie_nostre": {
