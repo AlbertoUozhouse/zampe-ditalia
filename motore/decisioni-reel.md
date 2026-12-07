@@ -629,3 +629,8 @@ Dati: follower 2.179 il 1/12 e 2.179 il 5/12 (fermi da 5 giorni; +30/48 al giorn
 
 - 2026-11-28-2112-fondatore: 0 follower in totale, 0.0 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (1) hanno una mediana di 0.0. Non riprovare così com'è: è sotto la mediana dei reel simili.
 - 2026-11-29-1312-partita: 5 follower in totale, 3.1 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (7) hanno una mediana di 2.6. Riprovare: apertura «mappa», gancio «Ieri allo Stadio Olimpico: Roma due, Inter cinque! Tre punti all'Inter!», chiusura «Ogni commento è un gol: scrivi forza Roma o forza Juventus, con città e nome del tuo cane. Si gioca fino a domani alle dodici e trenta.» (formato partita).
+
+
+## 2026-12-07 — verbale dei 7 giorni (automatico, motore/verbale.py)
+
+- 2026-11-30-1310-coppa_verdetto: 3 follower in totale, 3.6 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (2) hanno una mediana di 4.3. Non riprovare così com'è: è sotto la mediana dei reel simili.

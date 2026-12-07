@@ -1,0 +1,143 @@
+{
+ "id": "crescita-2026-12-07",
+ "formato": "crescita del giorno",
+ "modalita": "operativa",
+ "inizio": "2026-12-07T21:02:24+00:00",
+ "stato": "fatto",
+ "scambi": [
+  {
+   "t": "2026-12-07T21:02:24+00:00",
+   "da": "crescita-10",
+   "a": "crescita-1",
+   "tipo": "nota",
+   "testo": "Si parte dai numeri veri degli ultimi 12 reel organici e dai verbali dei 7 giorni."
+  },
+  {
+   "t": "2026-12-07T21:02:29+00:00",
+   "da": "crescita-2",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Le partite con gancio sul punteggio e chiusura «scrivi forza X con città e nome del tuo cane» hanno dato 5 follower su 1.900 account raggiunti (2,6 ogni 1.000) il 25/11 e 5 su 1.612 (3,1 ogni 1.000) il 29/11, con commenti alti (170 e 68). Il verbale del 22/11 con lo stesso impianto dà 6,4 ogni 1.000 con 13 follower, ma è un caso isolato. Il 27/11 la chiusura «CITTÀ E NOME DEL TUO CANE» (testo in m",
+   "dati": {
+    "osservazione": "Le partite con gancio sul punteggio e chiusura «scrivi forza X con città e nome del tuo cane» hanno dato 5 follower su 1.900 account raggiunti (2,6 ogni 1.000) il 25/11 e 5 su 1.612 (3,1 ogni 1.000) il 29/11, con commenti alti (170 e 68). Il verbale del 22/11 con lo stesso impianto dà 6,4 ogni 1.000 con 13 follower, ma è un caso isolato. Il 27/11 la chiusura «CITTÀ E NOME DEL TUO CANE» (testo in maiuscolo, senza invito a commentare con una squadra) ha perso 1 follower (-0,8 ogni 1.000) e il 28/11 il fondatore «Verona o Palermo?» ha dato 0 follower su 500 raggiunti. Le serie stanno tutte intorno a 3,0 ogni 1.000, in linea con la mediana. Il calendario dell'avvento è sotto i 400 di reach dal 4/12 in poi e ha prodotto -8,4 ogni 1.000 il 3/12: il formato sta perdendo pubblico. Il formato coppa_verdetto ha 7,3 ogni 1.000 su 551 raggiunti (un solo simile, quindi dato fragile).",
+    "proposta": "Domani riproporre un reel partita con gancio sul punteggio e chiusura a invito con squadra e città (la versione del 29/11, che ha reso meglio tra quelle partita a numero sufficiente di reach). Evitare la chiusura in maiuscolo senza invito chiaro e non ripetere il fondatore a domanda secca, che ha raccolto 0 follower. Tenere d'occhio il calendario dell'avvento: sotto i 400 di reach a 7 giorni non vale la pena ripeterlo così com'è.",
+    "gancio": "Finale allo Stadio Olimpico: Roma due, Napoli cinque! Tre punti al Napoli!"
+   }
+  },
+  {
+   "t": "2026-12-07T21:02:29+00:00",
+   "da": "crescita-3",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Su 7 reel recenti i follower per 1.000 account raggiunti a 7 giorni variano molto: il reel «partita» del 22/11 (13 follower, 6.4 ogni 1.000 su 2.038 account) e il «coppa_verdetto» del 23/11 (4 follower, 7.3 ogni 1.000, ma su un solo simile) sono i migliori. I reel «serie» restano intorno a 3.0-3.3, in linea con la mediana (3.0-3.1). Il reel «partita» del 27/11 è in negativo (-1 follower, -0.8 ogni",
+   "dati": {
+    "osservazione": "Su 7 reel recenti i follower per 1.000 account raggiunti a 7 giorni variano molto: il reel «partita» del 22/11 (13 follower, 6.4 ogni 1.000 su 2.038 account) e il «coppa_verdetto» del 23/11 (4 follower, 7.3 ogni 1.000, ma su un solo simile) sono i migliori. I reel «serie» restano intorno a 3.0-3.3, in linea con la mediana (3.0-3.1). Il reel «partita» del 27/11 è in negativo (-1 follower, -0.8 ogni 1.000 su 1.284 account), e il ciclo «avvento» registra valori anche negativi (-8.4 il 3/12). Il formato «partita» con gancio di risultato e chiusura che chiede città e nome del cane ha il rendimento più stabile sugli account raggiunti (1.900 e 1.612 a 7 giorni con 5 follower ciascuno). Il dato è basso in valore assoluto: pochi follower per reel, quindi le differenze possono dipendere dal caso.",
+    "proposta": "Domani riprova il formato «partita» con apertura su mappa e chiusura che chiede una sola azione semplice (città o nome), evitando il testo in maiuscolo del 27/11 che non ha funzionato. Mantieni il gancio che ha dato il risultato migliore (partita con sorpresa sul punteggio) e non ripetere lo schema «avvento» finché non si ferma il calo. Confronta a 7 giorni con la mediana di 3.3 dei reel partita simili.",
+    "gancio": "Finale allo Stadio Olimpico: Roma ventisei, Napoli 34! Tre punti al Napoli!"
+   }
+  },
+  {
+   "t": "2026-12-07T21:02:30+00:00",
+   "da": "crescita-4",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il formato «partita» con apertura «mappa» e chiusura che chiede commenti ha il rendimento migliore: il reel del 2026-11-29 (Roma-Inter) ha 3.1 follower ogni 1.000 account raggiunti a 7 giorni, sopra la mediana dei simili (2.6, 7 reel); anche il reel del 2026-11-22 (Roma-Napoli) ha 6.4 contro una mediana di 3.1 (4 reel), e il reel del 2026-11-30 (coppa_verdetto) 3.6 contro 4.3 (2 reel). Le serie (m",
+   "dati": {
+    "osservazione": "Il formato «partita» con apertura «mappa» e chiusura che chiede commenti ha il rendimento migliore: il reel del 2026-11-29 (Roma-Inter) ha 3.1 follower ogni 1.000 account raggiunti a 7 giorni, sopra la mediana dei simili (2.6, 7 reel); anche il reel del 2026-11-22 (Roma-Napoli) ha 6.4 contro una mediana di 3.1 (4 reel), e il reel del 2026-11-30 (coppa_verdetto) 3.6 contro 4.3 (2 reel). Le serie (mediana 3.0-3.1) e il formato fondatore (0.0 su 1 reel) non vanno oltre la mediana. Il calendario «avvento» è debole: nei dati dal 2026-12-01 al 2026-12-05 i follower ogni 1.000 vanno da -8.4 a +4.6, con 2.1 medio dove c'è stato un guadagno, e i commenti non portano follower in modo stabile. Il reel del 2026-11-27 (chiusura «CITTÀ E NOME DEL TUO CANE», senza il testo completo) ha -0.8 con reach 1.284: la chiusura generica non funziona come quella completa.",
+    "proposta": "Domani riproporre il formato «partita» con apertura «mappa», gancio e chiusura come nel reel del 2026-11-29 (Roma-Inter, 3.1 ogni 1.000 a 7 giorni), cambiando solo il risultato con una partita reale e tenendo la chiusura che chiede città e nome del cane. Evitare la chiusura generica «CITTÀ E NOME DEL TUO CANE»: il testo deve essere completo. Sospendere per ora il calendario «avvento» e le serie senza una variante nuova, perché sono sotto la mediana. Dato insufficiente: il campione è di pochi reel per formato (1-7), quindi conviene confermare su almeno un paio di uscite prima di concludere.",
+    "gancio": "Finale a San Siro: Inter ventuno, Juventus sedici! Tre punti all'Inter!"
+   }
+  },
+  {
+   "t": "2026-12-07T21:02:30+00:00",
+   "da": "crescita-5",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il formato partita, con gancio su punteggio e chiusura che chiede commenti con città e nome del cane, è quello con più reach (1.300–1.900 a 7 giorni) e il maggior numero di commenti (fino a 170), ma la conversione in follower è irregolare: +5 il 25/11 (2,6 ogni 1.000), -1 il 27/11 (-0,8 ogni 1.000) con chiusura «CITTÀ E NOME DEL TUO CANE» senza frase completa, +5 il 29/11 (3,1 ogni 1.000). La seri",
+   "dati": {
+    "osservazione": "Il formato partita, con gancio su punteggio e chiusura che chiede commenti con città e nome del cane, è quello con più reach (1.300–1.900 a 7 giorni) e il maggior numero di commenti (fino a 170), ma la conversione in follower è irregolare: +5 il 25/11 (2,6 ogni 1.000), -1 il 27/11 (-0,8 ogni 1.000) con chiusura «CITTÀ E NOME DEL TUO CANE» senza frase completa, +5 il 29/11 (3,1 ogni 1.000). La serie (2 verbali, 3,0 e 3,3 ogni 1.000) e l'avvento (-8,4 ogni 1.000 il 3/12) non superano la mediana dei simili; il fondatore del 28/11 è a 0 follower su 500 raggiunti. Il formato coppa_verdetto del 23/11 ha 7,3 ogni 1.000, ma su un solo reel simile e 551 raggiunti, quindi il dato è fragile.",
+    "proposta": "Tenere il formato partita, con gancio su punteggio e chiusura completa che chiede commenti con città e nome del cane (come nel 29/11, +5), evitando chiusure incomplete. Ridurre la serie e l'avvento finché non migliorano la conversione in follower. Un test da provare: stesso gancio di partita ma senza il dettaglio sul cane nella chiusura, per capire se è la richiesta di commento o il tema a portare i follower.",
+    "gancio": "Finale allo Stadio Olimpico: Roma due, Inter cinque! Tre punti all'Inter!"
+   }
+  },
+  {
+   "t": "2026-12-07T21:02:31+00:00",
+   "da": "crescita-6",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il formato «partita» con apertura «mappa» domina i reel con più reach (1.300–1.900 account) e più commenti, ma il tasso di follower è basso e irregolare: i reel partita hanno 2,6 follower ogni 1.000 account (25/11, 5 follower), -0,8 (27/11, -1 follower), 3,1 (29/11, 5 follower), 1,5 (06/12, 2 follower). Il verbale del 22/11 è il migliore del periodo: 6,4 ogni 1.000 a 7 giorni (13 follower, mediana",
+   "dati": {
+    "osservazione": "Il formato «partita» con apertura «mappa» domina i reel con più reach (1.300–1.900 account) e più commenti, ma il tasso di follower è basso e irregolare: i reel partita hanno 2,6 follower ogni 1.000 account (25/11, 5 follower), -0,8 (27/11, -1 follower), 3,1 (29/11, 5 follower), 1,5 (06/12, 2 follower). Il verbale del 22/11 è il migliore del periodo: 6,4 ogni 1.000 a 7 giorni (13 follower, mediana dei simili 3,1). I reel «avvento» hanno reach più bassa (218–474) e tassi tra -8,4 e 4,6, con l'ultimo reach in calo; i «fondatore» restano a 0 o negativi. Il dato più solido: i commenti con «città e nome» non producono follower in modo costante, ma il picco di 6,4 è arrivato con un gancio su un risultato sportivo e una chiusura che chiedeva di scegliere una squadra.",
+    "proposta": "Domani provare un reel «partita» con apertura «mappa» e gancio sul risultato del giorno, mantenendo la chiusura che chiede di scegliere una squadra (come nel verbale del 22/11, 6,4 ogni 1.000), senza la richiesta di città e nome del cane. Evitare i formati «fondatore» e «avvento» finché non mostrano un tasso positivo costante.",
+    "gancio": "Finale a Torino: Milan due, Juventus uno! Tre punti al Milan."
+   }
+  },
+  {
+   "t": "2026-12-07T21:02:32+00:00",
+   "da": "crescita-7",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Su 7 verbali 'partita' e 'coppa_verdetto' il rendimento è variabile: il reel 2026-11-22 (partita) ha 6.4 follower ogni 1.000 account contro una mediana di 3.1 per i simili, e il 2026-11-23 (coppa_verdetto) ha 7.3 contro una mediana di 1.3 (ma su un solo confronto). Il reel 2026-11-25 (partita) ha 2.6 contro 4.1, il 2026-11-27 ha -0.8 contro 3.3, il 2026-11-30 ha 3.6 contro 4.3. Le serie sono stabi",
+   "dati": {
+    "osservazione": "Su 7 verbali 'partita' e 'coppa_verdetto' il rendimento è variabile: il reel 2026-11-22 (partita) ha 6.4 follower ogni 1.000 account contro una mediana di 3.1 per i simili, e il 2026-11-23 (coppa_verdetto) ha 7.3 contro una mediana di 1.3 (ma su un solo confronto). Il reel 2026-11-25 (partita) ha 2.6 contro 4.1, il 2026-11-27 ha -0.8 contro 3.3, il 2026-11-30 ha 3.6 contro 4.3. Le serie sono stabili intorno a 3.0 (mediana 3.0-3.1), e i reel 'avvento' recenti oscillano tra -8.4 e 4.6 con reach in calo, da 474 a 218 nell'ultima settimana. Il gancio che sembra funzionare meglio è quello con il verdetto di partita e chiusura che chiede città e nome del cane, ma con campioni piccoli (4-7 reel).",
+    "proposta": "Riprovare il formato partita con apertura mappa e gancio sul verdetto con un risultato netto, chiusura con invito a commentare con città e nome; evitare i reel 'avvento' con gancio ripetitivo e chiusura che chiede solo di commentare per esserci, perché i dati recenti sono negativi e in calo di reach. Tenere le serie solo se cambia la chiusura, dato che i follower restano attorno alla mediana.",
+    "gancio": "Finale allo Stadio Olimpico: Roma ventisei, Napoli 34! Tre punti al Napoli!"
+   }
+  },
+  {
+   "t": "2026-12-07T21:02:33+00:00",
+   "da": "crescita-8",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il formato «partita» è il più solido e le sue chiusure con «forza [squadra]» generano commenti: il reel del 2026-11-29 (reach 1.612, 3.1 follower ogni 1.000) supera la mediana dei simili (2.6), e quello del 2026-11-22 (13 follower, 6.4 ogni 1.000) è il migliore del periodo. Il 2026-11-27 invece ha perso un follower (-0.8 ogni 1.000) con una chiusura generica («CITTÀ E NOME DEL TUO CANE») e nessun ",
+   "dati": {
+    "osservazione": "Il formato «partita» è il più solido e le sue chiusure con «forza [squadra]» generano commenti: il reel del 2026-11-29 (reach 1.612, 3.1 follower ogni 1.000) supera la mediana dei simili (2.6), e quello del 2026-11-22 (13 follower, 6.4 ogni 1.000) è il migliore del periodo. Il 2026-11-27 invece ha perso un follower (-0.8 ogni 1.000) con una chiusura generica («CITTÀ E NOME DEL TUO CANE») e nessun invito a una squadra. Il formato «avvento» è debole: su 6 reel le medie vanno da -8.4 a +4.6 e i commenti calano nel tempo (da 92 a 3). La «serie» oscilla attorno alla mediana (circa 3.0).",
+    "proposta": "Domani rifare un «partita» con la chiusura che ha funzionato («Ogni commento è un gol: scrivi forza [squadra], con città e nome del tuo cane»), mantenendo la mappa come apertura e il gancio con il punteggio finale e i tre punti. Evitare chiusure senza invito a schierarsi e non ripetere il formato «avvento» finché i suoi numeri non migliorano.",
+    "gancio": "Finale allo Stadio Olimpico: Roma due, Inter cinque! Tre punti all'Inter!"
+   }
+  },
+  {
+   "t": "2026-12-07T21:02:34+00:00",
+   "da": "crescita-9",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Nei verbali a 7 giorni i reel «partita» con gancio e chiusura basati sulla rivalità calcistica ottengono i risultati migliori: quello del 22/11 (Roma-Napoli, con la chiusura «forza Inter o forza Juventus») ha 6,4 follower ogni 1.000 account raggiunti, contro una mediana dei simili di 3,1. Gli 8 reel «serie» e «avvento» stanno invece sotto o intorno alla mediana, mentre i reel con la chiusura «CITT",
+   "dati": {
+    "osservazione": "Nei verbali a 7 giorni i reel «partita» con gancio e chiusura basati sulla rivalità calcistica ottengono i risultati migliori: quello del 22/11 (Roma-Napoli, con la chiusura «forza Inter o forza Juventus») ha 6,4 follower ogni 1.000 account raggiunti, contro una mediana dei simili di 3,1. Gli 8 reel «serie» e «avvento» stanno invece sotto o intorno alla mediana, mentre i reel con la chiusura «CITTÀ E NOME DEL TUO CANE» o le domande su Verona/Palermo e Pescara/Udine non portano follower (da 0 a -2,5 ogni 1.000 account). Il dato è più solido sui reel con più reach: il 29/11 (5 follower su 1.612 account raggiunti) batte la mediana dei simili (2,6), mentre il 25/11 (5 follower su 1.900 account) resta sotto la sua mediana (4,1). I campioni sono piccoli (1-7 reel per formato) e i follower sono pochissimi, quindi le differenze possono dipendere dal caso.",
+    "proposta": "Provare di nuovo il formato «partita» con apertura «mappa» e gancio della rivalità calcistica, cambiando la chiusura: invece di chiedere città e nome del cane, chiedere a chi tifa per quale squadra scrivere nei commenti, come nel reel del 22/11 che ha dato il miglior risultato. Evitare le chiusure legate a città e nome dell'animale e le domande secche tipo «X o Y?». Per la serie e l'avvento, non ripetere le versioni così come sono, perché stanno sotto la mediana.",
+    "gancio": "Finale a Torino: Juventus trenta, Milan dieci! Tre punti alla Juventus!"
+   }
+  },
+  {
+   "t": "2026-12-07T21:02:34+00:00",
+   "da": "crescita-10",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il formato «partita» domina i verbali: il reel del 29/11 (apertura mappa, gancio Roma-Inter) fa 3,1 follower ogni 1.000 account a 7 giorni, sopra la mediana dei simili (2,6); quello del 22/11 fa 6,4 contro una mediana di 3,1. Ma il reel del 27/11 con chiusura «CITTÀ E NOME DEL TUO CANE» ha perso un follower (-0,8), e le serie sono sotto o in linea con la mediana (3,0-3,3). Il calendario Avvento, u",
+   "dati": {
+    "osservazione": "Il formato «partita» domina i verbali: il reel del 29/11 (apertura mappa, gancio Roma-Inter) fa 3,1 follower ogni 1.000 account a 7 giorni, sopra la mediana dei simili (2,6); quello del 22/11 fa 6,4 contro una mediana di 3,1. Ma il reel del 27/11 con chiusura «CITTÀ E NOME DEL TUO CANE» ha perso un follower (-0,8), e le serie sono sotto o in linea con la mediana (3,0-3,3). Il calendario Avvento, ultimi 5 reel, oscilla tra -8,4 e +4,6 su campioni piccoli (reach 218-474).",
+    "proposta": "Riprovare il formato «partita» con apertura «mappa» e gancio costruito sul risultato reale del giorno, mantenendo una chiusura che chiede città e nome ma senza formula generica identica. Evitare la chiusura segnaposto del 27/11. Tenere le serie solo se cambia il gancio, perché oggi restano a mediana.",
+    "gancio": "Finale a San Siro: Inter ventuno, Juventus sedici! Tre punti all'Inter!"
+   }
+  },
+  {
+   "t": "2026-12-07T21:02:37+00:00",
+   "da": "crescita-1",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Per domani: gancio «Finale a San Siro: Inter ventuno, Juventus sedici! Tre punti all'Inter!», chiusura «Scrivi forza Inter, con la tua città nei commenti!». Dato: 6,4 follower ogni 1.000 account raggiunti a 7 giorni il 22/11 (13 follower su 2.038 account), contro una mediana dei simili di 3,1; confermato in parte dal 29/11 con 3,1 ogni 1.000 su 1.612 account. Campione piccolo: confermare su almeno un'altra uscita.",
+   "dati": {
+    "pubblico": "Tifosi di calcio italiani non ancora seguaci, che commentano le partite e si schierano per una squadra",
+    "gancio": "Finale a San Siro: Inter ventuno, Juventus sedici! Tre punti all'Inter!",
+    "motivo_per_seguire": "Il formato partita con apertura mappa e punteggio sorprendente è quello che, a 7 giorni, ha dato più follower per account raggiunto (6,4 e 3,1 ogni 1.000), sopra la mediana dei simili.",
+    "chiusura": "Scrivi forza Inter, con la tua città nei commenti!",
+    "da_riprovare": "Reel partita con apertura mappa, gancio sul punteggio e chiusura che invita a schierarsi per una squadra con città, come nel 22/11 e nel 29/11",
+    "da_evitare": "Chiusure generiche in maiuscolo senza invito chiaro (27/11, -1 follower), domande secche del fondatore (28/11, 0 follower su 500) e il calendario avvento nel formato attuale (-8,4 ogni 1.000 il 3/12)",
+    "dato": "6,4 follower ogni 1.000 account raggiunti a 7 giorni il 22/11 (13 follower su 2.038 account), contro una mediana dei simili di 3,1; confermato in parte dal 29/11 con 3,1 ogni 1.000 su 1.612 account. Campione piccolo: confermare su almeno un'altra uscita."
+   }
+  }
+ ],
+ "versioni": [],
+ "token_persone": 75681,
+ "fine": "2026-12-07T21:02:37+00:00"
+}

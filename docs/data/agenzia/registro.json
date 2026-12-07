@@ -1,23 +1,5 @@
 [
  {
-  "id": "2026-11-16-0011-serie",
-  "formato": "serie",
-  "modalita": "operativa",
-  "inizio": "2026-11-15T23:11:34+00:00",
-  "stato": "senza direttore",
-  "fine": "2026-11-15T23:16:03+00:00",
-  "scambi": 126
- },
- {
-  "id": "2026-11-16-0021-serie",
-  "formato": "serie",
-  "modalita": "operativa",
-  "inizio": "2026-11-15T23:21:24+00:00",
-  "stato": "senza direttore",
-  "fine": "2026-11-15T23:25:47+00:00",
-  "scambi": 126
- },
- {
   "id": "crescita-2026-11-16",
   "formato": "crescita del giorno",
   "modalita": "operativa",
@@ -538,5 +520,23 @@
   "stato": "senza direttore",
   "fine": "2026-12-06T12:08:53+00:00",
   "scambi": 126
+ },
+ {
+  "id": "crescita-2026-12-07",
+  "formato": "crescita del giorno",
+  "modalita": "operativa",
+  "inizio": "2026-12-07T21:02:24+00:00",
+  "stato": "fatto",
+  "fine": "2026-12-07T21:02:37+00:00",
+  "scambi": 11
+ },
+ {
+  "id": "innovazione-2026-12-07",
+  "formato": "innovazione del giorno",
+  "modalita": "operativa",
+  "inizio": "2026-12-07T21:02:37+00:00",
+  "stato": "fatto",
+  "fine": "2026-12-07T21:02:46+00:00",
+  "scambi": 18
  }
 ]

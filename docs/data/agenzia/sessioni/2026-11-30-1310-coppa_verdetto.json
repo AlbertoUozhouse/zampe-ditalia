@@ -2279,6 +2279,34 @@
    "a": "pubblicazione-1",
    "tipo": "nota",
    "testo": "Direttore video non collegato (gpt-5: errore 401): esce la versione corretta dalla squadra."
+  },
+  {
+   "t": "2026-12-07T21:02:24+00:00",
+   "da": "crescita-10",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Verbale dei 7 giorni: 3 follower in totale, 3.6 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (2) hanno una mediana di 4.3. Non riprovare così com'è: è sotto la mediana dei reel simili.",
+   "dati": {
+    "id": "18141569227653164",
+    "file": "2026-11-30-1310-coppa_verdetto",
+    "formato": "coppa_verdetto",
+    "uscita": "2026-11-30T12:17:59+00:00",
+    "follower": 3,
+    "reach_7g": 837,
+    "follower_ogni_1000": 3.6,
+    "mediana_simili": 4.3,
+    "simili": 2,
+    "scelte": {
+     "formato": "coppa_verdetto",
+     "apertura": "mappa",
+     "voce": true,
+     "gancio": "Coppa delle Zampe: Roma vince 5 a 0 contro Policoro!",
+     "chiusura": "Da oggi si riparte. La tua città vuole la Coppa? Scrivi città e nome!"
+    },
+    "esito": "3 follower in totale, 3.6 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (2) hanno una mediana di 4.3.",
+    "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
+    "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+   }
   }
  ],
  "versioni": [
