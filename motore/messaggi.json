@@ -405,6 +405,7 @@
 "29f245cb4ee739ce",
 "2a045a39f38213d2",
 "2a35c8736790eb40",
+"2a42e2cb31956f76",
 "2a60d6f950c6ca2d",
 "2a6ad18134ab1ba5",
 "2a700e2af62d2862",
@@ -841,6 +842,7 @@
 "579c8fcb26f16101",
 "57ae2564a87dc801",
 "57aec8efdd20f74b",
+"57bdc7fd642c3e78",
 "57e1ae638294dfa5",
 "5800aa341bf236c8",
 "580bf7862dff08bd",
@@ -942,6 +944,7 @@
 "61d2655ad7ad8595",
 "61d68927ac0df905",
 "61daea1ab7a2c5f2",
+"61df53f4e06c733f",
 "61e0a3cd257c13e2",
 "61e6289dc0e60256",
 "61eb8cd47d8b4796",
@@ -2445,11 +2448,19 @@
 "ffd691c69733657e",
 "ffda5e1b67b21e46"
 ],
-"in_attesa": [],
+"in_attesa": [
+{
+"storia": "cartoline/dc4ad2cec14eb947.png",
+"url": [
+"https://zampeditalia.it/cartoline/dc4ad2cec14eb947.png"
+],
+"t": 1796636966.152924
+}
+],
 "storie_v1": true,
 "grazie_v1": true,
 "storie_nostre": {
-"2026-12-06": 1
+"2026-12-07": 1
 },
 "prenota_attesa": {},
 "foto_attesa": {}
