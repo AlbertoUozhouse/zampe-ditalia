@@ -6092,6 +6092,7 @@
 "18098249342204483",
 "18098267975395179",
 "18098275913671887",
+"18098280554270225",
 "18098341841451605",
 "18098379905127629",
 "18098388248448803",
@@ -10566,6 +10567,7 @@
 "18139902376653117",
 "18139931492481076",
 "18139936711638682",
+"18139941217659117",
 "18139941934728266",
 "18139994026710972",
 "18139995364644385",
@@ -13772,7 +13774,10 @@
 "18668921470032586",
 "18798213136033257"
 ],
-"risposte": [],
+"risposte": [
+1796636035.1088068,
+1796636038.8718183
+],
 "bonus": {
 "thor_golden_life": "2026-10-26",
 "albertomarchesin": "2026-11-18",
@@ -16052,7 +16057,7 @@
 "xoxo.amaa": "2026-12-02",
 "belfiore_lorenzo": "2026-11-18",
 "mariacristinaa.aa": "2026-11-19",
-"marassi_17": "2026-11-18",
+"marassi_17": "2026-12-07",
 "_______azzu.privv14": "2026-11-18",
 "stephy.013": "2026-11-18",
 "gioi_lazze": "2026-11-18",
@@ -16224,7 +16229,8 @@
 "angysbrilli": "2026-12-06",
 "adam_taai": "2026-12-06",
 "hmb_nicole_32k": "2026-12-06",
-"bear.67993835": "2026-12-06"
+"bear.67993835": "2026-12-06",
+"gangemi_alessandro": "2026-12-07"
 },
 "media_letti": {},
 "pezzi": {
@@ -18753,7 +18759,7 @@
 "fabiolino290111": 15,
 "_sau_ed0ard0": 23,
 "gae.privatess.11": 15,
-"marassi_17": 10,
+"marassi_17": 20,
 "mcdavid7794": 15,
 "mariacristinaa.aa": 34,
 "giuly23c": 40,
@@ -23762,12 +23768,11 @@
 "696550302c36eabf",
 "cbaf14878d699978",
 "17d892c0227060af",
-"fdc25a77bf50ae54"
+"fdc25a77bf50ae54",
+"ded11efc331b5457"
 ],
 "privati_ora": [
-1796577493.2071836,
-1796577500.0495422,
-1796577506.2759976
+1796636038.8718462
 ],
 "derby_premiati": [
 "2026-10-28NARM",
@@ -23873,7 +23878,7 @@
 "2026-12-04": 2178,
 "2026-12-05": 2179,
 "2026-12-06": 2186,
-"2026-12-07": 2186
+"2026-12-07": 2187
 },
 "gioco_pappa": {
 "2026-W46": {
@@ -25780,6 +25785,10 @@
 [
 "2026-12-06T22:59+00:00",
 2186
+],
+[
+"2026-12-07T09:34+00:00",
+2187
 ]
 ],
 "coppa": {
@@ -27941,17 +27950,42 @@
 ]
 ],
 "attesa": null,
-"punti": {},
+"punti": {
+"Pinerolo|TO": 1
+},
 "giocatori": {},
 "squadra": {},
 "giorni": {},
-"storia": [],
+"storia": [
+{
+"t": "2026-12-07T09:33+00:00",
+"sorpasso": "Pinerolo|TO",
+"su": "Piove di Sacco|PD",
+"punti": [
+1,
+0
+]
+}
+],
 "chiuso": false,
 "prima": [
 "cristoferbonelli"
 ],
-"quartiere": {},
-"luci": []
+"quartiere": {
+"Pinerolo|TO": {
+"u": [
+"gangemi_alessandro"
+],
+"c": [
+"18098280554270225"
+],
+"chiuse": 0,
+"log": []
+}
+},
+"luci": [
+"gangemi_alessandro|animale|rio"
+]
 },
 "gara_follower": [
 {
@@ -29906,8 +29940,8 @@
 "stadio": "STADIO DI TORINO",
 "citta": "Torino",
 "gol": {
-"juventus": 5,
-"napoli": 4
+"juventus": 6,
+"napoli": 5
 },
 "marcatori": [
 "enver489393",
@@ -29918,7 +29952,9 @@
 "its_francescaa._",
 "r.c___16",
 "biramdiarra_9",
-"salvatore95880"
+"salvatore95880",
+"marassi_17",
+"gangemi_alessandro"
 ],
 "inizio": "2026-12-06T12:45+01:00",
 "fine": "2026-12-08T12:30+01:00"
@@ -31663,7 +31699,7 @@
 "sq": "juventus"
 },
 "gangemi_alessandro": {
-"g": 1,
+"g": 2,
 "sq": "juventus"
 },
 "vale68971": {
@@ -31827,6 +31863,10 @@
 "sq": "napoli"
 },
 "r.c___16": {
+"g": 1,
+"sq": "napoli"
+},
+"marassi_17": {
 "g": 1,
 "sq": "napoli"
 }
