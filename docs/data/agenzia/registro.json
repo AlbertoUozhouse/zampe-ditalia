@@ -1,14 +1,5 @@
 [
  {
-  "id": "crescita-2026-11-16",
-  "formato": "crescita del giorno",
-  "modalita": "operativa",
-  "inizio": "2026-11-16T10:20:59+00:00",
-  "stato": "fatto",
-  "fine": "2026-11-16T10:21:14+00:00",
-  "scambi": 11
- },
- {
   "id": "innovazione-2026-11-16",
   "formato": "innovazione del giorno",
   "modalita": "operativa",
@@ -538,5 +529,14 @@
   "stato": "fatto",
   "fine": "2026-12-07T21:02:46+00:00",
   "scambi": 18
+ },
+ {
+  "id": "2026-12-08-1309-partita",
+  "formato": "partita",
+  "modalita": "operativa",
+  "inizio": "2026-12-08T12:09:34+00:00",
+  "stato": "corretto dalla squadra",
+  "fine": "2026-12-08T12:15:59+00:00",
+  "scambi": 128
  }
 ]

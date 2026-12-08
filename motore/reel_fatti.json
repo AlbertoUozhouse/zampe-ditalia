@@ -89,7 +89,6 @@
   "Napoli"
  ],
  "temi": [
-  "tramonto",
   "giorno",
   "notte",
   "neon",
@@ -98,9 +97,10 @@
   "neon",
   "notte",
   "tramonto",
-  "aurora"
+  "aurora",
+  "giorno"
  ],
- "variante_n": 77,
+ "variante_n": 78,
  "varianti": {
   "2026-11-01-1509-presidente": "voce-solita-48",
   "2026-11-01-1637-derby": "muto-solita-48",
@@ -178,7 +178,8 @@
   "2026-12-03-1311-avvento": "voce-fissa-45",
   "2026-12-04-1308-avvento": "voce-fissa-45",
   "2026-12-05-1313-avvento": "voce-fissa-45",
-  "2026-12-06-1304-partita": "voce-fissa-80"
+  "2026-12-06-1304-partita": "voce-fissa-80",
+  "2026-12-08-1309-partita": "voce-fissa-80"
  },
  "seguono_prima": [
   "13_prvt._",
@@ -1005,13 +1006,8 @@
   "moivalerio": "2026-11-30",
   "sofia.sardella_8": "2026-11-29",
   "ciao_1237808": "2026-12-06",
-  "contedelia51": "2026-11-22",
-  "giuly23c": "2026-11-22",
   "giuseppe.borrelli.012": "2026-11-25",
-  "loryto_2013": "2026-11-22",
-  "roberto___dambrosio": "2026-11-22",
   "_g4e_13": "2026-11-30",
-  "alan407103": "2026-11-23",
   "andrea_71609": "2026-11-30",
   "cri1_927": "2026-11-30",
   "livio_federici_13": "2026-11-30",
@@ -1019,11 +1015,11 @@
   "pamelainsalaco": "2026-11-30",
   "blasker5523": "2026-11-25",
   "leonardo_socco": "2026-11-29",
-  "lomba_.__": "2026-12-06",
+  "lomba_.__": "2026-12-08",
   "memesgsuergiu": "2026-12-06",
   "stephy.013": "2026-11-25",
-  "ambro.170": "2026-12-06",
-  "its_francescaa._": "2026-12-06",
+  "ambro.170": "2026-12-08",
+  "its_francescaa._": "2026-12-08",
   "azzurra_pitzeri": "2026-11-28",
   "ludovico.15": "2026-12-01",
   "miky20264": "2026-12-01",
@@ -1032,7 +1028,9 @@
   "annac_g012": "2026-12-04",
   "its_dieghino": "2026-12-05",
   "marassi_17": "2026-12-06",
-  "my_name_is_giuseppegld": "2026-12-06"
+  "my_name_is_giuseppegld": "2026-12-06",
+  "azzuu_privato2": "2026-12-08",
+  "diego.fratarcangeli810": "2026-12-08"
  },
  "serie_storia": [
   {
