@@ -23910,7 +23910,7 @@
 "2026-12-05": 2179,
 "2026-12-06": 2186,
 "2026-12-07": 2191,
-"2026-12-08": 2197
+"2026-12-08": 2198
 },
 "gioco_pappa": {
 "2026-W46": {
@@ -25841,6 +25841,10 @@
 [
 "2026-12-08T10:11+00:00",
 2197
+],
+[
+"2026-12-08T12:05+00:00",
+2198
 ]
 ],
 "coppa": {
@@ -30046,30 +30050,18 @@
 },
 "campionato": {
 "partita": {
-"giornata": 15,
+"giornata": 16,
 "a": "juventus",
-"b": "napoli",
+"b": "lazio",
 "stadio": "STADIO DI TORINO",
 "citta": "Torino",
 "gol": {
-"juventus": 6,
-"napoli": 5
+"juventus": 0,
+"lazio": 0
 },
-"marcatori": [
-"enver489393",
-"mosca_0119",
-"raffaele_fattorusso12",
-"giuseppe_coffa",
-"adam_taai",
-"its_francescaa._",
-"r.c___16",
-"biramdiarra_9",
-"salvatore95880",
-"marassi_17",
-"gangemi_alessandro"
-],
-"inizio": "2026-12-06T12:45+01:00",
-"fine": "2026-12-08T12:30+01:00"
+"marcatori": [],
+"inizio": "2026-12-08T13:05+01:00",
+"fine": "2026-12-09T12:30+01:00"
 },
 "giocate": [
 {
@@ -30197,6 +30189,15 @@
 "gb": 0,
 "stadio": "SAN SIRO",
 "fine": "2026-12-06T12:30+01:00"
+},
+{
+"giornata": 15,
+"a": "juventus",
+"b": "napoli",
+"ga": 6,
+"gb": 5,
+"stadio": "STADIO DI TORINO",
+"fine": "2026-12-08T12:30+01:00"
 }
 ],
 "classifica": {
@@ -30256,21 +30257,21 @@
 },
 "napoli": {
 "pt": 4,
-"g": 2,
+"g": 3,
 "v": 1,
 "n": 1,
-"p": 0,
-"gf": 34,
-"gs": 26
+"p": 1,
+"gf": 39,
+"gs": 32
 },
 "juventus": {
-"pt": 6,
-"g": 3,
-"v": 2,
+"pt": 9,
+"g": 4,
+"v": 3,
 "n": 0,
 "p": 1,
-"gf": 60,
-"gs": 38
+"gf": 66,
+"gs": 43
 }
 },
 "bomber": {
