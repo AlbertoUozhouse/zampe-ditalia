@@ -2255,6 +2255,34 @@
    "a": "pubblicazione-1",
    "tipo": "nota",
    "testo": "Direttore video non collegato (gpt-5: errore 401): esce la versione corretta dalla squadra."
+  },
+  {
+   "t": "2026-12-08T19:52:25+00:00",
+   "da": "crescita-10",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Verbale dei 7 giorni: -1 follower in totale, -1.1 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (44) hanno una mediana di 4.2. Non riprovare così com'è: è sotto la mediana dei reel simili.",
+   "dati": {
+    "id": "18116076209618527",
+    "file": "2026-12-01-1306-avvento",
+    "formato": "avvento",
+    "uscita": "2026-12-01T12:12:13+00:00",
+    "follower": -1,
+    "reach_7g": 914,
+    "follower_ogni_1000": -1.1,
+    "mediana_simili": 4.2,
+    "simili": 44,
+    "scelte": {
+     "formato": "avvento",
+     "apertura": "mappa",
+     "voce": true,
+     "gancio": "Casella 1 del Calendario delle Zampe: chi c'è dentro?",
+     "chiusura": "Domani si apre la casella 2: commenta oggi città e nome per esserci dentro."
+    },
+    "esito": "-1 follower in totale, -1.1 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (44) hanno una mediana di 4.2.",
+    "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
+    "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+   }
   }
  ],
  "versioni": [

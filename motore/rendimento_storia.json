@@ -7006,6 +7006,13 @@
 "comments": 170,
 "shares": 0,
 "follower_dopo": 5
+},
+"g13": {
+"views": 2514,
+"reach": 1928,
+"comments": 170,
+"shares": 0,
+"follower_dopo": 5
 }
 },
 "18111831806363499": {
@@ -7075,6 +7082,13 @@
 "g10": {
 "views": 1875,
 "reach": 1309,
+"comments": 29,
+"shares": 0,
+"follower_dopo": -1
+},
+"g11": {
+"views": 1903,
+"reach": 1331,
 "comments": 29,
 "shares": 0,
 "follower_dopo": -1
@@ -7194,6 +7208,13 @@
 "comments": 68,
 "shares": 0,
 "follower_dopo": 5
+},
+"g9": {
+"views": 2249,
+"reach": 1673,
+"comments": 68,
+"shares": 0,
+"follower_dopo": 5
 }
 },
 "18141569227653164": {
@@ -7245,6 +7266,13 @@
 "comments": 22,
 "shares": 0,
 "follower_dopo": 3
+},
+"g8": {
+"views": 1088,
+"reach": 867,
+"comments": 22,
+"shares": 0,
+"follower_dopo": 3
 }
 },
 "18116076209618527": {
@@ -7286,6 +7314,13 @@
 "g6": {
 "views": 1409,
 "reach": 889,
+"comments": 92,
+"shares": 9,
+"follower_dopo": -1
+},
+"g7": {
+"views": 1439,
+"reach": 914,
 "comments": 92,
 "shares": 9,
 "follower_dopo": -1
@@ -7370,6 +7405,13 @@
 "comments": 37,
 "shares": 2,
 "follower_dopo": 1
+},
+"g6": {
+"views": 649,
+"reach": 420,
+"comments": 37,
+"shares": 2,
+"follower_dopo": 1
 }
 },
 "17947737435384944": {
@@ -7397,6 +7439,13 @@
 "g4": {
 "views": 530,
 "reach": 356,
+"comments": 22,
+"shares": 1,
+"follower_dopo": -3
+},
+"g5": {
+"views": 566,
+"reach": 390,
 "comments": 22,
 "shares": 1,
 "follower_dopo": -3
@@ -7430,6 +7479,13 @@
 "comments": 3,
 "shares": 1,
 "follower_dopo": 1
+},
+"g4": {
+"views": 343,
+"reach": 253,
+"comments": 3,
+"shares": 1,
+"follower_dopo": 1
 }
 },
 "18028854287928678": {
@@ -7453,6 +7509,13 @@
 "comments": 54,
 "shares": 1,
 "follower_dopo": 1
+},
+"g3": {
+"views": 793,
+"reach": 534,
+"comments": 58,
+"shares": 1,
+"follower_dopo": 1
 }
 },
 "18074914625785344": {
@@ -7469,6 +7532,22 @@
 "comments": 43,
 "shares": 2,
 "follower_dopo": 2
+},
+"g2": {
+"views": 1782,
+"reach": 1406,
+"comments": 45,
+"shares": 2,
+"follower_dopo": 2
+}
+},
+"17915122686310854": {
+"g0": {
+"views": 9497,
+"reach": 7147,
+"comments": 477,
+"shares": 9,
+"follower_dopo": 8
 }
 }
 }
