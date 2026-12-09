@@ -1,14 +1,5 @@
 [
  {
-  "id": "2026-11-16-1307-coppa_verdetto",
-  "formato": "coppa_verdetto",
-  "modalita": "operativa",
-  "inizio": "2026-11-16T12:07:38+00:00",
-  "stato": "corretto dalla squadra",
-  "fine": "2026-11-16T12:12:08+00:00",
-  "scambi": 129
- },
- {
   "id": "2026-11-16-2111-serie",
   "formato": "serie",
   "modalita": "operativa",
@@ -538,5 +529,14 @@
   "stato": "senza direttore",
   "fine": "2026-12-09T12:17:12+00:00",
   "scambi": 126
+ },
+ {
+  "id": "2026-12-09-2112-serie",
+  "formato": "serie",
+  "modalita": "operativa",
+  "inizio": "2026-12-09T20:12:22+00:00",
+  "stato": "corretto dalla squadra",
+  "fine": "2026-12-09T20:17:54+00:00",
+  "scambi": 128
  }
 ]

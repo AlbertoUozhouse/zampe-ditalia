@@ -89,7 +89,6 @@
   "Napoli"
  ],
  "temi": [
-  "notte",
   "neon",
   "giorno",
   "aurora",
@@ -98,9 +97,10 @@
   "tramonto",
   "aurora",
   "giorno",
-  "notte"
+  "notte",
+  "aurora"
  ],
- "variante_n": 79,
+ "variante_n": 80,
  "varianti": {
   "2026-11-01-1509-presidente": "voce-solita-48",
   "2026-11-01-1637-derby": "muto-solita-48",
@@ -180,7 +180,8 @@
   "2026-12-05-1313-avvento": "voce-fissa-45",
   "2026-12-06-1304-partita": "voce-fissa-80",
   "2026-12-08-1309-partita": "voce-fissa-80",
-  "2026-12-09-1312-partita": "voce-fissa-80"
+  "2026-12-09-1312-partita": "voce-fissa-80",
+  "2026-12-09-2112-serie": "voce-fissa-92"
  },
  "seguono_prima": [
   "13_prvt._",
@@ -1118,6 +1119,16 @@
    ],
    "famiglia": 2,
    "data": "2026-11-24"
+  },
+  {
+   "ep": "bagno",
+   "giorno": 9,
+   "opzioni": [
+    "casa"
+   ],
+   "famiglia": 3,
+   "data": "2026-12-09",
+   "rinvio": "piazza"
   }
  ],
  "avvento": {
