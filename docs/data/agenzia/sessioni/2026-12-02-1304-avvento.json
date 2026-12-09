@@ -2125,6 +2125,34 @@
    "a": "pubblicazione-1",
    "tipo": "nota",
    "testo": "Direttore video non collegato (gpt-5: errore 401): il reel esce con la revisione della sola squadra."
+  },
+  {
+   "t": "2026-12-09T22:51:25+00:00",
+   "da": "crescita-10",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Verbale dei 7 giorni: 1 follower in totale, 2.2 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (1) hanno una mediana di -1.1. Riprovare: apertura «mappa», gancio «Casella 2 del Calendario delle Zampe: chi c'è dentro?», chiusura «Domani si apre la casella 3: commenta oggi città e nome per esserci dentro.» (formato avvento).",
+   "dati": {
+    "id": "17944146246392615",
+    "file": "2026-12-02-1304-avvento",
+    "formato": "avvento",
+    "uscita": "2026-12-02T12:11:33+00:00",
+    "follower": 1,
+    "reach_7g": 446,
+    "follower_ogni_1000": 2.2,
+    "mediana_simili": -1.1,
+    "simili": 1,
+    "scelte": {
+     "formato": "avvento",
+     "apertura": "mappa",
+     "voce": true,
+     "gancio": "Casella 2 del Calendario delle Zampe: chi c'è dentro?",
+     "chiusura": "Domani si apre la casella 3: commenta oggi città e nome per esserci dentro."
+    },
+    "esito": "1 follower in totale, 2.2 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (1) hanno una mediana di -1.1.",
+    "riprovare": "Riprovare: apertura «mappa», gancio «Casella 2 del Calendario delle Zampe: chi c'è dentro?», chiusura «Domani si apre la casella 3: commenta oggi città e nome per esserci dentro.» (formato avvento).",
+    "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+   }
   }
  ],
  "versioni": [

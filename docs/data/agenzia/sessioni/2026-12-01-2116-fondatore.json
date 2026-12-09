@@ -2240,6 +2240,34 @@
    "a": "pubblicazione-1",
    "tipo": "nota",
    "testo": "Direttore video non collegato (gpt-5: errore 401): esce la versione corretta dalla squadra."
+  },
+  {
+   "t": "2026-12-09T22:51:25+00:00",
+   "da": "crescita-10",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Verbale dei 7 giorni: -1 follower in totale, -2.2 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (2) hanno una mediana di 0.0. Non riprovare così com'è: è sotto la mediana dei reel simili.",
+   "dati": {
+    "id": "18131275390855643",
+    "file": "2026-12-01-2116-fondatore",
+    "formato": "fondatore",
+    "uscita": "2026-12-01T20:23:19+00:00",
+    "follower": -1,
+    "reach_7g": 465,
+    "follower_ogni_1000": -2.2,
+    "mediana_simili": 0.0,
+    "simili": 2,
+    "scelte": {
+     "formato": "fondatore",
+     "apertura": "mappa",
+     "voce": true,
+     "gancio": "Pescara o Udine?",
+     "chiusura": "Scrivi città e nome del tuo animale!"
+    },
+    "esito": "-1 follower in totale, -2.2 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (2) hanno una mediana di 0.0.",
+    "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
+    "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+   }
   }
  ],
  "versioni": [

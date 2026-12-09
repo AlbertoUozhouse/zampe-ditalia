@@ -639,3 +639,9 @@ Dati: follower 2.179 il 1/12 e 2.179 il 5/12 (fermi da 5 giorni; +30/48 al giorn
 ## 2026-12-08 — verbale dei 7 giorni (automatico, motore/verbale.py)
 
 - 2026-12-01-1306-avvento: -1 follower in totale, -1.1 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (44) hanno una mediana di 4.2. Non riprovare così com'è: è sotto la mediana dei reel simili.
+
+
+## 2026-12-09 — verbale dei 7 giorni (automatico, motore/verbale.py)
+
+- 2026-12-01-2116-fondatore: -1 follower in totale, -2.2 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (2) hanno una mediana di 0.0. Non riprovare così com'è: è sotto la mediana dei reel simili.
+- 2026-12-02-1304-avvento: 1 follower in totale, 2.2 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (1) hanno una mediana di -1.1. Riprovare: apertura «mappa», gancio «Casella 2 del Calendario delle Zampe: chi c'è dentro?», chiusura «Domani si apre la casella 3: commenta oggi città e nome per esserci dentro.» (formato avvento).
