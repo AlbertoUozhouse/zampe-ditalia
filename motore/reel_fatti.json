@@ -88,7 +88,6 @@
   "Napoli"
  ],
  "temi": [
-  "giorno",
   "notte",
   "neon",
   "giorno",
@@ -97,9 +96,10 @@
   "notte",
   "tramonto",
   "aurora",
-  "giorno"
+  "giorno",
+  "notte"
  ],
- "variante_n": 78,
+ "variante_n": 79,
  "varianti": {
   "2026-11-01-1509-presidente": "voce-solita-48",
   "2026-11-01-1637-derby": "muto-solita-48",
@@ -178,7 +178,8 @@
   "2026-12-04-1308-avvento": "voce-fissa-45",
   "2026-12-05-1313-avvento": "voce-fissa-45",
   "2026-12-06-1304-partita": "voce-fissa-80",
-  "2026-12-08-1309-partita": "voce-fissa-80"
+  "2026-12-08-1309-partita": "voce-fissa-80",
+  "2026-12-09-1312-partita": "voce-fissa-80"
  },
  "seguono_prima": [
   "13_prvt._",
@@ -1017,7 +1018,7 @@
   "lomba_.__": "2026-12-08",
   "memesgsuergiu": "2026-12-06",
   "stephy.013": "2026-11-25",
-  "ambro.170": "2026-12-08",
+  "ambro.170": "2026-12-09",
   "its_francescaa._": "2026-12-08",
   "azzurra_pitzeri": "2026-11-28",
   "ludovico.15": "2026-12-01",
@@ -1026,10 +1027,13 @@
   "ema_gira09": "2026-12-03",
   "annac_g012": "2026-12-04",
   "its_dieghino": "2026-12-05",
-  "marassi_17": "2026-12-06",
+  "marassi_17": "2026-12-09",
   "my_name_is_giuseppegld": "2026-12-06",
   "azzuu_privato2": "2026-12-08",
-  "diego.fratarcangeli810": "2026-12-08"
+  "diego.fratarcangeli810": "2026-12-08",
+  "louismattiamagari": "2026-12-09",
+  "ottonello_dario121893": "2026-12-09",
+  "thejessica.lg": "2026-12-09"
  },
  "serie_storia": [
   {

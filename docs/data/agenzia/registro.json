@@ -1,14 +1,5 @@
 [
  {
-  "id": "innovazione-2026-11-16",
-  "formato": "innovazione del giorno",
-  "modalita": "operativa",
-  "inizio": "2026-11-16T10:21:14+00:00",
-  "stato": "fatto",
-  "fine": "2026-11-16T10:21:34+00:00",
-  "scambi": 19
- },
- {
   "id": "2026-11-16-1307-coppa_verdetto",
   "formato": "coppa_verdetto",
   "modalita": "operativa",
@@ -538,5 +529,14 @@
   "stato": "corretto dalla squadra",
   "fine": "2026-12-08T12:15:59+00:00",
   "scambi": 128
+ },
+ {
+  "id": "2026-12-09-1312-partita",
+  "formato": "partita",
+  "modalita": "operativa",
+  "inizio": "2026-12-09T12:12:37+00:00",
+  "stato": "senza direttore",
+  "fine": "2026-12-09T12:17:12+00:00",
+  "scambi": 126
  }
 ]
