@@ -89,7 +89,6 @@
   "Napoli"
  ],
  "temi": [
-  "neon",
   "giorno",
   "aurora",
   "neon",
@@ -98,9 +97,10 @@
   "aurora",
   "giorno",
   "notte",
-  "aurora"
+  "aurora",
+  "neon"
  ],
- "variante_n": 80,
+ "variante_n": 81,
  "varianti": {
   "2026-11-01-1509-presidente": "voce-solita-48",
   "2026-11-01-1637-derby": "muto-solita-48",
@@ -181,7 +181,8 @@
   "2026-12-06-1304-partita": "voce-fissa-80",
   "2026-12-08-1309-partita": "voce-fissa-80",
   "2026-12-09-1312-partita": "voce-fissa-80",
-  "2026-12-09-2112-serie": "voce-fissa-92"
+  "2026-12-09-2112-serie": "voce-fissa-92",
+  "2026-12-10-1306-partita": "voce-fissa-80"
  },
  "seguono_prima": [
   "13_prvt._",
@@ -1008,20 +1009,17 @@
   "moivalerio": "2026-11-30",
   "sofia.sardella_8": "2026-11-29",
   "ciao_1237808": "2026-12-06",
-  "giuseppe.borrelli.012": "2026-11-25",
   "_g4e_13": "2026-11-30",
   "andrea_71609": "2026-11-30",
   "cri1_927": "2026-11-30",
   "livio_federici_13": "2026-11-30",
   "lory05.08": "2026-11-30",
   "pamelainsalaco": "2026-11-30",
-  "blasker5523": "2026-11-25",
   "leonardo_socco": "2026-11-29",
   "lomba_.__": "2026-12-08",
   "memesgsuergiu": "2026-12-06",
-  "stephy.013": "2026-11-25",
-  "ambro.170": "2026-12-09",
-  "its_francescaa._": "2026-12-08",
+  "ambro.170": "2026-12-10",
+  "its_francescaa._": "2026-12-10",
   "azzurra_pitzeri": "2026-11-28",
   "ludovico.15": "2026-12-01",
   "miky20264": "2026-12-01",
@@ -1035,7 +1033,10 @@
   "diego.fratarcangeli810": "2026-12-08",
   "louismattiamagari": "2026-12-09",
   "ottonello_dario121893": "2026-12-09",
-  "thejessica.lg": "2026-12-09"
+  "thejessica.lg": "2026-12-09",
+  "angelo._pin": "2026-12-10",
+  "boeroedoardo": "2026-12-10",
+  "ercaccia_andrea_": "2026-12-10"
  },
  "serie_storia": [
   {
