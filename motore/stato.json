@@ -3610,6 +3610,7 @@
 "17994099732074451",
 "17994112961859631",
 "17994178986023644",
+"17994186225084924",
 "17994230058022471",
 "17994260079086131",
 "17994290760028667",
@@ -14727,14 +14728,7 @@
 "18672999904032569",
 "18798213136033257"
 ],
-"risposte": [
-1796892587.876805,
-1796892588.7021294,
-1796892589.6979296,
-1796892590.5993123,
-1796892591.3173099,
-1796893442.6570117
-],
+"risposte": [],
 "bonus": {
 "thor_golden_life": "2026-10-26",
 "albertomarchesin": "2026-11-18",
@@ -24998,7 +24992,7 @@
 "2026-12-07": 2191,
 "2026-12-08": 2223,
 "2026-12-09": 2235,
-"2026-12-10": 2237
+"2026-12-10": 2236
 },
 "gioco_pappa": {
 "2026-W46": {
@@ -26996,6 +26990,10 @@
 [
 "2026-12-10T08:49+00:00",
 2237
+],
+[
+"2026-12-10T11:38+00:00",
+2236
 ]
 ],
 "coppa": {
@@ -31645,114 +31643,18 @@
 },
 "campionato": {
 "partita": {
-"giornata": 17,
+"giornata": 18,
 "a": "juventus",
-"b": "genoa",
+"b": "sampdoria",
 "stadio": "STADIO DI TORINO",
 "citta": "Torino",
 "gol": {
-"juventus": 88,
-"genoa": 7
+"juventus": 0,
+"sampdoria": 0
 },
-"marcatori": [
-"thejessica.lg",
-"manu.vinti14",
-"ale_poloni12",
-"thomas013_1",
-"vincenzomasssarellijr",
-"francesc0_r007",
-"maria__pancari",
-"paderno.andrea",
-"therealfranza",
-"its_andre_34",
-"angelo._pin",
-"meneghelmarco230713",
-"yayo_cara10",
-"marco__florio",
-"valstagnipietro",
-"giacomo_vada",
-"salvatore_ratto",
-"battafarano_sophie",
-"peppechiarella12",
-"d3nnis._.curella",
-"william126833",
-"giack_.012",
-"danny.traetz",
-"rickyluigif12",
-"lorenzoferraro84",
-"gian_.chia",
-"08tommy.p",
-"islamelharaka2016",
-"mauro_mezzina011",
-"alecravero013",
-"detto013",
-"censo.alessandrodi",
-"antonix.1712",
-"giovanni.marusi_",
-"seba_vida10",
-"rubix_04_7tkd",
-"_.gabriele.calif_11",
-"giovanni.fierloni",
-"daig.57",
-"emanuele.bortolotti",
-"emax_officcial",
-"edoardo8452",
-"72.gabryy",
-"nico.camboo",
-"lolren65",
-"leonardoleone400392",
-"amenta_paride",
-"fra.sheet",
-"criss_b4lds",
-"privatoooo_9",
-"louismattiamagari",
-"fabiomoro011",
-"thomas_scotti12",
-"mattia.facchiano",
-"dario01246",
-"paolo.riolo_",
-"michele.surrentino",
-"tommasotreggi",
-"ambro.170",
-"jona_king29_originale",
-"lorenzo.baiguini",
-"jo3l.21",
-"dani21016_",
-"_____diego___00",
-"ale8907o",
-"nik_291113",
-"diegocofini",
-"f.fede._",
-"andrigaglio",
-"alfonso_slv",
-"luchino26_official",
-"fcjuveclub",
-"dadamonicolo1",
-"marcodp012",
-"pasquale______serra",
-"frasalv06",
-"11_cancia",
-"matthias_doffsotta",
-"christian_peda",
-"antoniogerardovitucci13",
-"alessandro___.011",
-"alligator.520041",
-"mauriziode.m",
-"plessio_1",
-"alberto.1388",
-"valentinoboffetta",
-"nicolas_galetto08",
-"seve1970",
-"_nthuiz_",
-"luchino1713.repe",
-"ilbossdivikrant",
-"puccio1412",
-"gabriele_burgio21",
-"polegatomichele",
-"vailattithomas"
-],
-"inizio": "2026-12-09T13:08+01:00",
-"fine": "2026-12-10T12:30+01:00"
+"marcatori": [],
+"inizio": "2026-12-10T12:38+01:00",
+"fine": "2026-12-11T12:30+01:00"
 },
 "giocate": [
 {
@@ -31898,6 +31800,15 @@
 "gb": 27,
 "stadio": "STADIO DI TORINO",
 "fine": "2026-12-09T12:30+01:00"
+},
+{
+"giornata": 17,
+"a": "juventus",
+"b": "genoa",
+"ga": 88,
+"gb": 7,
+"stadio": "STADIO DI TORINO",
+"fine": "2026-12-10T12:30+01:00"
 }
 ],
 "classifica": {
@@ -31939,12 +31850,12 @@
 },
 "genoa": {
 "pt": 2,
-"g": 3,
+"g": 4,
 "v": 0,
 "n": 2,
-"p": 1,
-"gf": 41,
-"gs": 42
+"p": 2,
+"gf": 48,
+"gs": 130
 },
 "sampdoria": {
 "pt": 2,
@@ -31965,13 +31876,13 @@
 "gs": 32
 },
 "juventus": {
-"pt": 12,
-"g": 5,
-"v": 4,
+"pt": 15,
+"g": 6,
+"v": 5,
 "n": 0,
 "p": 1,
-"gf": 276,
-"gs": 70
+"gf": 364,
+"gs": 77
 }
 },
 "bomber": {
