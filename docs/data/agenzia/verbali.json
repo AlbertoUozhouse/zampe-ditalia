@@ -1630,5 +1630,26 @@
   "esito": "1 follower in totale, 2.2 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (1) hanno una mediana di -1.1.",
   "riprovare": "Riprovare: apertura «mappa», gancio «Casella 2 del Calendario delle Zampe: chi c'è dentro?», chiusura «Domani si apre la casella 3: commenta oggi città e nome per esserci dentro.» (formato avvento).",
   "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+ },
+ {
+  "id": "17947737435384944",
+  "file": "2026-12-03-1311-avvento",
+  "formato": "avvento",
+  "uscita": "2026-12-03T12:18:15+00:00",
+  "follower": -3,
+  "reach_7g": 429,
+  "follower_ogni_1000": -7.0,
+  "mediana_simili": 0.6,
+  "simili": 2,
+  "scelte": {
+   "formato": "avvento",
+   "apertura": "mappa",
+   "voce": true,
+   "gancio": "Casella 3 del Calendario delle Zampe: chi c'è dentro?",
+   "chiusura": "Domani si apre la casella 4: commenta con città e nome del tuo animale."
+  },
+  "esito": "-3 follower in totale, -7.0 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (2) hanno una mediana di 0.6.",
+  "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
+  "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
  }
 ]

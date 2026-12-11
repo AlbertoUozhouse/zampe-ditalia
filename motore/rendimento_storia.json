@@ -7106,6 +7106,13 @@
 "comments": 29,
 "shares": 0,
 "follower_dopo": -1
+},
+"g13": {
+"views": 1951,
+"reach": 1358,
+"comments": 29,
+"shares": 0,
+"follower_dopo": -1
 }
 },
 "18137288650664772": {
@@ -7168,6 +7175,13 @@
 "g11": {
 "views": 726,
 "reach": 538,
+"comments": 22,
+"shares": 0,
+"follower_dopo": 0
+},
+"g12": {
+"views": 746,
+"reach": 550,
 "comments": 22,
 "shares": 0,
 "follower_dopo": 0
@@ -7243,6 +7257,13 @@
 "comments": 68,
 "shares": 0,
 "follower_dopo": 5
+},
+"g11": {
+"views": 2302,
+"reach": 1718,
+"comments": 68,
+"shares": 0,
+"follower_dopo": 5
 }
 },
 "18141569227653164": {
@@ -7308,6 +7329,13 @@
 "comments": 22,
 "shares": 0,
 "follower_dopo": 3
+},
+"g10": {
+"views": 1136,
+"reach": 906,
+"comments": 22,
+"shares": 0,
+"follower_dopo": 3
 }
 },
 "18116076209618527": {
@@ -7366,6 +7394,13 @@
 "comments": 92,
 "shares": 9,
 "follower_dopo": -1
+},
+"g9": {
+"views": 1480,
+"reach": 948,
+"comments": 92,
+"shares": 9,
+"follower_dopo": -1
 }
 },
 "18131275390855643": {
@@ -7414,6 +7449,13 @@
 "g8": {
 "views": 687,
 "reach": 465,
+"comments": 21,
+"shares": 0,
+"follower_dopo": -1
+},
+"g9": {
+"views": 700,
+"reach": 475,
 "comments": 21,
 "shares": 0,
 "follower_dopo": -1
@@ -7468,6 +7510,13 @@
 "comments": 37,
 "shares": 2,
 "follower_dopo": 1
+},
+"g8": {
+"views": 697,
+"reach": 456,
+"comments": 38,
+"shares": 2,
+"follower_dopo": 1
 }
 },
 "17947737435384944": {
@@ -7509,6 +7558,13 @@
 "g6": {
 "views": 594,
 "reach": 417,
+"comments": 22,
+"shares": 1,
+"follower_dopo": -3
+},
+"g7": {
+"views": 608,
+"reach": 429,
 "comments": 22,
 "shares": 1,
 "follower_dopo": -3
@@ -7556,6 +7612,13 @@
 "comments": 3,
 "shares": 1,
 "follower_dopo": 1
+},
+"g6": {
+"views": 407,
+"reach": 291,
+"comments": 3,
+"shares": 1,
+"follower_dopo": 1
 }
 },
 "18028854287928678": {
@@ -7593,6 +7656,13 @@
 "comments": 64,
 "shares": 1,
 "follower_dopo": 1
+},
+"g5": {
+"views": 898,
+"reach": 595,
+"comments": 64,
+"shares": 1,
+"follower_dopo": 1
 }
 },
 "18074914625785344": {
@@ -7623,6 +7693,13 @@
 "comments": 45,
 "shares": 2,
 "follower_dopo": 2
+},
+"g4": {
+"views": 1896,
+"reach": 1491,
+"comments": 45,
+"shares": 2,
+"follower_dopo": 2
 }
 },
 "17915122686310854": {
@@ -7639,6 +7716,13 @@
 "comments": 643,
 "shares": 17,
 "follower_dopo": 8
+},
+"g2": {
+"views": 13146,
+"reach": 9737,
+"comments": 648,
+"shares": 17,
+"follower_dopo": 8
 }
 },
 "18120358187278644": {
@@ -7646,6 +7730,13 @@
 "views": 3000,
 "reach": 2252,
 "comments": 260,
+"shares": 3,
+"follower_dopo": 6
+},
+"g1": {
+"views": 3455,
+"reach": 2580,
+"comments": 284,
 "shares": 3,
 "follower_dopo": 6
 }
@@ -7657,6 +7748,22 @@
 "comments": 0,
 "shares": 0,
 "follower_dopo": null
+},
+"g1": {
+"views": 976,
+"reach": 783,
+"comments": 4,
+"shares": 0,
+"follower_dopo": -3
+}
+},
+"18184626454431955": {
+"g0": {
+"views": 2616,
+"reach": 1877,
+"comments": 356,
+"shares": 2,
+"follower_dopo": 7
 }
 }
 }
