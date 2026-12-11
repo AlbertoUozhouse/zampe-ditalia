@@ -88,7 +88,6 @@
   "Napoli"
  ],
  "temi": [
-  "giorno",
   "aurora",
   "neon",
   "notte",
@@ -97,9 +96,10 @@
   "giorno",
   "notte",
   "aurora",
-  "neon"
+  "neon",
+  "notte"
  ],
- "variante_n": 81,
+ "variante_n": 82,
  "varianti": {
   "2026-11-01-1509-presidente": "voce-solita-48",
   "2026-11-01-1637-derby": "muto-solita-48",
@@ -181,7 +181,8 @@
   "2026-12-08-1309-partita": "voce-fissa-80",
   "2026-12-09-1312-partita": "voce-fissa-80",
   "2026-12-09-2112-serie": "voce-fissa-92",
-  "2026-12-10-1306-partita": "voce-fissa-80"
+  "2026-12-10-1306-partita": "voce-fissa-80",
+  "2026-12-11-1309-partita": "voce-fissa-80"
  },
  "seguono_prima": [
   "13_prvt._",
@@ -1017,7 +1018,7 @@
   "leonardo_socco": "2026-11-29",
   "lomba_.__": "2026-12-08",
   "memesgsuergiu": "2026-12-06",
-  "ambro.170": "2026-12-10",
+  "ambro.170": "2026-12-11",
   "its_francescaa._": "2026-12-10",
   "azzurra_pitzeri": "2026-11-28",
   "ludovico.15": "2026-12-01",
@@ -1032,10 +1033,13 @@
   "diego.fratarcangeli810": "2026-12-08",
   "louismattiamagari": "2026-12-09",
   "ottonello_dario121893": "2026-12-09",
-  "thejessica.lg": "2026-12-09",
+  "thejessica.lg": "2026-12-11",
   "angelo._pin": "2026-12-10",
   "boeroedoardo": "2026-12-10",
-  "ercaccia_andrea_": "2026-12-10"
+  "ercaccia_andrea_": "2026-12-10",
+  "edo_muru": "2026-12-11",
+  "fede_bianchi1": "2026-12-11",
+  "mattiagio3": "2026-12-11"
  },
  "serie_storia": [
   {
