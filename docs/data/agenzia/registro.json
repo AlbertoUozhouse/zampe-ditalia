@@ -1,14 +1,5 @@
 [
  {
-  "id": "2026-11-16-2331-serie",
-  "formato": "serie",
-  "modalita": "operativa",
-  "inizio": "2026-11-16T22:31:22+00:00",
-  "stato": "senza direttore",
-  "fine": "2026-11-16T22:35:27+00:00",
-  "scambi": 126
- },
- {
   "id": "crescita-2026-11-17",
   "formato": "crescita del giorno",
   "modalita": "operativa",
@@ -538,5 +529,14 @@
   "stato": "senza direttore",
   "fine": "2026-12-11T12:14:44+00:00",
   "scambi": 126
+ },
+ {
+  "id": "2026-12-12-1315-partita",
+  "formato": "partita",
+  "modalita": "operativa",
+  "inizio": "2026-12-12T12:15:35+00:00",
+  "stato": "corretto dalla squadra",
+  "fine": "2026-12-12T12:21:41+00:00",
+  "scambi": 128
  }
 ]
