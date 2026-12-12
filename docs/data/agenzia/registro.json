@@ -1,14 +1,5 @@
 [
  {
-  "id": "crescita-2026-11-17",
-  "formato": "crescita del giorno",
-  "modalita": "operativa",
-  "inizio": "2026-11-17T10:16:45+00:00",
-  "stato": "fatto",
-  "fine": "2026-11-17T10:17:00+00:00",
-  "scambi": 11
- },
- {
   "id": "innovazione-2026-11-17",
   "formato": "innovazione del giorno",
   "modalita": "operativa",
@@ -538,5 +529,14 @@
   "stato": "corretto dalla squadra",
   "fine": "2026-12-12T12:21:41+00:00",
   "scambi": 128
+ },
+ {
+  "id": "2026-12-12-2107-serie",
+  "formato": "serie",
+  "modalita": "operativa",
+  "inizio": "2026-12-12T20:07:11+00:00",
+  "stato": "senza direttore",
+  "fine": "2026-12-12T20:11:02+00:00",
+  "scambi": 126
  }
 ]
