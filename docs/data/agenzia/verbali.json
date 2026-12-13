@@ -1693,5 +1693,26 @@
   "esito": "1 follower in totale, 1.6 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (4) hanno una mediana di 0.6.",
   "riprovare": "Riprovare: apertura «mappa», gancio «Casella 5 del Calendario delle Zampe: chi c'è dentro?», chiusura «Domani si apre la casella 6: commenta oggi città e nome per esserci dentro.» (formato avvento).",
   "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+ },
+ {
+  "id": "18074914625785344",
+  "file": "2026-12-06-1304-partita",
+  "formato": "partita",
+  "uscita": "2026-12-06T12:11:25+00:00",
+  "follower": 2,
+  "reach_7g": 1552,
+  "follower_ogni_1000": 1.3,
+  "mediana_simili": 2.9,
+  "simili": 8,
+  "scelte": {
+   "formato": "partita",
+   "apertura": "mappa",
+   "voce": true,
+   "gancio": "Finale a San Siro: Inter zero, Genoa zero! Pareggio: un punto a testa.",
+   "chiusura": "Ogni commento è un gol: scrivi forza Juventus o forza Napoli, con città e nome del tuo cane. Si gioca fino a martedì alle dodici e trenta."
+  },
+  "esito": "2 follower in totale, 1.3 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (8) hanno una mediana di 2.9.",
+  "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
+  "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
  }
 ]
