@@ -505,6 +505,7 @@
 "17891314761685273",
 "17891328762485423",
 "17891473524685461",
+"17891636256623197",
 "17891713143618340",
 "17891808849619202",
 "17891812038623472",
@@ -16044,7 +16045,9 @@
 "18676150264042103",
 "18798213136033257"
 ],
-"risposte": [],
+"risposte": [
+1797139178.1837752
+],
 "bonus": {
 "thor_golden_life": "2026-10-26",
 "albertomarchesin": "2026-11-18",
@@ -33694,7 +33697,7 @@
 "stadio": "STADIO DI TORINO",
 "citta": "Torino",
 "gol": {
-"juventus": 96,
+"juventus": 97,
 "parma": 5
 },
 "marcatori": [
@@ -33798,7 +33801,8 @@
 "emanuele.nick10",
 "maria__pancari",
 "criss_b4lds",
-"antocciandrea"
+"antocciandrea",
+"davideemeloniii"
 ],
 "inizio": "2026-12-12T13:10+01:00",
 "fine": "2026-12-13T12:30+01:00"
@@ -37197,7 +37201,7 @@
 "sq": "bologna"
 },
 "davideemeloniii": {
-"g": 1,
+"g": 2,
 "sq": "juventus"
 },
 "corvinogemma": {
