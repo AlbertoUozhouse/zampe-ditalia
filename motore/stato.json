@@ -4792,6 +4792,7 @@
 "18023369573926899",
 "18023371754724052",
 "18023420444956494",
+"18023463887956233",
 "18023552357930934",
 "18023605586730942",
 "18023648366953767",
@@ -5051,6 +5052,7 @@
 "18031735178910806",
 "18031735661924429",
 "18031752395874828",
+"18031756241922574",
 "18031784363863413",
 "18031851290864508",
 "18031911077865652",
@@ -7285,6 +7287,7 @@
 "18100387460426731",
 "18100400591680272",
 "18100403345416200",
+"18100429976665470",
 "18100437350093097",
 "18100451129411255",
 "18100462043389324",
@@ -9106,6 +9109,7 @@
 "18115897958632026",
 "18115910585163767",
 "18115911976887850",
+"18115927733629007",
 "18115935866144618",
 "18115942148224240",
 "18115944395178224",
@@ -9122,6 +9126,7 @@
 "18116000978120688",
 "18116009270087072",
 "18116024774133612",
+"18116028233218992",
 "18116032184611673",
 "18116033069015330",
 "18116050417850104",
@@ -10381,6 +10386,7 @@
 "18122929846999266",
 "18122942695752116",
 "18122945062820106",
+"18122957807073539",
 "18122958685919614",
 "18122960009096846",
 "18122960599738577",
@@ -11010,6 +11016,7 @@
 "18129228013684609",
 "18129250069932116",
 "18129252500491669",
+"18129262810931568",
 "18129264616846701",
 "18129280118288648",
 "18129282883672064",
@@ -11805,6 +11812,7 @@
 "18134992966665992",
 "18135008050742136",
 "18135011467829532",
+"18135018886744327",
 "18135022129795497",
 "18135037573739732",
 "18135043816695801",
@@ -12524,6 +12532,7 @@
 "18144418906612899",
 "18144422473611718",
 "18144451195609273",
+"18144496636540780",
 "18144577915606659",
 "18144620047610794",
 "18144628864527211",
@@ -12951,6 +12960,7 @@
 "18154484710553029",
 "18154522324531098",
 "18154526305539827",
+"18154533730560942",
 "18154570372538601",
 "18154580206539679",
 "18154626037556316",
@@ -15295,6 +15305,7 @@
 "18453629134125714",
 "18453806266121680",
 "18453834214122186",
+"18453872833120276",
 "18453888805192537",
 "18453958789125051",
 "18453967195132872",
@@ -15993,6 +16004,7 @@
 "18653273203008986",
 "18653343169012872",
 "18653432281003602",
+"18653472052003487",
 "18653646751007739",
 "18653663476020218",
 "18653714044028372",
@@ -16063,12 +16075,12 @@
 "18798213136033257"
 ],
 "risposte": [
-1797158953.8852599,
-1797158954.7576768,
-1797158959.850013,
-1797158962.6885762,
-1797158965.4410477,
-1797158966.2128584
+1797163416.326407,
+1797163417.7484806,
+1797163418.4541857,
+1797163419.4062781,
+1797163421.2485745,
+1797163422.0310338
 ],
 "bonus": {
 "thor_golden_life": "2026-10-26",
@@ -18555,7 +18567,7 @@
 "dan_bon_12": "2026-12-12",
 "edosolar12": "2026-12-12",
 "alexanderbargnesi1": "2026-12-12",
-"il_fede_bose": "2026-12-12",
+"il_fede_bose": "2026-12-13",
 "bernabei.zoe": "2026-12-12",
 "lovi.riccardo_": "2026-12-12",
 "ci.nzia58": "2026-12-12",
@@ -21301,7 +21313,7 @@
 "hmb_nicole_32k": 20,
 "meneghelmarco230713": 5,
 "david398626": 5,
-"il_fede_bose": 10,
+"il_fede_bose": 20,
 "yurix_006": 10
 },
 "inviti_giorno": {
@@ -24510,7 +24522,8 @@
 "emanuele.nick10": "2026-12-12",
 "yurix_006": "2026-12-12",
 "ale0_364": "2026-12-12",
-"jacopo.rizzotti": "2026-12-12"
+"jacopo.rizzotti": "2026-12-12",
+"nidasionovak": "2026-12-13"
 },
 "boost_follow": true,
 "privati": [
@@ -33738,130 +33751,24 @@
 },
 "campionato": {
 "partita": {
-"giornata": 20,
+"giornata": 21,
 "a": "juventus",
-"b": "parma",
+"b": "lecce",
 "stadio": "STADIO DI TORINO",
 "citta": "Torino",
 "gol": {
-"juventus": 104,
-"parma": 7
+"juventus": 5,
+"lecce": 0
 },
 "marcatori": [
-"samuelearg21",
-"_emma_marrone_013",
-"tommaso_3732",
-"pe.ppe1980",
-"marco__florio",
-"domy_141113",
-"progame1214",
-"samuele.florio",
-"pacigoal11",
-"ene._bona",
-"sos_unoacaso08",
-"edosolar12",
-"lollo_.ca",
-"antonio3295898",
-"francy._.malta13",
-"chiarello.tommaso",
-"tursi942",
-"leonardo_bergonzini",
-"figliadaisyepapamike84",
-"lel.ecri",
-"angelo._pin",
-"ambro.170",
-"davide_pietricola",
-"scaglione_andree",
-"peppe.crispiniano_",
-"marco_frza_iandiorio",
-"antonjo.14",
-"alexanderbargnesi1",
-"elia_musettini",
-"pasqualegranchelli",
-"pie_tro720",
-"manu.vinti14",
-"72.gabryy",
-"cristian615579",
-"leonardoleone400392",
-"mattia.nic09",
-"amenta_paride",
-"lambentpeak3",
-"fabiolino290111",
-"valentinoboffetta",
-"meneghelmarco230713",
-"peppechiarella12",
-"daig.57",
-"g10rg10_14",
-"christian_peda",
-"privatissimo._.cuchii",
-"ale0_364",
-"__pietro__baratto__.12102011",
-"scivolettogiulio",
-"edoardo_cap",
-"dan_bon_12",
 "il_fede_bose",
-"bernabei.zoe",
-"__.samuelee.__24",
-"attilio.pepe_",
-"010_gabri_juventus",
-"fedex12360",
-"ale_depo__",
-"gabry.munari23",
-"jacopo.rizzotti",
-"_d_iego10",
-"212_bremer_",
-"mauro_dipilato",
-"_ngiole2",
-"ciccone_sandro15",
-"niccolo.bellini__",
-"zayd30_40",
-"giona_ema26",
-"lovi.riccardo_",
-"kevin.pagnotta",
-"franco7_0_9_1_4",
-"eduar_drojnita",
-"cosse_lie2",
-"aron30_10_2013",
-"niki_spiga",
-"andrry_messi",
-"ronnymennai",
-"andryp91",
-"tomma_abbo",
-"ric.mezzina",
-"__scarselli__",
-"angelaspadinopippa",
-"edogiambelluca",
-"aleeper_amici.26",
-"leonecaletti",
-"luca_silvestro2012",
-"david398626",
-"yurix_006",
-"giuseppe2780",
-"analisi_sulcalcio",
-"thomas013_1",
-"lucacolossi",
-"nicolas_galetto08",
-"alfonso_slv",
-"0.59massi",
-"patricpennoni",
-"tapha.gueye.7965",
-"emanuele.nick10",
-"maria__pancari",
-"criss_b4lds",
-"antocciandrea",
-"davideemeloniii",
-"_.alessandropagani._",
-"paolamaccarrone",
-"miceli6865",
-"loco_picci_6",
-"alessandrofederico90",
-"nidasionovak",
-"giacomo_vada",
-"er_chigno14",
-"lapobonu"
+"chessa.riccardo",
+"fraddy_er_dj",
+"_privvv.samuuuu_",
+"galottafilippo013"
 ],
-"inizio": "2026-12-12T13:10+01:00",
-"fine": "2026-12-13T12:30+01:00"
+"inizio": "2026-12-13T13:03+01:00",
+"fine": "2026-12-15T12:30+01:00"
 },
 "giocate": [
 {
@@ -34034,6 +33941,15 @@
 "gb": 5,
 "stadio": "STADIO DI TORINO",
 "fine": "2026-12-12T12:30+01:00"
+},
+{
+"giornata": 20,
+"a": "juventus",
+"b": "parma",
+"ga": 104,
+"gb": 7,
+"stadio": "STADIO DI TORINO",
+"fine": "2026-12-13T12:30+01:00"
 }
 ],
 "classifica": {
@@ -34101,13 +34017,13 @@
 "gs": 32
 },
 "juventus": {
-"pt": 21,
-"g": 8,
-"v": 7,
+"pt": 24,
+"g": 9,
+"v": 8,
 "n": 0,
 "p": 1,
-"gf": 493,
-"gs": 104
+"gf": 597,
+"gs": 111
 },
 "bologna": {
 "pt": 0,
@@ -34117,6 +34033,15 @@
 "p": 1,
 "gf": 5,
 "gs": 63
+},
+"parma": {
+"pt": 0,
+"g": 1,
+"v": 0,
+"n": 0,
+"p": 1,
+"gf": 7,
+"gs": 104
 }
 },
 "bomber": {
@@ -37353,7 +37278,7 @@
 "sq": "juventus"
 },
 "il_fede_bose": {
-"g": 1,
+"g": 2,
 "sq": "juventus"
 },
 "bernabei.zoe": {
@@ -37525,6 +37450,22 @@
 "sq": "juventus"
 },
 "lapobonu": {
+"g": 1,
+"sq": "juventus"
+},
+"chessa.riccardo": {
+"g": 1,
+"sq": "juventus"
+},
+"fraddy_er_dj": {
+"g": 1,
+"sq": "juventus"
+},
+"_privvv.samuuuu_": {
+"g": 1,
+"sq": "juventus"
+},
+"galottafilippo013": {
 "g": 1,
 "sq": "juventus"
 }
