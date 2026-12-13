@@ -1,14 +1,5 @@
 [
  {
-  "id": "innovazione-2026-11-17",
-  "formato": "innovazione del giorno",
-  "modalita": "operativa",
-  "inizio": "2026-11-17T10:17:00+00:00",
-  "stato": "fatto",
-  "fine": "2026-11-17T10:17:15+00:00",
-  "scambi": 19
- },
- {
   "id": "2026-11-17-1300-tifo",
   "formato": "tifo",
   "modalita": "operativa",
@@ -538,5 +529,14 @@
   "stato": "senza direttore",
   "fine": "2026-12-12T20:11:02+00:00",
   "scambi": 126
+ },
+ {
+  "id": "2026-12-13-1307-partita",
+  "formato": "partita",
+  "modalita": "operativa",
+  "inizio": "2026-12-13T12:07:34+00:00",
+  "stato": "corretto dalla squadra",
+  "fine": "2026-12-13T12:12:45+00:00",
+  "scambi": 128
  }
 ]
