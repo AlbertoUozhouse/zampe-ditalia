@@ -4525,6 +4525,7 @@
 "18005432018804463",
 "18005463861034527",
 "18005509778808162",
+"18005531364033538",
 "18005629820806652",
 "18005677649991678",
 "18005777709009811",
@@ -12173,6 +12174,7 @@
 "18133723495832344",
 "18133724404878924",
 "18133746626490023",
+"18133754329864433",
 "18133758640776560",
 "18133759900813080",
 "18133762174848139",
@@ -16774,6 +16776,7 @@
 "18654453031031271",
 "18654630205043709",
 "18654704536014187",
+"18654787180047323",
 "18654790531028802",
 "18654847204020665",
 "18654914134053544",
@@ -16852,7 +16855,8 @@
 "18798213136033257"
 ],
 "risposte": [
-1797278476.7781284
+1797287758.4608026,
+1797287761.0530944
 ],
 "bonus": {
 "thor_golden_life": "2026-10-26",
@@ -20705,8 +20709,11 @@
 "nicholas_zampatti": [
 "marcy_mrll19"
 ],
-"metaj861": [
-"leonardocoraggi"
+"cri_ing.6": [
+"andre.chiantia"
+],
+"leonardocoraggi": [
+"metaj861"
 ]
 },
 "premiati": [
@@ -20909,7 +20916,8 @@
 "francesc0_r007>fcjuveclub",
 "francesc0_r007>its_andre_34",
 "fc27seba>dadegiorgini",
-"my_name_is_giuseppegld>bruno84776"
+"my_name_is_giuseppegld>bruno84776",
+"leonardocoraggi>metaj861"
 ],
 "voti_oggi": {
 "claudio92890": "2026-10-27",
@@ -22152,8 +22160,9 @@
 "_n_b_1939": 10,
 "_univace_": 10,
 "samu_ebbasta28": 20,
-"leonardocoraggi": 20,
-"andre.chiantia": 20
+"leonardocoraggi": 33,
+"andre.chiantia": 20,
+"antichidolciditalia": 10
 },
 "inviti_giorno": {
 "2026-12-09": {
@@ -22166,6 +22175,9 @@
 },
 "2026-12-13": {
 "my_name_is_giuseppegld": 1
+},
+"2026-12-14": {
+"leonardocoraggi": 1
 }
 },
 "seguono": {
@@ -23133,7 +23145,8 @@
 "mattia.carminati11": "premiato",
 "samu_ebbasta28": "premiato",
 "leonardocoraggi": "premiato",
-"andre.chiantia": "premiato"
+"andre.chiantia": "premiato",
+"antichidolciditalia": "premiato"
 },
 "storie": [
 "9f34f4677f3c7e64",
@@ -27348,7 +27361,9 @@
 "fiocco"
 ]
 },
-"missioni_fatte": {},
+"missioni_fatte": {
+"leonardocoraggi": "2026-12-14"
+},
 "boost": {},
 "negozio_fatti": [
 "cs_live_a1tc9ajjoYH7gnBXqLG5RaSVBc8wSUixXOP2wB0w7uOhHAXVt0P7ArRQtJ",
@@ -27422,7 +27437,7 @@
 "2026-12-11": 2250,
 "2026-12-12": 2257,
 "2026-12-13": 2285,
-"2026-12-14": 2292
+"2026-12-14": 2293
 },
 "gioco_pappa": {
 "2026-W46": {
@@ -29540,6 +29555,10 @@
 [
 "2026-12-14T17:26+00:00",
 2292
+],
+[
+"2026-12-14T22:36+00:00",
+2293
 ]
 ],
 "coppa": {
@@ -31742,7 +31761,8 @@
 "Spello|PG": 2,
 "Cerignola|FG": 1,
 "Roma|RM": 1,
-"Riesi|CL": 2
+"Riesi|CL": 2,
+"Borgofranco d'Ivrea|TO": 2
 },
 "giocatori": {},
 "squadra": {},
@@ -31824,6 +31844,15 @@
 "t": "2026-12-14T17:08+00:00",
 "sorpasso": "Riesi|CL",
 "su": "Riomaggiore|SP",
+"punti": [
+2,
+0
+]
+},
+{
+"t": "2026-12-14T22:40+00:00",
+"sorpasso": "Borgofranco d'Ivrea|TO",
+"su": "Borgo Ticino|NO",
 "punti": [
 2,
 0
@@ -32403,6 +32432,10 @@
 {
 "k": "Riesi|CL",
 "t": "2026-12-14T17:08+00:00"
+},
+{
+"k": "Borgofranco d'Ivrea|TO",
+"t": "2026-12-14T22:40+00:00"
 }
 ],
 "staffette_log": [
@@ -32743,6 +32776,12 @@
 "amico": "bruno84776",
 "p": 1,
 "t": "2026-12-13T19:03+00:00"
+},
+{
+"chi": "leonardocoraggi",
+"amico": "metaj861",
+"p": 1,
+"t": "2026-12-14T22:35+00:00"
 }
 ],
 "gara_amici_albo": {
