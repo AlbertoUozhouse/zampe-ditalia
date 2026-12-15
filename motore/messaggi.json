@@ -1521,6 +1521,7 @@
 "98b21d33e4403fad",
 "98b2959c6f0ee102",
 "98ba64118d336200",
+"98d00f031d0e0727",
 "98f0b844545fa9ef",
 "98fbaea11838e774",
 "990ce2d2a47d9965",
@@ -1907,6 +1908,7 @@
 "c0c66eeffc51360e",
 "c0cc48e56d56e5e7",
 "c0d84b6ddcf27526",
+"c0debfcd2f023f35",
 "c0f3cbe03a8f2eda",
 "c1193435ab9109f9",
 "c152e71ab67458cd",
@@ -2351,6 +2353,7 @@
 "ec71fd8c3b327f8b",
 "ec7d7ebdb9bd0325",
 "ec85c16c6fae5621",
+"eca748412cfb3ebd",
 "ecd8d251ee31c8a9",
 "ecfc91e8a2e34cd1",
 "ed05825a0ccb4fc5",
@@ -2524,7 +2527,15 @@
 "ffd691c69733657e",
 "ffda5e1b67b21e46"
 ],
-"in_attesa": [],
+"in_attesa": [
+{
+"igsid": "1635209084591480",
+"url": [
+"https://zampeditalia.it/cartoline/99b0c4494fe18cd6.png"
+],
+"t": 1797357814.2192125
+}
+],
 "storie_v1": true,
 "grazie_v1": true,
 "storie_nostre": {
