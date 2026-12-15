@@ -5661,6 +5661,7 @@
 "18045365879832423",
 "18045395819645106",
 "18045505673842643",
+"18045528614641672",
 "18045656669827769",
 "18045754271684701",
 "18045758213841864",
@@ -15514,6 +15515,7 @@
 "18381413836214388",
 "18381498703300605",
 "18381823297238733",
+"18381957340214824",
 "18382347121241422",
 "18382357543241174",
 "18382366585214545",
@@ -16860,7 +16862,8 @@
 "18798213136033257"
 ],
 "risposte": [
-1797307641.7661564
+1797317967.7190554,
+1797317972.4803689
 ],
 "bonus": {
 "thor_golden_life": "2026-10-26",
@@ -19405,7 +19408,8 @@
 "lorii_aarlottii": "2026-12-14",
 "lorenzo_pischetola": "2026-12-14",
 "cerrato_mattia": "2026-12-14",
-"nicologulmini": "2026-12-15"
+"nicologulmini": "2026-12-15",
+"marchese.matte": "2026-12-15"
 },
 "media_letti": {},
 "pezzi": {
@@ -27312,10 +27316,11 @@
 "ab9dcfaf0ea629b1",
 "f7141d941409998e",
 "c94e6f17b6341db1",
-"8753cc6a109352ad"
+"8753cc6a109352ad",
+"051e78ee520388fb"
 ],
 "privati_ora": [
-1797298198.1314414
+1797317967.7190843
 ],
 "derby_premiati": [
 "2026-10-28NARM",
@@ -31762,7 +31767,7 @@
 "Nocera Inferiore|SA": 1,
 "Bologna|BO": 1,
 "Rimini|RN": 1,
-"Torino|TO": 2,
+"Torino|TO": 3,
 "Spello|PG": 2,
 "Cerignola|FG": 1,
 "Roma|RM": 1,
@@ -31966,6 +31971,16 @@
 ],
 "chiuse": 0,
 "log": []
+},
+"Torino|TO": {
+"u": [
+"marchese.matte"
+],
+"c": [
+"18045528614641672"
+],
+"chiuse": 0,
+"log": []
 }
 },
 "luci": [
@@ -31975,7 +31990,8 @@
 "lorii_aarlottii|animale|lorenzo",
 "lorenzo_pischetola|animale|aron",
 "cerrato_mattia|animale|minnie",
-"nicologulmini|animale|zeus"
+"nicologulmini|animale|zeus",
+"marchese.matte|animale|sole"
 ]
 },
 "gara_follower": [
@@ -34459,7 +34475,7 @@
 "stadio": "STADIO DI TORINO",
 "citta": "Torino",
 "gol": {
-"juventus": 227,
+"juventus": 229,
 "lecce": 17
 },
 "marcatori": [
@@ -34706,7 +34722,9 @@
 "leonardo_bergonzini",
 "flavio___22.___",
 "makkeoloizzo",
-"alligator.520041"
+"alligator.520041",
+"marchese.matte",
+"enniocultrera_2012"
 ],
 "inizio": "2026-12-13T13:03+01:00",
 "fine": "2026-12-15T12:30+01:00"
@@ -39027,6 +39045,14 @@
 "sq": "juventus"
 },
 "makkeoloizzo": {
+"g": 1,
+"sq": "juventus"
+},
+"marchese.matte": {
+"g": 1,
+"sq": "juventus"
+},
+"enniocultrera_2012": {
 "g": 1,
 "sq": "juventus"
 }
