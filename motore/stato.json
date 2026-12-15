@@ -13316,6 +13316,7 @@
 "18147937453717101",
 "18147941719611460",
 "18147967696603305",
+"18147979615521487",
 "18147993253528229",
 "18148003339611826",
 "18148009162603077",
@@ -16857,8 +16858,7 @@
 "18798213136033257"
 ],
 "risposte": [
-1797287758.4608026,
-1797287761.0530944
+1797298198.1314082
 ],
 "bonus": {
 "thor_golden_life": "2026-10-26",
@@ -19402,7 +19402,8 @@
 "andrea_landi2908": "2026-12-14",
 "lorii_aarlottii": "2026-12-14",
 "lorenzo_pischetola": "2026-12-14",
-"cerrato_mattia": "2026-12-14"
+"cerrato_mattia": "2026-12-14",
+"nicologulmini": "2026-12-15"
 },
 "media_letti": {},
 "pezzi": {
@@ -27307,11 +27308,11 @@
 "7ff5ffe959153950",
 "ab9dcfaf0ea629b1",
 "f7141d941409998e",
-"c94e6f17b6341db1"
+"c94e6f17b6341db1",
+"8753cc6a109352ad"
 ],
 "privati_ora": [
-1797258819.5452735,
-1797258830.380658
+1797298198.1314414
 ],
 "derby_premiati": [
 "2026-10-28NARM",
@@ -27363,9 +27364,7 @@
 "fiocco"
 ]
 },
-"missioni_fatte": {
-"leonardocoraggi": "2026-12-14"
-},
+"missioni_fatte": {},
 "boost": {},
 "negozio_fatti": [
 "cs_live_a1tc9ajjoYH7gnBXqLG5RaSVBc8wSUixXOP2wB0w7uOhHAXVt0P7ArRQtJ",
@@ -27439,7 +27438,8 @@
 "2026-12-11": 2250,
 "2026-12-12": 2257,
 "2026-12-13": 2285,
-"2026-12-14": 2293
+"2026-12-14": 2293,
+"2026-12-15": 2293
 },
 "gioco_pappa": {
 "2026-W46": {
@@ -31764,7 +31764,8 @@
 "Cerignola|FG": 1,
 "Roma|RM": 1,
 "Riesi|CL": 2,
-"Borgofranco d'Ivrea|TO": 2
+"Borgofranco d'Ivrea|TO": 2,
+"Biella|BI": 1
 },
 "giocatori": {},
 "squadra": {},
@@ -31859,6 +31860,15 @@
 2,
 0
 ]
+},
+{
+"t": "2026-12-15T01:29+00:00",
+"sorpasso": "Biella|BI",
+"su": "Bolzano|BZ",
+"punti": [
+1,
+0
+]
 }
 ],
 "chiuso": false,
@@ -31943,6 +31953,16 @@
 ],
 "chiuse": 0,
 "log": []
+},
+"Biella|BI": {
+"u": [
+"nicologulmini"
+],
+"c": [
+"18147979615521487"
+],
+"chiuse": 0,
+"log": []
 }
 },
 "luci": [
@@ -31951,7 +31971,8 @@
 "andrea_landi2908|animale|nuvola",
 "lorii_aarlottii|animale|lorenzo",
 "lorenzo_pischetola|animale|aron",
-"cerrato_mattia|animale|minnie"
+"cerrato_mattia|animale|minnie",
+"nicologulmini|animale|zeus"
 ]
 },
 "gara_follower": [
