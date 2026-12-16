@@ -2203,6 +2203,34 @@
    "a": "pubblicazione-1",
    "tipo": "nota",
    "testo": "Direttore video non collegato (gpt-5: errore 401): il reel esce con la revisione della sola squadra."
+  },
+  {
+   "t": "2026-12-16T18:25:12+00:00",
+   "da": "crescita-10",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Verbale dei 7 giorni: 6 follower in totale, 2.1 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (10) hanno una mediana di 2.4. Non riprovare così com'è: è sotto la mediana dei reel simili.",
+   "dati": {
+    "id": "18120358187278644",
+    "file": "2026-12-09-1312-partita",
+    "formato": "partita",
+    "uscita": "2026-12-09T12:20:05+00:00",
+    "follower": 6,
+    "reach_7g": 2823,
+    "follower_ogni_1000": 2.1,
+    "mediana_simili": 2.4,
+    "simili": 10,
+    "scelte": {
+     "formato": "partita",
+     "apertura": "mappa",
+     "voce": true,
+     "gancio": "Finale allo Stadio Di Torino: Juventus 210, Lazio ventisette! Tre punti al Juventus!",
+     "chiusura": "Ogni commento è un gol: scrivi forza Juventus o forza Genoa, con città e nome del tuo cane. Si gioca fino a domani alle dodici e trenta."
+    },
+    "esito": "6 follower in totale, 2.1 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (10) hanno una mediana di 2.4.",
+    "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
+    "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+   }
   }
  ],
  "versioni": [
