@@ -675,3 +675,9 @@ Dati: follower 2.179 il 1/12 e 2.179 il 5/12 (fermi da 5 giorni; +30/48 al giorn
 ## 2026-12-16 — verbale dei 7 giorni (automatico, motore/verbale.py)
 
 - 2026-12-09-1312-partita: 6 follower in totale, 2.1 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (10) hanno una mediana di 2.4. Non riprovare così com'è: è sotto la mediana dei reel simili.
+
+
+## 2026-12-17 — verbale dei 7 giorni (automatico, motore/verbale.py)
+
+- 2026-12-09-2112-serie: -3 follower in totale, -3.2 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (8) hanno una mediana di 3.0. Non riprovare così com'è: è sotto la mediana dei reel simili.
+- 2026-12-10-1306-partita: 7 follower in totale, 3.1 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (11) hanno una mediana di 2.1. Riprovare: apertura «mappa», gancio «Ieri allo Stadio Di Torino: Juventus 88, Genoa sette!», chiusura «Ogni commento è un gol: scrivi forza Juventus o forza Sampdoria, con città e nome del tuo cane. Si gioca fino a domani alle dodici e trenta.» (formato partita).

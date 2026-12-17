@@ -1756,5 +1756,47 @@
   "esito": "6 follower in totale, 2.1 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (10) hanno una mediana di 2.4.",
   "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
   "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+ },
+ {
+  "id": "18018756750002793",
+  "file": "2026-12-09-2112-serie",
+  "formato": "serie",
+  "uscita": "2026-12-09T20:21:38+00:00",
+  "follower": -3,
+  "reach_7g": 934,
+  "follower_ogni_1000": -3.2,
+  "mediana_simili": 3.0,
+  "simili": 8,
+  "scelte": {
+   "formato": "serie",
+   "apertura": "mappa",
+   "voce": true,
+   "gancio": "Ventidue giorni per trovare casa.",
+   "chiusura": "Nella prossima puntata, l'ultima: Paolino troverà casa? Scrivi CASA nei commenti."
+  },
+  "esito": "-3 follower in totale, -3.2 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (8) hanno una mediana di 3.0.",
+  "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
+  "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+ },
+ {
+  "id": "18184626454431955",
+  "file": "2026-12-10-1306-partita",
+  "formato": "partita",
+  "uscita": "2026-12-10T12:16:21+00:00",
+  "follower": 7,
+  "reach_7g": 2291,
+  "follower_ogni_1000": 3.1,
+  "mediana_simili": 2.1,
+  "simili": 11,
+  "scelte": {
+   "formato": "partita",
+   "apertura": "mappa",
+   "voce": true,
+   "gancio": "Ieri allo Stadio Di Torino: Juventus 88, Genoa sette!",
+   "chiusura": "Ogni commento è un gol: scrivi forza Juventus o forza Sampdoria, con città e nome del tuo cane. Si gioca fino a domani alle dodici e trenta."
+  },
+  "esito": "7 follower in totale, 3.1 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (11) hanno una mediana di 2.1.",
+  "riprovare": "Riprovare: apertura «mappa», gancio «Ieri allo Stadio Di Torino: Juventus 88, Genoa sette!», chiusura «Ogni commento è un gol: scrivi forza Juventus o forza Sampdoria, con città e nome del tuo cane. Si gioca fino a domani alle dodici e trenta.» (formato partita).",
+  "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
  }
 ]
