@@ -355,6 +355,7 @@
 "223bf3be9bcaba34",
 "22488fe9fc0e6f74",
 "225397d1c6f6e9ba",
+"229fc8aeb76c908b",
 "22bcf849d3ae2c21",
 "22cec862b215ab77",
 "22eb7ff2aad44125",
@@ -2533,11 +2534,19 @@
 "ffd691c69733657e",
 "ffda5e1b67b21e46"
 ],
-"in_attesa": [],
+"in_attesa": [
+{
+"storia": "cartoline/d3e927026d7f49b3.png",
+"url": [
+"https://zampeditalia.it/cartoline/d3e927026d7f49b3.png"
+],
+"t": 1797485292.6300738
+}
+],
 "storie_v1": true,
 "grazie_v1": true,
 "storie_nostre": {
-"2026-12-12": 1
+"2026-12-17": 1
 },
 "prenota_attesa": {},
 "foto_attesa": {}
