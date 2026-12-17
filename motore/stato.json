@@ -28036,7 +28036,7 @@
 "2026-12-14": 2293,
 "2026-12-15": 2302,
 "2026-12-16": 2312,
-"2026-12-17": 2313
+"2026-12-17": 2312
 },
 "gioco_pappa": {
 "2026-W46": {
@@ -30214,6 +30214,10 @@
 [
 "2026-12-16T23:56+00:00",
 2313
+],
+[
+"2026-12-17T12:00+00:00",
+2312
 ]
 ],
 "coppa": {
@@ -35532,61 +35536,18 @@
 },
 "campionato": {
 "partita": {
-"giornata": 23,
+"giornata": 24,
 "a": "juventus",
-"b": "atalanta",
+"b": "torino",
 "stadio": "STADIO DI TORINO",
 "citta": "Torino",
 "gol": {
-"juventus": 32,
-"atalanta": 10
+"juventus": 0,
+"torino": 0
 },
-"marcatori": [
-"sasy_fiorde",
-"ddioy_",
-"leoludo_21",
-"alessandro.nicotri",
-"ambro.170",
-"giosu_lannu",
-"bellocchi_giuseppe",
-"donatofranco98",
-"sandro_certo",
-"magri_i_n",
-"danilosanna._",
-"chinelli.michela",
-"maria__pancari",
-"analisi_sulcalcio",
-"christian_peda",
-"nicolo_ditomassi",
-"u_prvt_d_federic",
-"curioo08",
-"maxwelldonkor2014",
-"antonio_triunfo_14",
-"brunoo_santoroo",
-"joldano2",
-"alessia_calzini3848",
-"christian1102026",
-"marica_.17",
-"gicu_stahi",
-"alligator.520041",
-"fabiolino290111",
-"francesco20571",
-"vincenzo_410",
-"ni.colo8928",
-"leo_08.6",
-"vincenzomasssarellijr",
-"angelo._pin",
-"gabrielmazzotta24",
-"darrigo.francesco",
-"manu.bone4",
-"dimitrii.official",
-"antoniogerardovitucci13",
-"kimo_rokh",
-"edifficiletrovareloro",
-"anto712516"
-],
-"inizio": "2026-12-16T13:03+01:00",
-"fine": "2026-12-17T12:30+01:00"
+"marcatori": [],
+"inizio": "2026-12-17T13:00+01:00",
+"fine": "2026-12-18T12:30+01:00"
 },
 "giocate": [
 {
@@ -35786,6 +35747,15 @@
 "gb": 9,
 "stadio": "STADIO DI TORINO",
 "fine": "2026-12-16T12:30+01:00"
+},
+{
+"giornata": 23,
+"a": "juventus",
+"b": "atalanta",
+"ga": 32,
+"gb": 10,
+"stadio": "STADIO DI TORINO",
+"fine": "2026-12-17T12:30+01:00"
 }
 ],
 "classifica": {
@@ -35853,13 +35823,13 @@
 "gs": 32
 },
 "juventus": {
-"pt": 30,
-"g": 11,
-"v": 10,
+"pt": 33,
+"g": 12,
+"v": 11,
 "n": 0,
 "p": 1,
-"gf": 894,
-"gs": 137
+"gf": 926,
+"gs": 147
 },
 "bologna": {
 "pt": 0,
@@ -35896,6 +35866,15 @@
 "p": 1,
 "gf": 9,
 "gs": 68
+},
+"atalanta": {
+"pt": 0,
+"g": 1,
+"v": 0,
+"n": 0,
+"p": 1,
+"gf": 10,
+"gs": 32
 }
 },
 "bomber": {
