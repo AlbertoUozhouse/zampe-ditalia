@@ -11248,6 +11248,7 @@
 "18123073682095969",
 "18123083171054533",
 "18123087152076703",
+"18123098311949756",
 "18123104881947652",
 "18123109385279626",
 "18123113195061844",
@@ -13303,6 +13304,7 @@
 "18139653208767437",
 "18139681147636033",
 "18139691011628096",
+"18139705337508358",
 "18139715833581139",
 "18139719844778971",
 "18139741720736223",
@@ -17489,11 +17491,8 @@
 "18798213136033257"
 ],
 "risposte": [
-1797583356.9479089,
-1797583360.022395,
-1797583363.2283976,
-1797583364.3875027,
-1797583365.6513834
+1797593517.2400522,
+1797593518.3979094
 ],
 "bonus": {
 "thor_golden_life": "2026-10-26",
@@ -21390,6 +21389,9 @@
 ],
 "andrea.giambona2013": [
 "giovi.miraa_"
+],
+"pol_10093": [
+"luc5_10093"
 ]
 },
 "premiati": [
@@ -35765,71 +35767,18 @@
 },
 "campionato": {
 "partita": {
-"giornata": 24,
-"a": "juventus",
-"b": "torino",
-"stadio": "STADIO DI TORINO",
-"citta": "Torino",
+"giornata": 25,
+"a": "roma",
+"b": "bologna",
+"stadio": "STADIO OLIMPICO",
+"citta": "Roma",
 "gol": {
-"juventus": 41,
-"torino": 11
+"roma": 0,
+"bologna": 0
 },
-"marcatori": [
-"ambro.170",
-"leo_08.6",
-"lollo_franco.013",
-"magri_i_n",
-"alex_monticone89",
-"anto_sabbaaaa",
-"ciccio_1one",
-"22_.juri",
-"franc_front3r",
-"_andreino0512",
-"joey_jordison666_",
-"t_serzy08",
-"leo.nardo_012_",
-"nico10.20",
-"angelo._pin",
-"bikelife_ema98",
-"il_fede_bose",
-"cosse_lie2",
-"dimitrii.official",
-"pietrotutera",
-"ilprvt_dimirko",
-"diego.carpentieri",
-"angelo.pace17",
-"_lucaambrogioni_",
-"el_voltolina_99",
-"albachiara.iaiaa_",
-"pegs_012",
-"soccerpro1012",
-"leorub18",
-"leonardo_milanese_",
-"cri11gianotto",
-"danir_14_",
-"christian_peda",
-"alligator.520041",
-"yurix_006",
-"lore__fasa__13",
-"gicu_stahi",
-"vincenzocassatelli",
-"francex014",
-"matiacekrezi",
-"analisi_sulcalcio",
-"francy_tuosto",
-"daduzz_10051",
-"luigipirozzi98",
-"ni.colo8928",
-"_kristian.gravinese_",
-"liam_maselli15",
-"_fantojr_",
-"el_razzo_bomber",
-"alessandro.tolotta",
-"enea.mario09",
-"matte29785"
-],
-"inizio": "2026-12-17T13:00+01:00",
-"fine": "2026-12-18T12:30+01:00"
+"marcatori": [],
+"inizio": "2026-12-18T12:31+01:00",
+"fine": "2026-12-19T12:30+01:00"
 },
 "giocate": [
 {
@@ -36038,6 +35987,15 @@
 "gb": 10,
 "stadio": "STADIO DI TORINO",
 "fine": "2026-12-17T12:30+01:00"
+},
+{
+"giornata": 24,
+"a": "juventus",
+"b": "torino",
+"ga": 41,
+"gb": 11,
+"stadio": "STADIO DI TORINO",
+"fine": "2026-12-18T12:30+01:00"
 }
 ],
 "classifica": {
@@ -36105,13 +36063,13 @@
 "gs": 32
 },
 "juventus": {
-"pt": 33,
-"g": 12,
-"v": 11,
+"pt": 36,
+"g": 13,
+"v": 12,
 "n": 0,
 "p": 1,
-"gf": 926,
-"gs": 147
+"gf": 967,
+"gs": 158
 },
 "bologna": {
 "pt": 0,
@@ -36157,6 +36115,15 @@
 "p": 1,
 "gf": 10,
 "gs": 32
+},
+"torino": {
+"pt": 0,
+"g": 1,
+"v": 0,
+"n": 0,
+"p": 1,
+"gf": 11,
+"gs": 41
 }
 },
 "bomber": {
