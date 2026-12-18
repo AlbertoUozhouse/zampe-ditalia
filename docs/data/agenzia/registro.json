@@ -1,14 +1,5 @@
 [
  {
-  "id": "innovazione-2026-11-18",
-  "formato": "innovazione del giorno",
-  "modalita": "operativa",
-  "inizio": "2026-11-18T10:17:22+00:00",
-  "stato": "fatto",
-  "fine": "2026-11-18T10:17:37+00:00",
-  "scambi": 19
- },
- {
   "id": "2026-11-18-1316-partita",
   "formato": "partita",
   "modalita": "operativa",
@@ -537,6 +528,15 @@
   "inizio": "2026-12-17T12:06:52+00:00",
   "stato": "senza direttore",
   "fine": "2026-12-17T12:11:30+00:00",
+  "scambi": 126
+ },
+ {
+  "id": "2026-12-18-1312-partita",
+  "formato": "partita",
+  "modalita": "operativa",
+  "inizio": "2026-12-18T12:12:01+00:00",
+  "stato": "senza direttore",
+  "fine": "2026-12-18T12:16:08+00:00",
   "scambi": 126
  }
 ]
