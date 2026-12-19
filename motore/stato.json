@@ -13426,6 +13426,7 @@
 "18140980519635021",
 "18140993680636650",
 "18141001519723014",
+"18141012487639623",
 "18141017503618533",
 "18141032998649190",
 "18141053851554284",
@@ -17530,9 +17531,7 @@
 "18676150264042103",
 "18798213136033257"
 ],
-"risposte": [
-1797672217.5818508
-],
+"risposte": [],
 "bonus": {
 "thor_golden_life": "2026-10-26",
 "albertomarchesin": "2026-11-18",
@@ -35888,30 +35887,18 @@
 },
 "campionato": {
 "partita": {
-"giornata": 25,
+"giornata": 26,
 "a": "roma",
-"b": "bologna",
+"b": "lecce",
 "stadio": "STADIO OLIMPICO",
 "citta": "Roma",
 "gol": {
-"roma": 6,
-"bologna": 5
+"roma": 0,
+"lecce": 0
 },
-"marcatori": [
-"ambro.170",
-"cosse_lie2",
-"leo_08.6",
-"dimitrii.official",
-"tony.df11",
-"planetasroma",
-"ales.siomcm",
-"martinanas010",
-"cri_tedeschii_",
-"magri_i_n",
-"claudia192006"
-],
-"inizio": "2026-12-18T12:31+01:00",
-"fine": "2026-12-19T12:30+01:00"
+"marcatori": [],
+"inizio": "2026-12-19T12:57+01:00",
+"fine": "2026-12-20T12:30+01:00"
 },
 "giocate": [
 {
@@ -36129,6 +36116,15 @@
 "gb": 11,
 "stadio": "STADIO DI TORINO",
 "fine": "2026-12-18T12:30+01:00"
+},
+{
+"giornata": 25,
+"a": "roma",
+"b": "bologna",
+"ga": 6,
+"gb": 5,
+"stadio": "STADIO OLIMPICO",
+"fine": "2026-12-19T12:30+01:00"
 }
 ],
 "classifica": {
@@ -36151,13 +36147,13 @@
 "gs": 62
 },
 "roma": {
-"pt": 10,
-"g": 7,
-"v": 3,
+"pt": 13,
+"g": 8,
+"v": 4,
 "n": 1,
 "p": 3,
-"gf": 129,
-"gs": 107
+"gf": 135,
+"gs": 112
 },
 "lazio": {
 "pt": 1,
@@ -36206,12 +36202,12 @@
 },
 "bologna": {
 "pt": 0,
-"g": 1,
+"g": 2,
 "v": 0,
 "n": 0,
-"p": 1,
-"gf": 5,
-"gs": 63
+"p": 2,
+"gf": 10,
+"gs": 69
 },
 "parma": {
 "pt": 0,
