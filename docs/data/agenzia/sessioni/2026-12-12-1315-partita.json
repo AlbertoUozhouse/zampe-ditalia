@@ -2258,6 +2258,34 @@
    "a": "pubblicazione-1",
    "tipo": "nota",
    "testo": "Direttore video non collegato (gpt-4.1: errore 401): esce la versione corretta dalla squadra."
+  },
+  {
+   "t": "2026-12-19T13:38:30+00:00",
+   "da": "crescita-10",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Verbale dei 7 giorni: 3 follower in totale, 0.7 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (13) hanno una mediana di 2.1. Non riprovare così com'è: è sotto la mediana dei reel simili.",
+   "dati": {
+    "id": "18122398691469617",
+    "file": "2026-12-12-1315-partita",
+    "formato": "partita",
+    "uscita": "2026-12-12T12:24:44+00:00",
+    "follower": 3,
+    "reach_7g": 4368,
+    "follower_ogni_1000": 0.7,
+    "mediana_simili": 2.1,
+    "simili": 13,
+    "scelte": {
+     "formato": "partita",
+     "apertura": "mappa",
+     "voce": true,
+     "gancio": "Finale allo Stadio Di Torino: Juventus 63, Bologna cinque! Tre punti alla Juventus!",
+     "chiusura": "Ogni commento è un gol: scrivi forza Juventus o forza Parma, con città e nome del tuo cane. Si gioca fino a domani alle dodici e trenta."
+    },
+    "esito": "3 follower in totale, 0.7 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (13) hanno una mediana di 2.1.",
+    "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
+    "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+   }
   }
  ],
  "versioni": [
