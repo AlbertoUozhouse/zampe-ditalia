@@ -1,14 +1,5 @@
 [
  {
-  "id": "2026-11-18-2101-serie",
-  "formato": "serie",
-  "modalita": "operativa",
-  "inizio": "2026-11-18T20:01:41+00:00",
-  "stato": "senza direttore",
-  "fine": "2026-11-18T20:05:18+00:00",
-  "scambi": 127
- },
- {
   "id": "crescita-2026-11-19",
   "formato": "crescita del giorno",
   "modalita": "operativa",
@@ -537,6 +528,15 @@
   "inizio": "2026-12-19T12:16:17+00:00",
   "stato": "senza direttore",
   "fine": "2026-12-19T12:20:34+00:00",
+  "scambi": 126
+ },
+ {
+  "id": "2026-12-20-1311-partita",
+  "formato": "partita",
+  "modalita": "operativa",
+  "inizio": "2026-12-20T12:11:42+00:00",
+  "stato": "senza direttore",
+  "fine": "2026-12-20T12:15:34+00:00",
   "scambi": 126
  }
 ]
