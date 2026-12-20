@@ -1840,5 +1840,47 @@
   "esito": "3 follower in totale, 0.7 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (13) hanno una mediana di 2.1.",
   "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
   "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+ },
+ {
+  "id": "18112967963360089",
+  "file": "2026-12-12-2107-serie",
+  "formato": "serie",
+  "uscita": "2026-12-12T20:13:16+00:00",
+  "follower": 1,
+  "reach_7g": 1524,
+  "follower_ogni_1000": 0.7,
+  "mediana_simili": 3.0,
+  "simili": 9,
+  "scelte": {
+   "formato": "serie",
+   "apertura": "mappa",
+   "voce": true,
+   "gancio": "Ultima puntata. Paolino ha ancora ventuno giorni per trovare casa.",
+   "chiusura": "Fine. Ce l'ha fatta grazie ai vostri commenti. Seguici: la prossima storia la scegliete voi."
+  },
+  "esito": "1 follower in totale, 0.7 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (9) hanno una mediana di 3.0.",
+  "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
+  "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
+ },
+ {
+  "id": "18178473010457857",
+  "file": "2026-12-13-1307-partita",
+  "formato": "partita",
+  "uscita": "2026-12-13T12:15:10+00:00",
+  "follower": 7,
+  "reach_7g": 9878,
+  "follower_ogni_1000": 0.7,
+  "mediana_simili": 2.1,
+  "simili": 14,
+  "scelte": {
+   "formato": "partita",
+   "apertura": "mappa",
+   "voce": true,
+   "gancio": "Finale allo Stadio Di Torino: Juventus 104, Parma sette! Tre punti al Juventus!",
+   "chiusura": "Ogni commento è un gol: scrivi forza Juventus o forza Lecce, con città e nome del tuo cane. Si gioca fino a martedì alle dodici e trenta."
+  },
+  "esito": "7 follower in totale, 0.7 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (14) hanno una mediana di 2.1.",
+  "riprovare": "Non riprovare così com'è: è sotto la mediana dei reel simili.",
+  "dato": "follower arrivati dopo l'uscita fino al reel successivo (max 6 ore), su reach a 7 giorni; mediana dei reel organici dello stesso formato a 7 giorni"
  }
 ]
