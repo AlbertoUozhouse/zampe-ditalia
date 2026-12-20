@@ -23145,7 +23145,8 @@
 "giovi.miraa_": 35,
 "nik_lassotgiaa": 10,
 "francesco_gennaro_cuomo": 10,
-"sconosciuta_434_": 10
+"sconosciuta_434_": 10,
+"tony.df11": 20
 },
 "inviti_giorno": {
 "2026-12-13": {
@@ -28360,7 +28361,8 @@
 "2026-11-15BGBS",
 "2026-11-22TVVE",
 "2026-11-29BALE",
-"2026-12-06PACT"
+"2026-12-06PACT",
+"2026-12-13PDVI"
 ],
 "acquisti": {
 "nicolassctt|animale|artur": [
@@ -28401,6 +28403,15 @@
 ],
 "thejessica.lg|animale|franky": [
 "fiocco"
+],
+"leonardocoraggi|animale|brando": [
+"corona"
+],
+"my_name_is_giuseppegld|animale|masi": [
+"collare"
+],
+"sasy_fiorde|animale|marino": [
+"fiocco"
 ]
 },
 "missioni_fatte": {},
@@ -28424,7 +28435,8 @@
 "Emilia-Romagna": "its_dieghino|animale|susanna",
 "Piemonte": "fc27seba|animale|rosa",
 "Sicilia": "francesc0_r007|animale|angus",
-"Toscana": "thejessica.lg|animale|franky"
+"Toscana": "thejessica.lg|animale|franky",
+"Umbria": "leonardocoraggi|animale|brando"
 },
 "corsa": {
 "2026-W47": {
@@ -28495,11 +28507,11 @@
 "thejessica.lg": 526
 }
 },
-"elezione": "2026-12-13",
-"bello_sett": "2026-50",
+"elezione": "2026-12-20",
+"bello_sett": "2026-51",
 "piu_bello": {
 "id": "ema_gira09|animale|maya",
-"giorno": "2026-12-13"
+"giorno": "2026-12-20"
 },
 "follower_ore": [
 [
@@ -33248,7 +33260,7 @@
 ]
 }
 ],
-"chiuso": false,
+"chiuso": true,
 "prima": [],
 "quartiere": {
 "Ittiri|SS": {
@@ -34612,6 +34624,29 @@
 "premio": "fiocco",
 "n": "Franky",
 "c": "Pistoia"
+}
+],
+"2026-12-14": [
+{
+"u": "leonardocoraggi",
+"p": 1,
+"premio": "corona",
+"n": "Brando",
+"c": "Spello"
+},
+{
+"u": "my_name_is_giuseppegld",
+"p": 1,
+"premio": "collare",
+"n": "Masi",
+"c": "Visciano"
+},
+{
+"u": "sasy_fiorde",
+"p": 1,
+"premio": "fiocco",
+"n": "Marino",
+"c": "Roma"
 }
 ]
 },
@@ -36056,6 +36091,192 @@
 "pc": 0
 }
 ]
+},
+{
+"turno": 6,
+"fine": "2026-12-20",
+"vincitori": [
+{
+"c": "Roma|RM",
+"p": 9,
+"contro": "Napoli|NA",
+"pc": 2
+},
+{
+"c": "Torino|TO",
+"p": 9,
+"contro": "Milano|MI",
+"pc": 1
+},
+{
+"c": "Firenze|FI",
+"p": 3,
+"contro": "Cagliari|CA",
+"pc": 0
+},
+{
+"c": "Bari|BA",
+"p": 3,
+"contro": "Venezia|VE",
+"pc": 1
+},
+{
+"c": "Foggia|FG",
+"p": 3,
+"contro": "Lecce|LE",
+"pc": 0
+},
+{
+"c": "Nuoro|NU",
+"p": 3,
+"contro": "Oggiono|LC",
+"pc": 0
+},
+{
+"c": "Palermo|PA",
+"p": 2,
+"contro": "Brescia|BS",
+"pc": 0
+},
+{
+"c": "Spello|PG",
+"p": 2,
+"contro": "Stanghella|PD",
+"pc": 0
+},
+{
+"c": "Borgofranco d'Ivrea|TO",
+"p": 2,
+"contro": "Borgo Ticino|NO",
+"pc": 0
+},
+{
+"c": "Riesi|CL",
+"p": 2,
+"contro": "Riomaggiore|SP",
+"pc": 0
+},
+{
+"c": "Bologna|BO",
+"p": 1,
+"contro": "Bisceglie|BT",
+"pc": 0
+},
+{
+"c": "Livorno|LI",
+"p": 1,
+"contro": "Cosenza|CS",
+"pc": 0
+},
+{
+"c": "Vicenza|VI",
+"p": 1,
+"contro": "Trapani|TP",
+"pc": 0
+},
+{
+"c": "Taranto|TA",
+"p": 1,
+"contro": "Rezzato|BS",
+"pc": 0
+},
+{
+"c": "Asti|AT",
+"p": 1,
+"contro": "Trento|TN",
+"pc": 0
+},
+{
+"c": "Vercelli|VC",
+"p": 1,
+"contro": "Catanzaro|CZ",
+"pc": 0
+},
+{
+"c": "Carrara|MS",
+"p": 1,
+"contro": "Ferrara|FE",
+"pc": 0
+},
+{
+"c": "Biella|BI",
+"p": 1,
+"contro": "Bolzano|BZ",
+"pc": 0
+},
+{
+"c": "Monza|MB",
+"p": 1,
+"contro": "Notaresco|TE",
+"pc": 0
+},
+{
+"c": "Rimini|RN",
+"p": 1,
+"contro": "Rho|MI",
+"pc": 0
+},
+{
+"c": "Imola|BO",
+"p": 1,
+"contro": "Itri|LT",
+"pc": 0
+},
+{
+"c": "Vibo Valentia|VV",
+"p": 1,
+"contro": "Verbania|VB",
+"pc": 0
+},
+{
+"c": "Imperia|IM",
+"p": 1,
+"contro": "Guspini|SU",
+"pc": 0
+},
+{
+"c": "Cerignola|FG",
+"p": 1,
+"contro": "Certaldo|FI",
+"pc": 0
+},
+{
+"c": "Crema|CR",
+"p": 1,
+"contro": "Crispiano|TA",
+"pc": 0
+},
+{
+"c": "Ittiri|SS",
+"p": 1,
+"contro": "Istrana|TV",
+"pc": 0
+},
+{
+"c": "Nocera Inferiore|SA",
+"p": 1,
+"contro": "Niscemi|CL",
+"pc": 0
+},
+{
+"c": "Mazzarrone|CT",
+"p": 1,
+"contro": "Albenga|SV",
+"pc": 0
+},
+{
+"c": "Zoppola|PN",
+"p": 1,
+"contro": "Marzabotto|BO",
+"pc": 0
+},
+{
+"c": "Apice|BN",
+"p": 1,
+"contro": "Corvara in Badia|BZ",
+"pc": 0
+}
+]
 }
 ],
 "coppa_misure": [
@@ -36128,6 +36349,20 @@
 "staffette": 2,
 "staffette_quartiere": 2,
 "partecipanti_quartiere": 71
+},
+{
+"turno": 6,
+"inizio": "2026-12-14",
+"fine": "2026-12-20",
+"giocatori": 0,
+"tornano": 0,
+"piu_giorni": 0,
+"nuovi_da_instagram": 0,
+"punti": 62,
+"comuni": 33,
+"staffette": 2,
+"staffette_quartiere": 3,
+"partecipanti_quartiere": 46
 }
 ],
 "serie": {
@@ -41158,6 +41393,7 @@
 "Emilia-Romagna|f283c19b",
 "Piemonte|91cb7456",
 "Sicilia|dcd07511",
-"Toscana|b6e3a1f0"
+"Toscana|b6e3a1f0",
+"Umbria|13e93f8"
 ]
 }
