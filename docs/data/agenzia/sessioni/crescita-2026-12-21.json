@@ -1,0 +1,143 @@
+{
+ "id": "crescita-2026-12-21",
+ "formato": "crescita del giorno",
+ "modalita": "operativa",
+ "inizio": "2026-12-21T17:17:07+00:00",
+ "stato": "fatto",
+ "scambi": [
+  {
+   "t": "2026-12-21T17:17:07+00:00",
+   "da": "crescita-10",
+   "a": "crescita-1",
+   "tipo": "nota",
+   "testo": "Si parte dai numeri veri degli ultimi 12 reel organici e dai verbali dei 7 giorni."
+  },
+  {
+   "t": "2026-12-21T17:17:10+00:00",
+   "da": "crescita-2",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Gli ultimi 6 reel di formato partita (dal 15 al 20 dicembre) hanno raggiunto tra 1.358 e 6.773 account e portato da -3 a +7 follower, con un follower_ogni_1000 compreso tra -1.1 e +1.0. Nei verbali a 7 giorni il formato partita ha una mediana di 2.1–3.0 follower ogni 1.000 account raggiunti, quindi tutti i reel recenti sono sotto la mediana dei simili. La chiusura che chiede di commentare con citt",
+   "dati": {
+    "osservazione": "Gli ultimi 6 reel di formato partita (dal 15 al 20 dicembre) hanno raggiunto tra 1.358 e 6.773 account e portato da -3 a +7 follower, con un follower_ogni_1000 compreso tra -1.1 e +1.0. Nei verbali a 7 giorni il formato partita ha una mediana di 2.1–3.0 follower ogni 1.000 account raggiunti, quindi tutti i reel recenti sono sotto la mediana dei simili. La chiusura che chiede di commentare con città e cane ha generato molti commenti (fino a 817) ma pochi follower, quindi il commento non si traduce in iscrizioni. Il dato più chiaro è quello del 15 dicembre: 8.933 views e 6.773 account raggiunti con solo 7 follower, cioè 1.0 ogni 1.000.",
+    "proposta": "Provare un reel di formato serie o avvento, perché la serie del 9 dicembre (-3) e l'avvento del 5 dicembre (+1) sono le uniche varianti non partita della finestra, ma sono ancora sotto mediana e servono dati per decidere. Per il formato partita, sostituire la chiusura del commento con un invito che porti a seguire il profilo per una prossima cosa concreta (es. «Seguici: la prossima partita la commentiamo insieme»), senza chiedere solo di scrivere città e cane. Tenere la voce e l'apertura «mappa», che sono costanti in tutti i reel.",
+    "gancio": "Dalle casse della Juventus al prossimo turno: chi di voi c'è?"
+   }
+  },
+  {
+   "t": "2026-12-21T17:17:10+00:00",
+   "da": "crescita-3",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Dei 13 reel elencati, quelli partita con il gancio sul risultato e la chiusura «scrivi forza X» sono i più commentati (410, 518, 438, 817 commenti), ma il follower_ogni_1000 resta basso e in calo: da 3.0 (9 dic) a 0.6 (12 dic), 0.7 (13 dic), 1.0 (15 dic), con -1.1 il 17 dic. Il reel del 10 dic è quello che ha convertito meglio tra quelli partita (3.1 ogni 1.000 a 7 giorni, contro mediana simili 2.",
+   "dati": {
+    "osservazione": "Dei 13 reel elencati, quelli partita con il gancio sul risultato e la chiusura «scrivi forza X» sono i più commentati (410, 518, 438, 817 commenti), ma il follower_ogni_1000 resta basso e in calo: da 3.0 (9 dic) a 0.6 (12 dic), 0.7 (13 dic), 1.0 (15 dic), con -1.1 il 17 dic. Il reel del 10 dic è quello che ha convertito meglio tra quelli partita (3.1 ogni 1.000 a 7 giorni, contro mediana simili 2.1), mentre il 13 dic ha raggiunto 9.882 account ma solo 7 follower (0.7 ogni 1.000, mediana simili 2.1). Il reel serie del 9 dic ha perso 3 follower (-3.2 ogni 1.000) con 951 account raggiunti. Le partite più recenti (16-20 dic) hanno reach sotto i 2.300 e follower tra -1 e +1.",
+    "proposta": "Provare la formula che ha convertito meglio (apertura «mappa», gancio con il risultato, chiusura «scrivi forza X»), ma cambiando la call to action: chiedere di seguire per non perdere la prossima partita invece di chiedere commenti sulla squadra, perché i commenti alti non si traducono in follower. Tenere d'occhio il follower_ogni_1000 a 7 giorni, non le views.",
+    "gancio": "Finale allo Stadio Di Torino: Juventus 3, Lecce zero! Tre punti alla Juventus!"
+   }
+  },
+  {
+   "t": "2026-12-21T17:17:10+00:00",
+   "da": "crescita-4",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il formato partita con gancio «Finale allo Stadio Di Torino…» e chiusura «scrivi forza Juventus o forza X, con città e nome del tuo cane» genera molti commenti (410 e 518 nei due reel del 10 e 11 dicembre, 817 il 13 dicembre), ma la conversione in follower resta bassa: 7 ogni 1.000 account il 10 dicembre, 5 l'11, 3 il 12, 7 il 13. Tra i reel partita a 7 giorni, quelli del 10 e dell'11 dicembre son",
+   "dati": {
+    "osservazione": "Il formato partita con gancio «Finale allo Stadio Di Torino…» e chiusura «scrivi forza Juventus o forza X, con città e nome del tuo cane» genera molti commenti (410 e 518 nei due reel del 10 e 11 dicembre, 817 il 13 dicembre), ma la conversione in follower resta bassa: 7 ogni 1.000 account il 10 dicembre, 5 l'11, 3 il 12, 7 il 13. Tra i reel partita a 7 giorni, quelli del 10 e dell'11 dicembre sono sopra la mediana dei simili (2.1 e 2.4 ogni 1.000 account, mentre il 6 dicembre era a 1.3 contro una mediana di 2.9). Il reel serie del 9 dicembre ha perso 3 follower su 1.192 views (-3.2 ogni 1.000) e la mediana dei simili è 3.0. Dopo il 15 dicembre i reel partita con tifoserie di squadre di metà classifica o con chiusure ripetitive scendono sotto l'1 ogni 1.000 e alcuni chiudono in negativo (-1.1 il 17 dicembre).",
+    "proposta": "Riprovare il formato partita di maggior successo (10 e 11 dicembre) con apertura «mappa» e gancio sul risultato, ma cambiando la chiusura: invece di chiedere solo il tifo, chiedere un'azione che porti a seguire, per esempio «Seguici per la prossima partita e scrivi la tua squadra». Evitare le chiusure con squadre a caso e il tifo generico, che portano commenti ma pochi follower. Non sono disponibili dati sul costo o sulla qualità dei commenti, quindi la scelta va verificata sul rapporto follower/reach.",
+    "gancio": "Finale allo Stadio Di Torino: Juventus 66, Sampdoria ventidue! Tre punti al Juventus!"
+   }
+  },
+  {
+   "t": "2026-12-21T17:17:10+00:00",
+   "da": "crescita-5",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Le partite del formato «partita» con gancio «Finale allo Stadio…» e chiusura «Ogni commento è un gol…» hanno generato il maggior numero di commenti (410, 518, 438, 817) e reach (fino a 9.882), ma la conversione in follower è bassa: 0.6–1.7 ogni 1.000 account raggiunti. Nelle ultime tre settimane il trend è negativo: dal 15 dicembre, 6 reel partita su 6 hanno follower ogni 1.000 account pari a 0 o ",
+   "dati": {
+    "osservazione": "Le partite del formato «partita» con gancio «Finale allo Stadio…» e chiusura «Ogni commento è un gol…» hanno generato il maggior numero di commenti (410, 518, 438, 817) e reach (fino a 9.882), ma la conversione in follower è bassa: 0.6–1.7 ogni 1.000 account raggiunti. Nelle ultime tre settimane il trend è negativo: dal 15 dicembre, 6 reel partita su 6 hanno follower ogni 1.000 account pari a 0 o negativi, tranne il 15 dicembre (+1.0). Il reel del 9 dicembre (serie, -3 follower, -3.2 ogni 1.000) ha perso follower, con mediana dei simili a 3.0. Il verbale del 10 dicembre (partita, «Juventus 88, Genoa sette!») è l'unico con conversione sopra mediana (3.1 contro 2.1). Il dato per l'account è 2.308 follower.",
+    "proposta": "Riprovare la struttura del 10 dicembre (apertura «mappa», gancio «Ieri allo Stadio Di Torino: Juventus 88, Genoa sette!», chiusura con invito a scrivere squadra, città e nome del cane), ma con un risultato del giorno, non ripetuto dai reel precedenti. Evitare la serie, che ha portato perdite di follower, e non ripetere la chiusura generica «Ogni commento è un gol» usata da molte uscite successive al 15 dicembre, quando la conversione è crollata.",
+    "gancio": "Ieri allo Stadio Di Torino: Juventus 88, Genoa sette!"
+   }
+  },
+  {
+   "t": "2026-12-21T17:17:13+00:00",
+   "da": "crescita-6",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Gli ultimi 6 reel partita hanno reach tra 1.358 e 6.773 e follower_ogni_1000 tra -1.1 e +1.0: l'ultimo, con 8.933 views e 6.773 di reach, ha portato 7 follower (1.0 ogni 1.000). Il formato partita ha 2 reel sopra la mediana (+3.1 e +1.7 nei verbali 10 e 11 dic), ma i verbali a 7 giorni mostrano che i reel partita del 13 dic (0.7) e del 12 dic (0.7) sono sotto la mediana di 2.1. Il reel serie del 9",
+   "dati": {
+    "osservazione": "Gli ultimi 6 reel partita hanno reach tra 1.358 e 6.773 e follower_ogni_1000 tra -1.1 e +1.0: l'ultimo, con 8.933 views e 6.773 di reach, ha portato 7 follower (1.0 ogni 1.000). Il formato partita ha 2 reel sopra la mediana (+3.1 e +1.7 nei verbali 10 e 11 dic), ma i verbali a 7 giorni mostrano che i reel partita del 13 dic (0.7) e del 12 dic (0.7) sono sotto la mediana di 2.1. Il reel serie del 9 dic ha -3 follower su 934 reach (-3.2 ogni 1.000), sotto la mediana di 3.0, e quello dell'avvento ha 1.6 contro una mediana di 0.6. Il dato chiave: la chiusura con «scrivi forza X» genera commenti (fino a 817) ma la conversione in follower resta bassa e irregolare.",
+    "proposta": "Provare il formato partita con la stessa apertura su mappa, ma con una chiusura che chieda un solo gesto semplice (es. seguire per la prossima partita) invece di chiedere commenti con città e nome del cane, e tenere d'occhio se la conversione supera la mediana di 2.1. Evitare il formato serie con cliffhanger su una casa da trovare: il reel del 9 dic ha perso follower.",
+    "gancio": "Finale allo Stadio Di Torino: Juventus 104, Parma sette! Tre punti al Juventus! (riprendere il gancio del 13 dic, che ha raggiunto 9.882 di reach, cambiando solo la chiusura)"
+   }
+  },
+  {
+   "t": "2026-12-21T17:17:13+00:00",
+   "da": "crescita-7",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Il formato partita con apertura «mappa» e chiusura che chiede commenti con città e nome del cane ha generato commenti alti (410, 518, 817 nei reel del 10, 11 e 13 dicembre), ma la conversione in follower è calata: da 3.0 ogni 1.000 account raggiunti il 10 dicembre a 0.7 il 13 dicembre, con reach a 7 giorni di 9.878 e solo 7 nuovi follower. Dopo il 16 dicembre i reel partita scendono sotto 1 follow",
+   "dati": {
+    "osservazione": "Il formato partita con apertura «mappa» e chiusura che chiede commenti con città e nome del cane ha generato commenti alti (410, 518, 817 nei reel del 10, 11 e 13 dicembre), ma la conversione in follower è calata: da 3.0 ogni 1.000 account raggiunti il 10 dicembre a 0.7 il 13 dicembre, con reach a 7 giorni di 9.878 e solo 7 nuovi follower. Dopo il 16 dicembre i reel partita scendono sotto 1 follower ogni 1.000 e il 17 dicembre la cifra è negativa (-1.1). Il formato serie (-3.2 il 9 dicembre, 0.7 il 12 dicembre) non porta nuovi follower. Il dato più affidabile di tutti è il verbale del 10 dicembre: 7 follower, 3.1 ogni 1.000, sopra la mediana dei simili (2.1). I verbali indicano chiaramente che la richiesta di commentare con città e cane alimenta l'engagement ma non l'iscrizione.",
+    "proposta": "Riprendere l'apertura «mappa» e il gancio del reel del 10 dicembre, ma con una chiusura che non chieda solo di commentare: invitare a seguire il profilo per non perdere la prossima partita, e testare una variante in cui il commento non è obbligatorio per partecipare. Evitare la serie, che nei dati non porta follower.",
+    "gancio": "Ieri allo Stadio Di Torino: Juventus 88, Genoa sette!"
+   }
+  },
+  {
+   "t": "2026-12-21T17:17:14+00:00",
+   "da": "crescita-8",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Negli ultimi 6 reel partita (16-20 dic) i follower ogni 1.000 account raggiunti sono scesi a 1.0, 0.5, -1.1, 0.7, 0.0 e -0.7, contro il picco di 3.0 del 10 dic. Sempre con gancio e chiusura basati su «Juventus 88, Genoa sette»-style. Nel confronto a 7 giorni il reel del 10 dicembre (3.1 ogni 1.000, sopra la mediana 2.1 dei simili) è l'unico formato partita da riprendere; quelli del 6, 8, 9, 11, 12",
+   "dati": {
+    "osservazione": "Negli ultimi 6 reel partita (16-20 dic) i follower ogni 1.000 account raggiunti sono scesi a 1.0, 0.5, -1.1, 0.7, 0.0 e -0.7, contro il picco di 3.0 del 10 dic. Sempre con gancio e chiusura basati su «Juventus 88, Genoa sette»-style. Nel confronto a 7 giorni il reel del 10 dicembre (3.1 ogni 1.000, sopra la mediana 2.1 dei simili) è l'unico formato partita da riprendere; quelli del 6, 8, 9, 11, 12 e 13 dicembre sono sotto mediana (es. 13 dic: 0.7 contro 2.1). Il reel «avvento» del 5 dicembre ha 1.6 ogni 1.000 contro mediana 0.6. La serie del 9 dicembre ha -3.2 ogni 1.000 contro mediana 3.0.",
+    "proposta": "Riprovare la struttura del reel del 10 dicembre (partita, apertura mappa, gancio con il punteggio del giorno prima, chiusura con invito a commentare con squadra, città e cane), ma senza ripetere lo stesso punteggio di Genoa: variare solo il risultato reale, e rimettere la domanda o l'invito che ha generato più commenti. Evitare la chiusura con «forza» di squadre diverse ogni giorno, che sembra consumata e non porta follower. Per il formato avvento, una prova con il gancio della casella del giorno e chiusura con invito a commentare per entrare nel calendario.",
+    "gancio": "Ieri allo Stadio Di Torino: Juventus, il risultato reale, e una squadra che ti sfida."
+   }
+  },
+  {
+   "t": "2026-12-21T17:17:14+00:00",
+   "da": "crescita-9",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Sui reel a 7 giorni la mediana dei formati simili è bassa e i risultati oscillano molto: il partita del 10/12 (apertura mappa, gancio sul punteggio di ieri, chiusura con richiesta di commenti «forza Juventus o forza Sampdoria») ha portato 7 follower su 2.291 account raggiunti, 3.1 ogni 1.000, sopra la mediana di 2.1 dei 11 reel simili. Gli altri partita sono sotto mediana: il 6/12 1.3 contro 2.9, ",
+   "dati": {
+    "osservazione": "Sui reel a 7 giorni la mediana dei formati simili è bassa e i risultati oscillano molto: il partita del 10/12 (apertura mappa, gancio sul punteggio di ieri, chiusura con richiesta di commenti «forza Juventus o forza Sampdoria») ha portato 7 follower su 2.291 account raggiunti, 3.1 ogni 1.000, sopra la mediana di 2.1 dei 11 reel simili. Gli altri partita sono sotto mediana: il 6/12 1.3 contro 2.9, l'8/12 0.8 contro 2.6, il 12/12 0.7 contro 2.1. La serie del 9/12 ha perso 3 follower (-3.2 ogni 1.000, mediana 3.0). I commenti non sono stati un buon indicatore: il reel del 12/12 ha 438 commenti ma 3 follower, e il 13/12 ne ha 817 con 7 follower su 9.878 account raggiunti.",
+    "proposta": "Riprovare il gancio del 10/12 (punteggio di ieri con la squadra in primo piano) e la richiesta di commento con città e nome del cane, che ha funzionato meglio della media; testarlo su un partita e confrontare con la mediana di 2.1 a 7 giorni. Evitare la chiusura con «la prossima puntata» della serie, che ha perso follower.",
+    "gancio": "Ieri allo Stadio Di Torino: Juventus 88, Genoa sette!"
+   }
+  },
+  {
+   "t": "2026-12-21T17:17:17+00:00",
+   "da": "crescita-10",
+   "a": "crescita-1",
+   "tipo": "proposta",
+   "testo": "Nei 7 giorni i reel «partita» con gancio e chiusura del tipo «Finale allo Stadio Di Torino: Juventus X, Y!» e la chiusura «scrivi forza Juventus o forza ..., con città e nome del tuo cane» hanno reso meglio della mediana: il reel del 10 dicembre ha portato 7 follower (3.1 ogni 1.000 account raggiunti a 7 giorni contro una mediana di 2.1), quello dell'11 dicembre 5 (1.7 contro 2.4). Ma la tendenza ",
+   "dati": {
+    "osservazione": "Nei 7 giorni i reel «partita» con gancio e chiusura del tipo «Finale allo Stadio Di Torino: Juventus X, Y!» e la chiusura «scrivi forza Juventus o forza ..., con città e nome del tuo cane» hanno reso meglio della mediana: il reel del 10 dicembre ha portato 7 follower (3.1 ogni 1.000 account raggiunti a 7 giorni contro una mediana di 2.1), quello dell'11 dicembre 5 (1.7 contro 2.4). Ma la tendenza si è spenta: dal 12 dicembre in poi i reel partita scendono sotto la mediana (0.7, 0.7, -1.1 e 0.0 ogni 1.000) e negli ultimi sei reel la somma dei follower è negativa o nulla, mentre i commenti crollano da 438-817 a 29-170. Il formato «serie» del 9 dicembre ha perso 3 follower (-3.2 ogni 1.000 contro mediana 3.0). Nei dati le visualizzazioni a 7 giorni non sono sempre coerenti con i follower, quindi conviene leggere il rapporto follower/reach più che le views.",
+    "proposta": "Tornare al formato «partita» con apertura «mappa» e chiusura che chiede un commento con città e nome del cane, ma senza ripetere la stessa formula di risultato in ogni reel: il meccanismo dei commenti sembra essersi esaurito. Provare una variante con un invito diverso dal «forza squadra» (per esempio chiedere il nome del cane e la città in un'unica domanda) e confrontare follower ogni 1.000 account con la mediana dei reel partita. Evitare il formato «serie» finché non si chiarisce perché ha perso follower.",
+    "gancio": "Finale allo Stadio Di Torino: Juventus 104, Parma sette! Tre punti al Juventus!"
+   }
+  },
+  {
+   "t": "2026-12-21T17:17:19+00:00",
+   "da": "crescita-1",
+   "a": "direzione-1",
+   "tipo": "decisione",
+   "testo": "Per domani: gancio «Ieri allo Stadio Di Torino: Juventus 88, Genoa sette!», chiusura «Seguici e scrivi la tua città e il nome del tuo cane.». Dato: Reel del 10 dicembre: 7 follower su 2.291 account raggiunti (3.1 ogni 1.000 contro mediana 2.1), unico formato partita sopra mediana; reel 9 dicembre serie a -3 follower (-3.2 ogni 1.000) e reel 13 dicembre con 9.882 reach e solo 7 follower (0.7 ogni 1.000).",
+   "dati": {
+    "pubblico": "Tifosi della Juventus e appassionati di cani che non seguono ancora Zampe d'Italia, raggiunti dal formato partita con apertura mappa.",
+    "gancio": "Ieri allo Stadio Di Torino: Juventus 88, Genoa sette!",
+    "motivo_per_seguire": "Ogni partita commentata insieme con il tuo cane: la prossima la raccontiamo con te.",
+    "chiusura": "Seguici e scrivi la tua città e il nome del tuo cane.",
+    "da_riprovare": "La struttura del reel del 10 dicembre: apertura mappa, gancio con il risultato del giorno prima e chiusura che chiede città e cane, ma con il gesto di seguire al posto del solo commento.",
+    "da_evitare": "Il formato serie (9 dicembre, -3 follower) e la chiusura generica «scrivi forza X» ripetuta dopo il 15 dicembre, che genera commenti ma non iscrizioni.",
+    "dato": "Reel del 10 dicembre: 7 follower su 2.291 account raggiunti (3.1 ogni 1.000 contro mediana 2.1), unico formato partita sopra mediana; reel 9 dicembre serie a -3 follower (-3.2 ogni 1.000) e reel 13 dicembre con 9.882 reach e solo 7 follower (0.7 ogni 1.000)."
+   }
+  }
+ ],
+ "versioni": [],
+ "token_persone": 78773,
+ "fine": "2026-12-21T17:17:19+00:00"
+}
