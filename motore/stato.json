@@ -35739,31 +35739,18 @@
 },
 "campionato": {
 "partita": {
-"giornata": 27,
+"giornata": 28,
 "a": "roma",
-"b": "udinese",
+"b": "parma",
 "stadio": "STADIO OLIMPICO",
 "citta": "Roma",
 "gol": {
-"roma": 5,
-"udinese": 7
+"roma": 0,
+"parma": 0
 },
-"marcatori": [
-"kkkejehwhmm",
-"ambro.170",
-"leo_08.6",
-"angelo._pin",
-"dimitrii.official",
-"francesc0_r007",
-"amenta_paride",
-"daig.57",
-"____christian____10",
-"rubix_04_7tkd",
-"pietrogattuso_",
-"fabiii11_01"
-],
-"inizio": "2026-12-20T13:06+01:00",
-"fine": "2026-12-22T12:30+01:00"
+"marcatori": [],
+"inizio": "2026-12-22T13:08+01:00",
+"fine": "2026-12-23T12:30+01:00"
 },
 "giocate": [
 {
@@ -35999,6 +35986,15 @@
 "gb": 5,
 "stadio": "STADIO OLIMPICO",
 "fine": "2026-12-20T12:30+01:00"
+},
+{
+"giornata": 27,
+"a": "roma",
+"b": "udinese",
+"ga": 5,
+"gb": 7,
+"stadio": "STADIO OLIMPICO",
+"fine": "2026-12-22T12:30+01:00"
 }
 ],
 "classifica": {
@@ -36022,12 +36018,12 @@
 },
 "roma": {
 "pt": 16,
-"g": 9,
+"g": 10,
 "v": 5,
 "n": 1,
-"p": 3,
-"gf": 141,
-"gs": 117
+"p": 4,
+"gf": 146,
+"gs": 124
 },
 "lazio": {
 "pt": 1,
@@ -36102,13 +36098,13 @@
 "gs": 235
 },
 "udinese": {
-"pt": 0,
-"g": 1,
-"v": 0,
+"pt": 3,
+"g": 2,
+"v": 1,
 "n": 0,
 "p": 1,
-"gf": 9,
-"gs": 68
+"gf": 16,
+"gs": 73
 },
 "atalanta": {
 "pt": 0,
