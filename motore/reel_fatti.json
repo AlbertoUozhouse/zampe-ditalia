@@ -87,7 +87,6 @@
   "Napoli"
  ],
  "temi": [
-  "notte",
   "aurora",
   "neon",
   "tramonto",
@@ -96,9 +95,10 @@
   "neon",
   "notte",
   "tramonto",
-  "aurora"
+  "aurora",
+  "neon"
  ],
- "variante_n": 91,
+ "variante_n": 92,
  "varianti": {
   "2026-11-01-1509-presidente": "voce-solita-48",
   "2026-11-01-1637-derby": "muto-solita-48",
@@ -190,7 +190,8 @@
   "2026-12-17-1306-partita": "voce-fissa-80",
   "2026-12-18-1312-partita": "voce-fissa-80",
   "2026-12-19-1316-partita": "voce-fissa-80",
-  "2026-12-20-1311-partita": "voce-fissa-80"
+  "2026-12-20-1311-partita": "voce-fissa-80",
+  "2026-12-22-1313-partita": "voce-fissa-80"
  },
  "seguono_prima": [
   "13_prvt._",
@@ -1011,13 +1012,10 @@
  ],
  "intruso_n": 1,
  "taggati": {
-  "ciao_1237808": "2026-12-06",
   "lomba_.__": "2026-12-08",
-  "memesgsuergiu": "2026-12-06",
-  "ambro.170": "2026-12-20",
+  "ambro.170": "2026-12-22",
   "its_francescaa._": "2026-12-10",
   "marassi_17": "2026-12-09",
-  "my_name_is_giuseppegld": "2026-12-06",
   "azzuu_privato2": "2026-12-08",
   "diego.fratarcangeli810": "2026-12-08",
   "louismattiamagari": "2026-12-09",
@@ -1030,7 +1028,7 @@
   "fede_bianchi1": "2026-12-11",
   "mattiagio3": "2026-12-18",
   "dan_bon_12": "2026-12-12",
-  "groll185267": "2026-12-12",
+  "groll185267": "2026-12-22",
   "joele_bleve": "2026-12-12",
   "davide_balda3": "2026-12-19",
   "gius_estra": "2026-12-13",
@@ -1045,12 +1043,13 @@
   "antichidolciditalia": "2026-12-17",
   "nik_lassotgiaa": "2026-12-17",
   "sasy_fiorde": "2026-12-17",
-  "ludovico.15": "2026-12-20",
-  "sofia.sardella_8": "2026-12-20",
+  "ludovico.15": "2026-12-22",
+  "sofia.sardella_8": "2026-12-22",
   "andrea_71609": "2026-12-19",
   "m4tt30_2013": "2026-12-19",
   "moivalerio": "2026-12-19",
-  "elia666104": "2026-12-20"
+  "elia666104": "2026-12-22",
+  "dimitrii.official": "2026-12-22"
  },
  "serie_storia": [
   {
