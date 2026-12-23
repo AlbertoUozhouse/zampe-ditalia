@@ -4692,6 +4692,7 @@
 "18002830670825015",
 "18002897496033372",
 "18002950077109828",
+"18003002640100037",
 "18003022496820508",
 "18003026351808928",
 "18003032654796732",
@@ -6314,6 +6315,7 @@
 "18067451369513027",
 "18067583504636388",
 "18067591757518171",
+"18067662377531647",
 "18067760189782974",
 "18067799420789425",
 "18067811402655357",
@@ -35842,33 +35844,18 @@
 },
 "campionato": {
 "partita": {
-"giornata": 28,
+"giornata": 29,
 "a": "roma",
-"b": "parma",
+"b": "atalanta",
 "stadio": "STADIO OLIMPICO",
 "citta": "Roma",
 "gol": {
-"roma": 6,
-"parma": 8
+"roma": 0,
+"atalanta": 0
 },
-"marcatori": [
-"francesc0_r007",
-"amenta_paride",
-"kkkejehwhmm",
-"sofia.sardella_8",
-"ambro.170",
-"angelo._pin",
-"flavio___22.___",
-"leo_08.6",
-"cosse_lie2",
-"giovanni.guiducci__",
-"claudio.imperiale",
-"analisi_sulcalcio",
-"planetasroma",
-"jacobbe2026"
-],
-"inizio": "2026-12-22T13:08+01:00",
-"fine": "2026-12-23T12:30+01:00"
+"marcatori": [],
+"inizio": "2026-12-23T13:07+01:00",
+"fine": "2026-12-24T12:30+01:00"
 },
 "giocate": [
 {
@@ -36113,6 +36100,15 @@
 "gb": 7,
 "stadio": "STADIO OLIMPICO",
 "fine": "2026-12-22T12:30+01:00"
+},
+{
+"giornata": 28,
+"a": "roma",
+"b": "parma",
+"ga": 6,
+"gb": 8,
+"stadio": "STADIO OLIMPICO",
+"fine": "2026-12-23T12:30+01:00"
 }
 ],
 "classifica": {
@@ -36136,12 +36132,12 @@
 },
 "roma": {
 "pt": 16,
-"g": 10,
+"g": 11,
 "v": 5,
 "n": 1,
-"p": 4,
-"gf": 146,
-"gs": 124
+"p": 5,
+"gf": 152,
+"gs": 132
 },
 "lazio": {
 "pt": 1,
@@ -36198,13 +36194,13 @@
 "gs": 69
 },
 "parma": {
-"pt": 0,
-"g": 1,
-"v": 0,
+"pt": 3,
+"g": 2,
+"v": 1,
 "n": 0,
 "p": 1,
-"gf": 7,
-"gs": 104
+"gf": 15,
+"gs": 110
 },
 "lecce": {
 "pt": 0,
