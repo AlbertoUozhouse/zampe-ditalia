@@ -87,7 +87,6 @@
   "Napoli"
  ],
  "temi": [
-  "neon",
   "tramonto",
   "notte",
   "giorno",
@@ -96,9 +95,10 @@
   "tramonto",
   "aurora",
   "neon",
-  "giorno"
+  "giorno",
+  "aurora"
  ],
- "variante_n": 93,
+ "variante_n": 94,
  "varianti": {
   "2026-11-01-1509-presidente": "voce-solita-48",
   "2026-11-01-1637-derby": "muto-solita-48",
@@ -192,7 +192,8 @@
   "2026-12-19-1316-partita": "voce-fissa-80",
   "2026-12-20-1311-partita": "voce-fissa-80",
   "2026-12-22-1313-partita": "voce-fissa-80",
-  "2026-12-23-1311-partita": "voce-fissa-80"
+  "2026-12-23-1311-partita": "voce-fissa-80",
+  "2026-12-24-1311-partita": "voce-fissa-80"
  },
  "seguono_prima": [
   "13_prvt._",
@@ -1013,11 +1014,8 @@
  ],
  "intruso_n": 1,
  "taggati": {
-  "ambro.170": "2026-12-23",
+  "ambro.170": "2026-12-24",
   "its_francescaa._": "2026-12-10",
-  "marassi_17": "2026-12-09",
-  "louismattiamagari": "2026-12-09",
-  "ottonello_dario121893": "2026-12-09",
   "thejessica.lg": "2026-12-11",
   "angelo._pin": "2026-12-10",
   "boeroedoardo": "2026-12-10",
@@ -1038,11 +1036,11 @@
   "chry_guerra": "2026-12-18",
   "delka_11": "2026-12-23",
   "magri_i_n": "2026-12-18",
-  "antichidolciditalia": "2026-12-17",
+  "antichidolciditalia": "2026-12-24",
   "nik_lassotgiaa": "2026-12-17",
   "sasy_fiorde": "2026-12-17",
-  "ludovico.15": "2026-12-22",
-  "sofia.sardella_8": "2026-12-22",
+  "ludovico.15": "2026-12-24",
+  "sofia.sardella_8": "2026-12-24",
   "andrea_71609": "2026-12-23",
   "m4tt30_2013": "2026-12-19",
   "moivalerio": "2026-12-23",
