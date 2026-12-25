@@ -3325,6 +3325,7 @@
 "17964599172330171",
 "17964609363258762",
 "17964626375996717",
+"17964641010016247",
 "17964644421215880",
 "17964705129239751",
 "17964727536207324",
@@ -4568,6 +4569,7 @@
 "17998445118133306",
 "17998460982048777",
 "17998469127041248",
+"17998475613027094",
 "17998546818035840",
 "17998550586048271",
 "17998552521040728",
@@ -5262,6 +5264,7 @@
 "18021193037947829",
 "18021233585967033",
 "18021280709751115",
+"18021286736750665",
 "18021286955731435",
 "18021300203734905",
 "18021329081972730",
@@ -9723,6 +9726,7 @@
 "18113416478182765",
 "18113417351331309",
 "18113432954249844",
+"18113439562953832",
 "18113441665922971",
 "18113443523345163",
 "18113444954266141",
@@ -18088,9 +18092,7 @@
 "18798213136033257"
 ],
 "risposte": [
-1798190594.1262164,
-1798190597.0916934,
-1798190599.6490588
+1798200108.0930493
 ],
 "bonus": {
 "thor_golden_life": "2026-10-26",
@@ -28829,7 +28831,7 @@
 "2026-12-22": 2308,
 "2026-12-23": 2310,
 "2026-12-24": 2313,
-"2026-12-25": 2313
+"2026-12-25": 2314
 },
 "gioco_pappa": {
 "2026-W46": {
@@ -31131,6 +31133,10 @@
 [
 "2026-12-25T06:49+00:00",
 2313
+],
+[
+"2026-12-25T12:01+00:00",
+2314
 ]
 ],
 "coppa": {
@@ -36209,66 +36215,18 @@
 },
 "campionato": {
 "partita": {
-"giornata": 30,
-"a": "roma",
-"b": "torino",
-"stadio": "STADIO OLIMPICO",
-"citta": "Roma",
+"giornata": 31,
+"a": "inter",
+"b": "sampdoria",
+"stadio": "SAN SIRO",
+"citta": "Milano",
 "gol": {
-"roma": 36,
-"torino": 11
+"inter": 0,
+"sampdoria": 0
 },
-"marcatori": [
-"planetasroma",
-"meneghelmarco230713",
-"mattiapro29",
-"cosse_lie2",
-"ambro.170",
-"francesc0_r007",
-"kkkejehwhmm",
-"rubix_04_7tkd",
-"lezzidominictkd",
-"leohrytskevich",
-"bosetti012",
-"leonidabestvolleyballplayer",
-"gabbo_the_bestn1",
-"officialcriceto",
-"christian_marfella014",
-"francescoiannozzi",
-"manuxoo_09",
-"giacomocostamagna",
-"sofia.sardella_8",
-"ilveroenguss",
-"marcello_la_greca_",
-"fedex12360",
-"cirode7915",
-"elvis.paoluccii",
-"lorenzopiangatelli",
-"bianchoni234",
-"vitto_don12",
-"manuelciaglia",
-"miagiovannelli",
-"ma.ttia1789",
-"andre_russo.13",
-"cipolletta.xvi_vv_mmxii",
-"emanuele_2219",
-"sacchi.christian",
-"mat_sntn",
-"gabrielforcina",
-"lip_filo",
-"3r_d4mians",
-"andam00092",
-"franchinoerbandito",
-"mikhailranda",
-"paolo.riolo_",
-"fede_landini_",
-"step152009",
-"jacopolibroia",
-"fedee_mazz",
-"nicolas_ebics"
-],
-"inizio": "2026-12-24T12:36+01:00",
-"fine": "2026-12-25T12:30+01:00"
+"marcatori": [],
+"inizio": "2026-12-25T13:01+01:00",
+"fine": "2026-12-26T12:30+01:00"
 },
 "giocate": [
 {
@@ -36531,6 +36489,15 @@
 "gb": 4,
 "stadio": "STADIO OLIMPICO",
 "fine": "2026-12-24T12:30+01:00"
+},
+{
+"giornata": 30,
+"a": "roma",
+"b": "torino",
+"ga": 36,
+"gb": 11,
+"stadio": "STADIO OLIMPICO",
+"fine": "2026-12-25T12:30+01:00"
 }
 ],
 "classifica": {
@@ -36553,13 +36520,13 @@
 "gs": 62
 },
 "roma": {
-"pt": 19,
-"g": 12,
-"v": 6,
+"pt": 22,
+"g": 13,
+"v": 7,
 "n": 1,
 "p": 5,
-"gf": 166,
-"gs": 136
+"gf": 202,
+"gs": 147
 },
 "lazio": {
 "pt": 1,
@@ -36653,12 +36620,12 @@
 },
 "torino": {
 "pt": 0,
-"g": 1,
+"g": 2,
 "v": 0,
 "n": 0,
-"p": 1,
-"gf": 11,
-"gs": 41
+"p": 2,
+"gf": 22,
+"gs": 77
 }
 },
 "bomber": {
