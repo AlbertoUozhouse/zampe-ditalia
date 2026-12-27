@@ -315,6 +315,7 @@
 "1db2d8a66cf7c5d2",
 "1dcf113c94671142",
 "1df1f57d33a3e957",
+"1df730889124efc4",
 "1e182931e7f4e8e8",
 "1e877b00f446077a",
 "1eb26ae45807a467",
@@ -2549,7 +2550,22 @@
 "ffd691c69733657e",
 "ffda5e1b67b21e46"
 ],
-"in_attesa": [],
+"in_attesa": [
+{
+"storia": "cartoline/91754ecfdcae49b1.png",
+"url": [
+"https://zampeditalia.it/cartoline/91754ecfdcae49b1.png"
+],
+"t": 1798405715.4444492
+},
+{
+"storia": "cartoline/cd2436faa265c517.png",
+"url": [
+"https://zampeditalia.it/cartoline/cd2436faa265c517.png"
+],
+"t": 1798405716.4856195
+}
+],
 "storie_v1": true,
 "grazie_v1": true,
 "storie_nostre": {
