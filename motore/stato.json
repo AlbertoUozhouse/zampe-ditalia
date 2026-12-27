@@ -36401,36 +36401,18 @@
 },
 "campionato": {
 "partita": {
-"giornata": 32,
+"giornata": 33,
 "a": "inter",
-"b": "bologna",
+"b": "udinese",
 "stadio": "SAN SIRO",
 "citta": "Milano",
 "gol": {
-"inter": 4,
-"bologna": 13
+"inter": 0,
+"udinese": 0
 },
-"marcatori": [
-"kkkejehwhmm",
-"christian_peda",
-"angelo._pin",
-"ambro.170",
-"meneghelmarco230713",
-"amenta_paride",
-"vito_giardina80",
-"francesc0_r007",
-"cosse_lie2",
-"lezzidominictkd",
-"magri_i_n",
-"_lagor1o.4lan_",
-"ultras_inter_9_marzo_1908",
-"its_dieghino",
-"luigi.bertacin",
-"basile_christian014",
-"tommi_maria14"
-],
-"inizio": "2026-12-26T13:07+01:00",
-"fine": "2026-12-27T12:30+01:00"
+"marcatori": [],
+"inizio": "2026-12-27T13:01+01:00",
+"fine": "2026-12-29T12:30+01:00"
 },
 "giocate": [
 {
@@ -36711,17 +36693,26 @@
 "gb": 0,
 "stadio": "SAN SIRO",
 "fine": "2026-12-26T12:30+01:00"
+},
+{
+"giornata": 32,
+"a": "inter",
+"b": "bologna",
+"ga": 4,
+"gb": 13,
+"stadio": "SAN SIRO",
+"fine": "2026-12-27T12:30+01:00"
 }
 ],
 "classifica": {
 "inter": {
 "pt": 13,
-"g": 7,
+"g": 8,
 "v": 3,
 "n": 4,
-"p": 0,
-"gf": 57,
-"gs": 47
+"p": 1,
+"gf": 61,
+"gs": 60
 },
 "milan": {
 "pt": 0,
@@ -36787,13 +36778,13 @@
 "gs": 158
 },
 "bologna": {
-"pt": 0,
-"g": 2,
-"v": 0,
+"pt": 3,
+"g": 3,
+"v": 1,
 "n": 0,
 "p": 2,
-"gf": 10,
-"gs": 69
+"gf": 23,
+"gs": 73
 },
 "parma": {
 "pt": 3,
