@@ -4802,6 +4802,7 @@
 "18002447829009021",
 "18002464428032533",
 "18002475960034478",
+"18002498778020239",
 "18002521119042970",
 "18002525712105921",
 "18002549457033771",
@@ -4944,6 +4945,7 @@
 "18007744760793580",
 "18007850736001232",
 "18007869983789312",
+"18007900431042779",
 "18007913103035222",
 "18007953966006539",
 "18008013888046470",
@@ -10072,6 +10074,7 @@
 "18114838964139266",
 "18114839786164162",
 "18114842291163835",
+"18114846845250253",
 "18114848258124973",
 "18114848462121716",
 "18114856157616745",
@@ -13315,6 +13318,7 @@
 "18135011467829532",
 "18135018886744327",
 "18135022129795497",
+"18135023596968442",
 "18135037573739732",
 "18135043816695801",
 "18135044239663327",
@@ -17269,6 +17273,7 @@
 "18441651424197259",
 "18441673513178639",
 "18441790222195052",
+"18441840508199579",
 "18441940822195561",
 "18442189066197800",
 "18442344670151044",
@@ -18266,10 +18271,7 @@
 "18798213136033257"
 ],
 "risposte": [
-1798396176.0614817,
-1798396179.7422836,
-1798396189.3924444,
-1798396190.9276145
+1798405442.8245294
 ],
 "bonus": {
 "thor_golden_life": "2026-10-26",
@@ -23667,7 +23669,8 @@
 "tony.df11": 20,
 "fedee_mazz": 10,
 "alessio_.013._": 10,
-"cosse_lie2": 47
+"cosse_lie2": 47,
+"ionut2892_hal_": 10
 },
 "inviti_giorno": {
 "2026-12-27": {
@@ -24648,7 +24651,8 @@
 "giovi.miraa_": "premiato",
 "nik_lassotgiaa": "premiato",
 "sconosciuta_434_": "premiato",
-"alessio_.013._": "premiato"
+"alessio_.013._": "premiato",
+"ionut2892_hal_": "premiato"
 },
 "storie": [
 "9f34f4677f3c7e64",
@@ -28898,7 +28902,8 @@
 "2026-11-22TVVE",
 "2026-11-29BALE",
 "2026-12-06PACT",
-"2026-12-13PDVI"
+"2026-12-13PDVI",
+"2026-12-20FISI"
 ],
 "acquisti": {
 "nicolassctt|animale|artur": [
@@ -28951,6 +28956,9 @@
 ],
 "emma_finessi|animale|zeus": [
 "corona"
+],
+"cosse_lie2|animale|maya": [
+"corona"
 ]
 },
 "missioni_fatte": {
@@ -28980,7 +28988,8 @@
 "Piemonte": "fc27seba|animale|rosa",
 "Sicilia": "francesc0_r007|animale|angus",
 "Toscana": "thejessica.lg|animale|franky",
-"Umbria": "leonardocoraggi|animale|brando"
+"Umbria": "leonardocoraggi|animale|brando",
+"Calabria": "cosse_lie2|animale|maya"
 },
 "corsa": {
 "2026-W47": {
@@ -29058,11 +29067,11 @@
 "thejessica.lg": 526
 }
 },
-"elezione": "2026-12-20",
-"bello_sett": "2026-51",
+"elezione": "2026-12-27",
+"bello_sett": "2026-52",
 "piu_bello": {
-"id": "ema_gira09|animale|maya",
-"giorno": "2026-12-20"
+"id": "emma_finessi|animale|zeus",
+"giorno": "2026-12-27"
 },
 "follower_ore": [
 [
@@ -33673,7 +33682,7 @@
 ]
 }
 ],
-"chiuso": false,
+"chiuso": true,
 "prima": [],
 "quartiere": {
 "Milano|MI": {
@@ -34329,6 +34338,10 @@
 {
 "k": "Roma|RM",
 "t": "2026-12-25T17:39+00:00"
+},
+{
+"k": "Chioggia|VE",
+"t": "2026-12-27T21:04+00:00"
 }
 ],
 "staffette_log": [
@@ -34783,6 +34796,15 @@
 "premio": "fiocco",
 "n": "Marino",
 "c": "Roma"
+}
+],
+"2026-12-21": [
+{
+"u": "cosse_lie2",
+"p": 2,
+"premio": "corona",
+"n": "Maya",
+"c": "Reggio di Calabria"
 }
 ]
 },
@@ -36413,6 +36435,66 @@
 "pc": 0
 }
 ]
+},
+{
+"turno": 7,
+"fine": "2026-12-27",
+"vincitori": [
+{
+"c": "Roma|RM",
+"p": 7,
+"contro": "Napoli|NA",
+"pc": 0
+},
+{
+"c": "Torino|TO",
+"p": 1,
+"contro": "Milano|MI",
+"pc": 1
+},
+{
+"c": "Milano|MI",
+"p": 1,
+"contro": "Torino|TO",
+"pc": 1
+},
+{
+"c": "Brescia|BS",
+"p": 1,
+"contro": "Palermo|PA",
+"pc": 0
+},
+{
+"c": "Reggio di Calabria|RC",
+"p": 1,
+"contro": "Livorno|LI",
+"pc": 0
+},
+{
+"c": "Chioggia|VE",
+"p": 1,
+"contro": "Cremona|CR",
+"pc": 0
+},
+{
+"c": "Arezzo|AR",
+"p": 1,
+"contro": "Arese|MI",
+"pc": 0
+},
+{
+"c": "Palazzo San Gervasio|PZ",
+"p": 1,
+"contro": "Palagiano|TA",
+"pc": 0
+},
+{
+"c": "Città della Pieve|PG",
+"p": 1,
+"contro": "Zoppola|PN",
+"pc": 0
+}
+]
 }
 ],
 "coppa_misure": [
@@ -36499,6 +36581,20 @@
 "staffette": 2,
 "staffette_quartiere": 3,
 "partecipanti_quartiere": 46
+},
+{
+"turno": 7,
+"inizio": "2026-12-21",
+"fine": "2026-12-27",
+"giocatori": 0,
+"tornano": 0,
+"piu_giorni": 0,
+"nuovi_da_instagram": 0,
+"punti": 15,
+"comuni": 9,
+"staffette": 1,
+"staffette_quartiere": 1,
+"partecipanti_quartiere": 14
 }
 ],
 "serie": {
@@ -41836,6 +41932,7 @@
 "Piemonte|91cb7456",
 "Sicilia|dcd07511",
 "Toscana|b6e3a1f0",
-"Umbria|13e93f8"
+"Umbria|13e93f8",
+"Calabria|c1900ee4"
 ]
 }
