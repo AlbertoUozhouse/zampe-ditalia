@@ -1,0 +1,299 @@
+{
+ "id": "innovazione-2026-12-28",
+ "formato": "innovazione del giorno",
+ "modalita": "operativa",
+ "inizio": "2026-12-28T18:12:22+00:00",
+ "stato": "fatto",
+ "scambi": [
+  {
+   "t": "2026-12-28T18:12:23+00:00",
+   "da": "innovazione-2",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Staffetta di Campanile»: Riduci il cantiere 'Staffetta di Campanile' alla versione minima per domani: crea docs/staffette.json con la sola coppia Livorno-Cecina (coordinate da motore/config.json) e in docs/coppa.js aggiungi una funzione che registra avvio e passaggio del testimone, restituendo gli stati 'avviata' e poi 'passata' e portando il contatore staffette da 0 a 1. Luce vincente e",
+   "dati": {
+    "passo": "Riduci il cantiere 'Staffetta di Campanile' alla versione minima per domani: crea docs/staffette.json con la sola coppia Livorno-Cecina (coordinate da motore/config.json) e in docs/coppa.js aggiungi una funzione che registra avvio e passaggio del testimone, restituendo gli stati 'avviata' e poi 'passata' e portando il contatore staffette da 0 a 1. Luce vincente e sblocco del turno successivo restano fuori.",
+    "file": [
+     "motore/config.json",
+     "docs/staffette.json",
+     "docs/coppa.js"
+    ],
+    "fatto_quando": "Eseguendo la funzione con la coppia Livorno-Cecina, docs/staffette.json contiene la coppia, la funzione restituisce 'avviata' e poi 'passata', il contatore staffette passa da 0 a 1 e la console non mostra errori."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:23+00:00",
+   "da": "innovazione-3",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Staffetta di Campanile»: Riduci il cantiere 'Staffetta di Campanile' a un unico file docs/staffette.json con la sola coppia Livorno-Cecina (coordinate da motore/config.json) e in docs/coppa.js una funzione che registra avvio e passaggio del testimone, restituendo gli stati 'avviata' e poi 'passata' e aggiornando il contatore staffette da 0 a 1. Luce vincente e sblocco del turno successiv",
+   "dati": {
+    "passo": "Riduci il cantiere 'Staffetta di Campanile' a un unico file docs/staffette.json con la sola coppia Livorno-Cecina (coordinate da motore/config.json) e in docs/coppa.js una funzione che registra avvio e passaggio del testimone, restituendo gli stati 'avviata' e poi 'passata' e aggiornando il contatore staffette da 0 a 1. Luce vincente e sblocco del turno successivo restano fuori per la versione di domani.",
+    "file": [
+     "motore/config.json",
+     "docs/staffette.json",
+     "docs/coppa.js"
+    ],
+    "fatto_quando": "Eseguendo la funzione con la coppia Livorno-Cecina, docs/staffette.json contiene la coppia, la funzione restituisce 'avviata' e poi 'passata', il contatore staffette passa da 0 a 1 e la console non mostra errori."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:25+00:00",
+   "da": "innovazione-4",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Il Paese in Tasca 3D: Livorno in rilievo reale»: Riduci il cantiere alla sola scena statica di Livorno: crea docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata per docs/mappa.svg un quadrato di circa 10 km attorno al punto, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'anim",
+   "dati": {
+    "passo": "Riduci il cantiere alla sola scena statica di Livorno: crea docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata per docs/mappa.svg un quadrato di circa 10 km attorno al punto, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del comune. Aggancialo solo al tocco su Livorno già presente in docs/mappa.svg, senza altri comuni, rotazione avanzata né reel, e pubblica la versione ridotta.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena gira col dito su un telefono reale e la console non mostra errori."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:25+00:00",
+   "da": "innovazione-5",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Il Paese in Tasca 3D: Livorno in rilievo reale»: Il cantiere è in ritardo di oltre una settimana sulla scadenza del 24/11: tagliarlo alla sola scena statica di Livorno. Creare docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata da docs/mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry three.js con ",
+   "dati": {
+    "passo": "Il cantiere è in ritardo di oltre una settimana sulla scadenza del 24/11: tagliarlo alla sola scena statica di Livorno. Creare docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata da docs/mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del comune. Va agganciato solo al tocco su Livorno già presente in docs/mappa.svg, senza altri comuni, rotazione avanzata né reel.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena gira col dito su un telefono reale e la console non mostra errori."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:25+00:00",
+   "da": "innovazione-6",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Il Reel della Partita Vera»: Creare docs/paese3d.js con una sola scena three.js statica su Livorno: leggere le coordinate da motore/config.json, ritagliare dalla griglia di altitudine già in motore/ un quadrato di circa 10 km attorno al punto, trasformarlo in una PlaneGeometry con vertici alzati e aggiungere lo sprite SVG dell'animale sul punto del comune. Agganciare solo il tocco su Liv",
+   "dati": {
+    "passo": "Creare docs/paese3d.js con una sola scena three.js statica su Livorno: leggere le coordinate da motore/config.json, ritagliare dalla griglia di altitudine già in motore/ un quadrato di circa 10 km attorno al punto, trasformarlo in una PlaneGeometry con vertici alzati e aggiungere lo sprite SVG dell'animale sul punto del comune. Agganciare solo il tocco su Livorno già presente in docs/mappa.svg, senza altri comuni, navigazione né reel, che restano per una versione successiva.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena ruota col dito su un telefono reale e la console non mostra errori."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:25+00:00",
+   "da": "innovazione-7",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Il Reel della Partita Vera»: Montare la versione ridotta del reel della Partita Vera: prendi il video del cane già autorizzato dalla cartella dei consensi, tagliane 4-6 secondi, collegali alla schermata della mappa SVG in docs/mappa.svg e aggiungi il tabellone a due squadre con la luce del comune dal lato della squadra in vantaggio, chiudendo con l'invito a commentare con squadra e città",
+   "dati": {
+    "passo": "Montare la versione ridotta del reel della Partita Vera: prendi il video del cane già autorizzato dalla cartella dei consensi, tagliane 4-6 secondi, collegali alla schermata della mappa SVG in docs/mappa.svg e aggiungi il tabellone a due squadre con la luce del comune dal lato della squadra in vantaggio, chiudendo con l'invito a commentare con squadra e città. Il cantiere è in ritardo, quindi si tiene solo questo, senza effetti in più, per uscire entro il 2 dicembre.",
+    "file": [
+     "reel/",
+     "docs/mappa.svg"
+    ],
+    "fatto_quando": "Il reel di circa 15 secondi è caricato sul canale entro il 2 dicembre 2026, si apre sul video reale del cane, passa alla mappa con la luce del comune, mostra il risultato della partita e termina con l'invito a commentare, e il post risulta nel calendario."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:26+00:00",
+   "da": "innovazione-8",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Il Reel della Partita Vera»: Creare docs/paese3d.js con una sola scena three.js statica su Livorno: leggere le coordinate da motore/config.json, ritagliare dalla griglia di altitudine già in motore/ un quadrato di circa 10 km attorno al punto, trasformarlo in una PlaneGeometry con vertici alzati e aggiungere lo sprite SVG dell'animale sul punto del comune, agganciando solo il tocco su Li",
+   "dati": {
+    "passo": "Creare docs/paese3d.js con una sola scena three.js statica su Livorno: leggere le coordinate da motore/config.json, ritagliare dalla griglia di altitudine già in motore/ un quadrato di circa 10 km attorno al punto, trasformarlo in una PlaneGeometry con vertici alzati e aggiungere lo sprite SVG dell'animale sul punto del comune, agganciando solo il tocco su Livorno già presente in docs/mappa.svg. Cantiere in ritardo: niente altri comuni, navigazione o reel, che restano per una versione successiva.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena ruota col dito su un telefono reale e la console non mostra errori."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:26+00:00",
+   "da": "innovazione-9",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Staffetta di Campanile»: Riduci il cantiere 'Staffetta di Campanile' alla versione minima per domani: crea docs/staffette.json con la sola coppia Livorno-Cecina (coordinate da motore/config.json) e in docs/coppa.js aggiungi una funzione che registra l'avvio e il passaggio del testimone, restituendo gli stati 'avviata' e poi 'passata' e portando il contatore staffette da 0 a 1. Luce vince",
+   "dati": {
+    "passo": "Riduci il cantiere 'Staffetta di Campanile' alla versione minima per domani: crea docs/staffette.json con la sola coppia Livorno-Cecina (coordinate da motore/config.json) e in docs/coppa.js aggiungi una funzione che registra l'avvio e il passaggio del testimone, restituendo gli stati 'avviata' e poi 'passata' e portando il contatore staffette da 0 a 1. Luce vincente e sblocco del turno successivo restano fuori.",
+    "file": [
+     "motore/config.json",
+     "docs/staffette.json",
+     "docs/coppa.js"
+    ],
+    "fatto_quando": "Eseguendo la funzione con la coppia Livorno-Cecina, docs/staffette.json contiene la coppia, la funzione restituisce 'avviata' e poi 'passata', il contatore staffette passa da 0 a 1 e la console non mostra errori."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:26+00:00",
+   "da": "innovazione-10",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Il Paese in Tasca 3D: Livorno in rilievo reale»: Creare docs/paese3d.js con una sola scena three.js statica su Livorno: leggere le coordinate da motore/config.json, ritagliare dalla griglia di altitudine già in motore/ un quadrato di circa 10 km attorno al punto, trasformarlo in una PlaneGeometry con vertici alzati e aggiungere lo sprite SVG dell'animale sul punto del comune, agganciando",
+   "dati": {
+    "passo": "Creare docs/paese3d.js con una sola scena three.js statica su Livorno: leggere le coordinate da motore/config.json, ritagliare dalla griglia di altitudine già in motore/ un quadrato di circa 10 km attorno al punto, trasformarlo in una PlaneGeometry con vertici alzati e aggiungere lo sprite SVG dell'animale sul punto del comune, agganciandolo solo al tocco su Livorno già presente in docs/mappa.svg. Niente altri comuni, navigazione né reel: il cantiere è in ritardo, quindi questa è la versione ridotta da far uscire subito.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena ruota col dito su un telefono reale e la console non mostra errori."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:27+00:00",
+   "da": "grafica3d-2",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Il Paese in Tasca 3D: Livorno in rilievo reale»: Riduci il cantiere alla sola scena statica di Livorno: crea docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata da docs/mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del ",
+   "dati": {
+    "passo": "Riduci il cantiere alla sola scena statica di Livorno: crea docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata da docs/mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del comune. Agganciala solo al tocco su Livorno già presente in docs/mappa.svg, senza altri comuni, rotazione avanzata né reel, e pubblica la versione ridotta entro la scadenza del 24/11.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena gira col dito su un telefono reale, la console non mostra errori e la versione è online."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:27+00:00",
+   "da": "grafica3d-3",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Il Paese in Tasca 3D: Livorno in rilievo reale»: Il cantiere è in ritardo di oltre una settimana sulla scadenza del 24/11: tagliarlo alla sola scena statica di Livorno. Creare docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata da docs/mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry three.js con ",
+   "dati": {
+    "passo": "Il cantiere è in ritardo di oltre una settimana sulla scadenza del 24/11: tagliarlo alla sola scena statica di Livorno. Creare docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata da docs/mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del comune. Va agganciato solo al tocco su Livorno già presente in docs/mappa.svg, senza altri comuni, rotazione avanzata né reel.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena gira col dito su un telefono reale e la console non mostra errori."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:27+00:00",
+   "da": "grafica3d-4",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Il Paese in Tasca 3D: Livorno in rilievo reale»: Riduci il cantiere alla sola scena statica di Livorno: crea docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata da docs/mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del ",
+   "dati": {
+    "passo": "Riduci il cantiere alla sola scena statica di Livorno: crea docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata da docs/mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del comune. Va agganciato solo al tocco su Livorno già presente in docs/mappa.svg, senza altri comuni, rotazione avanzata né reel: questa versione ridotta è quella da pubblicare.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena gira col dito su un telefono reale, la console non mostra errori e la versione è pubblicata sul sito."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:28+00:00",
+   "da": "grafica3d-5",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Il Paese in Tasca 3D: Livorno in rilievo reale»: Riduci il cantiere alla sola scena statica di Livorno: crea docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata da docs/mappa.svg un quadrato di circa 10 km attorno al punto, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'anima",
+   "dati": {
+    "passo": "Riduci il cantiere alla sola scena statica di Livorno: crea docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata da docs/mappa.svg un quadrato di circa 10 km attorno al punto, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del comune. Aggancialo solo al tocco su Livorno già presente in docs/mappa.svg, senza altri comuni, rotazione avanzata né reel, e pubblica questa versione ridotta.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena gira col dito su un telefono reale e la console non mostra errori."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:28+00:00",
+   "da": "grafica3d-6",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Il Paese in Tasca 3D: Livorno in rilievo reale»: Riduci il cantiere alla sola scena statica di Livorno: crea docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata per docs/mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del",
+   "dati": {
+    "passo": "Riduci il cantiere alla sola scena statica di Livorno: crea docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata per docs/mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del comune. Aggancialo solo al tocco su Livorno già presente in docs/mappa.svg, senza altri comuni, navigazione né reel: è il taglio più piccolo che può uscire domani.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena gira col dito su un telefono reale e la console non mostra errori."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:29+00:00",
+   "da": "grafica3d-7",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Il Paese in Tasca 3D: Livorno in rilievo reale»: Riduci il cantiere alla sola scena statica di Livorno: crea docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata da docs/mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del ",
+   "dati": {
+    "passo": "Riduci il cantiere alla sola scena statica di Livorno: crea docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata da docs/mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del comune. Agganciala solo al tocco su Livorno già presente in docs/mappa.svg, senza altri comuni, rotazione avanzata né reel, e pubblica la versione ridotta.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena gira col dito su un telefono reale, la console non mostra errori e la versione è online."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:29+00:00",
+   "da": "grafica3d-8",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Il Paese in Tasca 3D: Livorno in rilievo reale»: Il cantiere è in ritardo di oltre un mese sulla scadenza del 24/11: tagliarlo alla sola scena statica di Livorno. Creare docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata da docs/mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry three.js con vertic",
+   "dati": {
+    "passo": "Il cantiere è in ritardo di oltre un mese sulla scadenza del 24/11: tagliarlo alla sola scena statica di Livorno. Creare docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata da docs/mappa.svg un quadrato di circa 10 km, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del comune. Va agganciato solo al tocco su Livorno già presente in docs/mappa.svg, senza altri comuni, rotazione avanzata né reel, e pubblicato come versione ridotta.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena gira col dito su un telefono reale, la console non mostra errori e la versione è online."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:30+00:00",
+   "da": "grafica3d-9",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Il Paese in Tasca 3D: Livorno in rilievo reale»: Riduci il cantiere alla sola scena statica di Livorno: crea docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già in motore/ un quadrato di circa 10 km attorno al punto, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto ",
+   "dati": {
+    "passo": "Riduci il cantiere alla sola scena statica di Livorno: crea docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già in motore/ un quadrato di circa 10 km attorno al punto, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del comune, agganciandolo solo al tocco su Livorno già presente in docs/mappa.svg. Niente altri comuni, navigazione, rotazione avanzata né reel: questa versione ridotta è quella da pubblicare appena è funzionante.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena ruota col dito su un telefono reale, la console non mostra errori e la versione risulta online sul sito."
+   }
+  },
+  {
+   "t": "2026-12-28T18:12:30+00:00",
+   "da": "grafica3d-10",
+   "a": "innovazione-1",
+   "tipo": "proposta",
+   "testo": "Cantiere «Il Paese in Tasca 3D: Livorno in rilievo reale»: Riduci il cantiere alla sola scena statica di Livorno: crea docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata da docs/mappa.svg un quadrato di circa 10 km attorno al punto, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'anima",
+   "dati": {
+    "passo": "Riduci il cantiere alla sola scena statica di Livorno: crea docs/paese3d.js che legge le coordinate di Livorno da motore/config.json, ritaglia dalla griglia di altitudine già usata da docs/mappa.svg un quadrato di circa 10 km attorno al punto, lo trasforma in una PlaneGeometry three.js con vertici alzati e aggiunge lo sprite SVG dell'animale sul punto del comune. Agganciala solo al tocco su Livorno già presente in docs/mappa.svg, senza altri comuni, rotazione avanzata né reel, e pubblica questa versione ridotta.",
+    "file": [
+     "docs/paese3d.js",
+     "docs/mappa.svg",
+     "motore/config.json"
+    ],
+    "fatto_quando": "Toccando Livorno sulla mappa del sito si apre la scena 3D con il rilievo visibile e lo sprite sul punto esatto del comune, la scena gira col dito su un telefono reale, la console non mostra errori e la versione è online."
+   }
+  }
+ ],
+ "versioni": [],
+ "token_persone": 256304,
+ "fine": "2026-12-28T18:12:30+00:00"
+}
