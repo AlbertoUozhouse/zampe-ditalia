@@ -7336,6 +7336,7 @@
 "18085902332348566",
 "18085921868687192",
 "18085931696343473",
+"18085946660383000",
 "18085948118333046",
 "18085973063348213",
 "18085996397330607",
@@ -18274,7 +18275,9 @@
 "18676150264042103",
 "18798213136033257"
 ],
-"risposte": [],
+"risposte": [
+1798444412.2447944
+],
 "bonus": {
 "thor_golden_life": "2026-10-26",
 "albertomarchesin": "2026-11-18",
@@ -36486,7 +36489,7 @@
 "stadio": "SAN SIRO",
 "citta": "Milano",
 "gol": {
-"inter": 4,
+"inter": 5,
 "udinese": 15
 },
 "marcatori": [
@@ -36508,7 +36511,8 @@
 "marcomontepara",
 "stella_francesco_macelleria",
 "ionut2892_hal_",
-"tommy8ni"
+"tommy8ni",
+"francy_tuosto"
 ],
 "inizio": "2026-12-27T13:01+01:00",
 "fine": "2026-12-29T12:30+01:00"
@@ -41395,8 +41399,8 @@
 "sq": "juventus"
 },
 "francy_tuosto": {
-"g": 1,
-"sq": "torino"
+"g": 2,
+"sq": "inter"
 },
 "daduzz_10051": {
 "g": 1,
