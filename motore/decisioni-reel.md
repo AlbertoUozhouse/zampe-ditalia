@@ -727,3 +727,8 @@ Dati: follower 2.179 il 1/12 e 2.179 il 5/12 (fermi da 5 giorni; +30/48 al giorn
 ## 2026-12-27 — verbale dei 7 giorni (automatico, motore/verbale.py)
 
 - 2026-12-20-1311-partita: -1 follower in totale, -0.7 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (20) hanno una mediana di 1.5. Non riprovare così com'è: è sotto la mediana dei reel simili.
+
+
+## 2026-12-29 — verbale dei 7 giorni (automatico, motore/verbale.py)
+
+- 2026-12-22-1313-partita: -1 follower in totale, -0.7 ogni 1.000 account raggiunti a 7 giorni; i reel organici simili (21) hanno una mediana di 1.3. Non riprovare così com'è: è sotto la mediana dei reel simili.
