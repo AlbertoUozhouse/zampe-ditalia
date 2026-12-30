@@ -87,7 +87,6 @@
   "Napoli"
  ],
  "temi": [
-  "neon",
   "notte",
   "tramonto",
   "aurora",
@@ -96,9 +95,10 @@
   "aurora",
   "notte",
   "giorno",
-  "neon"
+  "neon",
+  "notte"
  ],
- "variante_n": 97,
+ "variante_n": 98,
  "varianti": {
   "2026-11-01-1509-presidente": "voce-solita-48",
   "2026-11-01-1637-derby": "muto-solita-48",
@@ -196,7 +196,8 @@
   "2026-12-24-1311-partita": "voce-fissa-80",
   "2026-12-26-1311-partita": "voce-fissa-80",
   "2026-12-27-1306-partita": "voce-fissa-80",
-  "2026-12-29-1314-partita": "voce-fissa-80"
+  "2026-12-29-1314-partita": "voce-fissa-80",
+  "2026-12-30-1315-partita": "voce-fissa-80"
  },
  "seguono_prima": [
   "13_prvt._",
@@ -1017,14 +1018,12 @@
  ],
  "intruso_n": 1,
  "taggati": {
-  "ambro.170": "2026-12-29",
+  "ambro.170": "2026-12-30",
   "ercaccia_andrea_": "2026-12-26",
   "edo_muru": "2026-12-26",
   "mattiagio3": "2026-12-27",
   "groll185267": "2026-12-29",
-  "davide_balda3": "2026-12-19",
-  "andre.chiantia": "2026-12-15",
-  "marchese.matte": "2026-12-15",
+  "davide_balda3": "2026-12-30",
   "tom_cabas": "2026-12-20",
   "chry_guerra": "2026-12-18",
   "delka_11": "2026-12-23",
@@ -1035,12 +1034,12 @@
   "ludovico.15": "2026-12-24",
   "sofia.sardella_8": "2026-12-24",
   "andrea_71609": "2026-12-23",
-  "m4tt30_2013": "2026-12-19",
+  "m4tt30_2013": "2026-12-30",
   "moivalerio": "2026-12-23",
   "elia666104": "2026-12-27",
   "dimitrii.official": "2026-12-27",
   "claudio.imperiale": "2026-12-29",
-  "memesgsuergiu": "2026-12-26",
+  "memesgsuergiu": "2026-12-30",
   "cosse_lie2": "2026-12-27",
   "leonardo_socco": "2026-12-27",
   "eliattm_.7": "2026-12-29",
