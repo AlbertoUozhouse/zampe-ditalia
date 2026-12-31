@@ -87,7 +87,6 @@
   "Napoli"
  ],
  "temi": [
-  "notte",
   "tramonto",
   "aurora",
   "neon",
@@ -96,9 +95,10 @@
   "notte",
   "giorno",
   "neon",
-  "notte"
+  "notte",
+  "aurora"
  ],
- "variante_n": 98,
+ "variante_n": 99,
  "varianti": {
   "2026-11-01-1509-presidente": "voce-solita-48",
   "2026-11-01-1637-derby": "muto-solita-48",
@@ -197,7 +197,8 @@
   "2026-12-26-1311-partita": "voce-fissa-80",
   "2026-12-27-1306-partita": "voce-fissa-80",
   "2026-12-29-1314-partita": "voce-fissa-80",
-  "2026-12-30-1315-partita": "voce-fissa-80"
+  "2026-12-30-1315-partita": "voce-fissa-80",
+  "2026-12-31-1306-partita": "voce-fissa-80"
  },
  "seguono_prima": [
   "13_prvt._",
@@ -1018,7 +1019,7 @@
  ],
  "intruso_n": 1,
  "taggati": {
-  "ambro.170": "2026-12-30",
+  "ambro.170": "2026-12-31",
   "ercaccia_andrea_": "2026-12-26",
   "edo_muru": "2026-12-26",
   "mattiagio3": "2026-12-27",
@@ -1026,7 +1027,7 @@
   "davide_balda3": "2026-12-30",
   "tom_cabas": "2026-12-20",
   "chry_guerra": "2026-12-18",
-  "delka_11": "2026-12-23",
+  "delka_11": "2026-12-31",
   "magri_i_n": "2026-12-29",
   "antichidolciditalia": "2026-12-24",
   "nik_lassotgiaa": "2026-12-17",
@@ -1042,9 +1043,10 @@
   "memesgsuergiu": "2026-12-30",
   "cosse_lie2": "2026-12-27",
   "leonardo_socco": "2026-12-27",
-  "eliattm_.7": "2026-12-29",
+  "eliattm_.7": "2026-12-31",
   "il_dany_02": "2026-12-29",
-  "ionut2892_hal_": "2026-12-29"
+  "ionut2892_hal_": "2026-12-31",
+  "gius_estra": "2026-12-31"
  },
  "serie_storia": [
   {
