@@ -29259,7 +29259,7 @@
 "2026-12-28": 2304,
 "2026-12-29": 2304,
 "2026-12-30": 2310,
-"2026-12-31": 2310
+"2026-12-31": 2309
 },
 "gioco_pappa": {
 "2026-W46": {
@@ -31645,6 +31645,10 @@
 [
 "2026-12-31T02:18+00:00",
 2310
+],
+[
+"2026-12-31T12:01+00:00",
+2309
 ]
 ],
 "coppa": {
@@ -36824,33 +36828,18 @@
 },
 "campionato": {
 "partita": {
-"giornata": 35,
+"giornata": 36,
 "a": "inter",
-"b": "lecce",
+"b": "atalanta",
 "stadio": "SAN SIRO",
 "citta": "Milano",
 "gol": {
-"inter": 5,
-"lecce": 9
+"inter": 0,
+"atalanta": 0
 },
-"marcatori": [
-"ambro.170",
-"kkkejehwhmm",
-"ultras_inter_9_marzo_1908",
-"gabriel_feola21",
-"andrea__calabrese_",
-"luca.pezz011",
-"raffaelesilvestree",
-"__nestorr__",
-"_francescopio_guerriero",
-"prendvera_",
-"francesco.aloo",
-"gerry_rizzo_",
-"cosse_lie2",
-"gioele_sergio"
-],
-"inizio": "2026-12-30T13:08+01:00",
-"fine": "2026-12-31T12:30+01:00"
+"marcatori": [],
+"inizio": "2026-12-31T13:01+01:00",
+"fine": "2027-01-01T12:30+01:00"
 },
 "giocate": [
 {
@@ -37158,17 +37147,26 @@
 "gb": 9,
 "stadio": "SAN SIRO",
 "fine": "2026-12-30T12:30+01:00"
+},
+{
+"giornata": 35,
+"a": "inter",
+"b": "lecce",
+"ga": 5,
+"gb": 9,
+"stadio": "SAN SIRO",
+"fine": "2026-12-31T12:30+01:00"
 }
 ],
 "classifica": {
 "inter": {
 "pt": 13,
-"g": 10,
+"g": 11,
 "v": 3,
 "n": 4,
-"p": 3,
-"gf": 76,
-"gs": 87
+"p": 4,
+"gf": 81,
+"gs": 96
 },
 "milan": {
 "pt": 0,
@@ -37252,13 +37250,13 @@
 "gs": 114
 },
 "lecce": {
-"pt": 0,
-"g": 2,
-"v": 0,
+"pt": 3,
+"g": 3,
+"v": 1,
 "n": 0,
 "p": 2,
-"gf": 22,
-"gs": 235
+"gf": 31,
+"gs": 240
 },
 "udinese": {
 "pt": 6,
