@@ -2220,6 +2220,7 @@
 "17927614038547569",
 "17927623116445743",
 "17927661198200608",
+"17927662485529923",
 "17927742057461897",
 "17927770764428424",
 "17927779302435657",
@@ -4095,6 +4096,7 @@
 "17981647142934581",
 "17981664075176601",
 "17981752242152062",
+"17981917212156134",
 "17981929224155456",
 "17981945969917835",
 "17981958789139620",
@@ -5742,6 +5744,7 @@
 "18029790629704920",
 "18029823212940991",
 "18029827562819503",
+"18029873897712368",
 "18029964737913462",
 "18029998568918098",
 "18030053003873875",
@@ -8929,6 +8932,7 @@
 "18105568166257597",
 "18105575030564077",
 "18105578411422370",
+"18105590153538293",
 "18105592544299649",
 "18105595775441196",
 "18105606176646205",
@@ -11977,6 +11981,7 @@
 "18123657566090035",
 "18123658294960427",
 "18123659557958283",
+"18123666388804344",
 "18123675832966592",
 "18123683504082618",
 "18123684602470978",
@@ -18566,10 +18571,9 @@
 "18798213136033257"
 ],
 "risposte": [
-1798821195.3723812,
-1798821202.2345588,
-1798821204.4630697,
-1798822151.4828217
+1798831368.7360198,
+1798831369.5611238,
+1798831374.4796975
 ],
 "bonus": {
 "thor_golden_life": "2026-10-26",
@@ -21085,7 +21089,7 @@
 "el_riccone": "2026-12-13",
 "nervabenjamin": "2026-12-13",
 "giuseppe64530": "2026-12-13",
-"samu_ebbasta28": "2026-12-15",
+"samu_ebbasta28": "2027-01-01",
 "lorenzo.tresi": "2026-12-13",
 "mattia.carminati11": "2026-12-13",
 "giosu_lannu": "2026-12-16",
@@ -21142,7 +21146,7 @@
 "tony.df11": "2026-12-18",
 "fede49272": "2026-12-18",
 "david_e7683": "2026-12-19",
-"franciriondino": "2026-12-19",
+"franciriondino": "2027-01-01",
 "claudio.imperiale": "2026-12-22",
 "andrea015518": "2026-12-24",
 "lorenzopiangatelli": "2026-12-24",
@@ -22718,7 +22722,8 @@
 "cosse_lie2>giuseppe_rosace_014",
 "cosse_lie2>andreasantucci_13",
 "cosse_lie2>dani__russo__",
-"cosse_lie2>christiancicciu13"
+"cosse_lie2>christiancicciu13",
+"cosse_lie2>>dani__russo__"
 ],
 "voti_oggi": {
 "claudio92890": "2026-10-27",
@@ -23960,7 +23965,7 @@
 "giuseppe2780": 20,
 "_n_b_1939": 10,
 "_univace_": 10,
-"samu_ebbasta28": 25,
+"samu_ebbasta28": 35,
 "leonardocoraggi": 33,
 "andre.chiantia": 25,
 "antichidolciditalia": 10,
@@ -23979,14 +23984,15 @@
 "tony.df11": 20,
 "fedee_mazz": 10,
 "alessio_.013._": 10,
-"cosse_lie2": 105,
+"cosse_lie2": 135,
 "ionut2892_hal_": 10,
 "andrea.caravetta": 20,
 "ultras_inter_9_marzo_1908": 35,
 "eliattm_.7": 20,
 "gioiazobinaairolo": 10,
 "gioele_sergio": 5,
-"dani__russo__": 10
+"dani__russo__": 20,
+"franciriondino": 10
 },
 "inviti_giorno": {
 "2026-12-27": {
@@ -24973,7 +24979,8 @@
 "alessio_.013._": "premiato",
 "ionut2892_hal_": "premiato",
 "eliattm_.7": "premiato",
-"gioiazobinaairolo": "premiato"
+"gioiazobinaairolo": "premiato",
+"dani__russo__": "premiato"
 },
 "storie": [
 "9f34f4677f3c7e64",
@@ -33994,7 +34001,8 @@
 "Bitonto|BA": 1,
 "Como|CO": 3,
 "Ruvo di Puglia|BA": 1,
-"Pavia|PV": 1
+"Pavia|PV": 1,
+"Reggio di Calabria|RC": 2
 },
 "giocatori": {},
 "squadra": {},
@@ -34033,6 +34041,15 @@
 "su": "Mussolente|VI",
 "punti": [
 1,
+0
+]
+},
+{
+"t": "2027-01-01T19:27+00:00",
+"sorpasso": "Reggio di Calabria|RC",
+"su": "Livorno|LI",
+"punti": [
+2,
 0
 ]
 }
@@ -34106,6 +34123,16 @@
 ],
 "c": [
 "18040667801908421"
+],
+"chiuse": 0,
+"log": []
+},
+"Taranto|TA": {
+"u": [
+"franciriondino"
+],
+"c": [
+"17981917212156134"
 ],
 "chiuse": 0,
 "log": []
@@ -34646,6 +34673,10 @@
 {
 "k": "Bondeno|FE",
 "t": "2026-12-30T15:30+00:00"
+},
+{
+"k": "Reggio di Calabria|RC",
+"t": "2027-01-01T19:27+00:00"
 }
 ],
 "staffette_log": [
@@ -35048,6 +35079,12 @@
 "amico": "christiancicciu13",
 "p": 1,
 "t": "2027-01-01T16:33+00:00"
+},
+{
+"chi": "cosse_lie2",
+"amico": "dani__russo__",
+"p": 2,
+"t": "2027-01-01T19:27+00:00"
 }
 ],
 "gara_amici_albo": {
@@ -37005,7 +37042,7 @@
 "stadio": "STADIO DI TORINO",
 "citta": "Torino",
 "gol": {
-"juventus": 3,
+"juventus": 6,
 "reggina": 6
 },
 "marcatori": [
@@ -37017,7 +37054,10 @@
 "gabriel_feola21",
 "andreasantucci_13",
 "dani__russo__",
-"francesc0_r007"
+"francesc0_r007",
+"franciriondino",
+"calvogiovanni7",
+"matty.tridente"
 ],
 "inizio": "2027-01-01T13:03+01:00",
 "fine": "2027-01-02T12:30+01:00"
@@ -40972,7 +41012,7 @@
 "sq": "udinese"
 },
 "franciriondino": {
-"g": 1,
+"g": 2,
 "sq": "juventus"
 },
 "antoninoo.09": {
@@ -42346,6 +42386,14 @@
 "dani__russo__": {
 "g": 1,
 "sq": "reggina"
+},
+"calvogiovanni7": {
+"g": 1,
+"sq": "juventus"
+},
+"matty.tridente": {
+"g": 1,
+"sq": "juventus"
 }
 }
 },
