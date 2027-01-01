@@ -102,6 +102,7 @@
 "08bc42660c8b4c9e",
 "08d1eadd13c1ffde",
 "08df1daa522ef9ed",
+"08e2102e3d17b111",
 "08e5611608854646",
 "08f003bf0c6760ea",
 "08f7dacaf4fe1d92",
@@ -262,6 +263,7 @@
 "18044b0d16f6af24",
 "180bf6d13bdae60a",
 "181311df54f8c47b",
+"18146925517907b5",
 "183272267037992f",
 "184d0886e6ced8be",
 "184d3d47bcec33d1",
@@ -1122,6 +1124,7 @@
 "7044d105d6fcb0f4",
 "706f4ad7af0ee21b",
 "7078cee3e966c57f",
+"708640f829761c27",
 "70916179bd2a4aba",
 "7094bd442dae5f20",
 "70b9cdf07a613a87",
@@ -1760,6 +1763,7 @@
 "af907ef7fc7108ab",
 "af908a2070fcf3c8",
 "afbae4ab2613e909",
+"b01ee124292b8bfa",
 "b0266338a4c0c16a",
 "b03c01739b24b4b8",
 "b054c1d64af5dbca",
@@ -2571,5 +2575,13 @@
 "2026-12-27": 1
 },
 "prenota_attesa": {},
-"foto_attesa": {}
+"foto_attesa": {
+"c0fb78e9900e535c": {
+"url": "https://lookaside.fbsbx.com/ig_messaging_cdn/?asset_id=4843388679139913&signature=Ab15-1z88dNlufjT-nZvsMe3IOTuRl2hhfx9NnAyjpFReN9pYnT6_i17KVgfPecEXLacNw3eGuRCrwhoCxOrX-7J5aKq9rOKeB3xAqJj2yc9pJq_x2xPxA0IzQRTUD3jOvQe2o4huY6ZUgPaGoLW2tqIMznV3vor-FBSuY9EoKEOf-UAnLbRoMQCs9l0Q748F5aA5I7uepGAXJpfJA6Pf2sWOlyerfE",
+"t": 1798841976.4098053,
+"igsid": "1503020795135831",
+"giudicata": true,
+"video": false
+}
+}
 }
