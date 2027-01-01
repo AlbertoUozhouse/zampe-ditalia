@@ -36910,30 +36910,18 @@
 },
 "campionato": {
 "partita": {
-"giornata": 36,
-"a": "inter",
-"b": "atalanta",
-"stadio": "SAN SIRO",
-"citta": "Milano",
+"giornata": 37,
+"a": "juventus",
+"b": "reggina",
+"stadio": "STADIO DI TORINO",
+"citta": "Torino",
 "gol": {
-"inter": 4,
-"atalanta": 7
+"juventus": 0,
+"reggina": 0
 },
-"marcatori": [
-"kkkejehwhmm",
-"angelo._pin",
-"leo_08.6",
-"ultras_inter_9_marzo_1908",
-"francesc0_r007",
-"eliattm_.7",
-"ambro.170",
-"archivio_lautaro",
-"cosse_lie2",
-"bosche_013forreal",
-"nella_grandi80"
-],
-"inizio": "2026-12-31T13:01+01:00",
-"fine": "2027-01-01T12:30+01:00"
+"marcatori": [],
+"inizio": "2027-01-01T13:03+01:00",
+"fine": "2027-01-02T12:30+01:00"
 },
 "giocate": [
 {
@@ -37250,17 +37238,26 @@
 "gb": 9,
 "stadio": "SAN SIRO",
 "fine": "2026-12-31T12:30+01:00"
+},
+{
+"giornata": 36,
+"a": "inter",
+"b": "atalanta",
+"ga": 4,
+"gb": 7,
+"stadio": "SAN SIRO",
+"fine": "2027-01-01T12:30+01:00"
 }
 ],
 "classifica": {
 "inter": {
 "pt": 13,
-"g": 11,
+"g": 12,
 "v": 3,
 "n": 4,
-"p": 4,
-"gf": 81,
-"gs": 96
+"p": 5,
+"gf": 85,
+"gs": 103
 },
 "milan": {
 "pt": 0,
@@ -37362,13 +37359,13 @@
 "gs": 84
 },
 "atalanta": {
-"pt": 0,
-"g": 2,
-"v": 0,
+"pt": 3,
+"g": 3,
+"v": 1,
 "n": 0,
 "p": 2,
-"gf": 14,
-"gs": 46
+"gf": 21,
+"gs": 50
 },
 "torino": {
 "pt": 0,
